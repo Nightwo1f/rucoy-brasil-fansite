@@ -1,0 +1,180 @@
+/**
+ * Items Page Script
+ * Loads items data from JSON and renders filterable grid
+ */
+
+// Cache for items data
+let itemsDataCache = null;
+
+// Load items data
+async function loadItemsData() {
+    if (itemsDataCache) {
+        return itemsDataCache;
+    }
+    
+    try {
+        const response = await fetch('./data/items.json');
+        if (!response.ok) throw new Error(`Failed to load items: ${response.status}`);
+        itemsDataCache = await response.json();
+        return itemsDataCache;
+    } catch (error) {
+        throw error;
+    }
+}
+
+// Render items grid
+function renderItemsGrid(items, category = 'all') {
+    const grid = document.getElementById('itemsGrid');
+    
+    if (!grid) {
+        return;
+    }
+    
+    // Filter items by category
+    let filteredItems = Object.values(items);
+    if (category !== 'all') {
+        filteredItems = filteredItems.filter(item => item.type === category);
+    }
+    
+    // Sort by rarity (mythic > legendary > epic > rare > uncommon > common)
+    const rarityOrder = {
+        'mythic': 6,
+        'legendary': 5,
+        'epic': 4,
+        'rare': 3,
+        'uncommon': 2,
+        'common': 1
+    };
+    
+    filteredItems.sort((a, b) => {
+        const rarityA = rarityOrder[a.rarity] || 0;
+        const rarityB = rarityOrder[b.rarity] || 0;
+        if (rarityB !== rarityA) {
+            return rarityB - rarityA;
+        }
+        return a.name.localeCompare(b.name);
+    });
+    
+    // Clear grid
+    grid.innerHTML = '';
+    
+    if (filteredItems.length === 0) {
+        grid.innerHTML = '<div class="items-empty">Nenhum item encontrado nesta categoria.</div>';
+        return;
+    }
+    
+    // Render each item
+    filteredItems.forEach(item => {
+        const itemCard = document.createElement('div');
+        itemCard.className = 'item-card';
+        itemCard.setAttribute('data-item-id', item.id);
+        itemCard.setAttribute('role', 'button');
+        itemCard.setAttribute('tabindex', '0');
+        itemCard.setAttribute('aria-label', `Ver detalhes de ${item.name}`);
+        
+        itemCard.innerHTML = `
+            <div class="item-card-image">
+                <img src="${item.image}" alt="${item.name}" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="item-image-placeholder" style="display: none;">
+                    <i class="fas fa-box"></i>
+                </div>
+            </div>
+            <div class="item-card-info">
+                <h3 class="item-card-name ${item.rarityColor}">${item.name}</h3>
+                <div class="item-card-meta">
+                    <span class="item-card-type">${item.type}</span>
+                    <span class="item-card-rarity ${item.rarityColor}">${item.rarity.toUpperCase()}</span>
+                </div>
+            </div>
+        `;
+        
+        // Add click handler
+        itemCard.addEventListener('click', (e) => {
+            e.preventDefault();
+            e.stopPropagation();
+            if (typeof showItemModal === 'function') {
+                showItemModal(item.id);
+            }
+        });
+        
+        // Add keyboard handler
+        itemCard.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                e.stopPropagation();
+                if (typeof showItemModal === 'function') {
+                    showItemModal(item.id);
+                }
+            }
+        });
+        
+        grid.appendChild(itemCard);
+    });
+}
+
+// Initialize category filters
+function initCategoryFilters() {
+    const categoryButtons = document.querySelectorAll('.category-btn');
+    const grid = document.getElementById('itemsGrid');
+    
+    if (!categoryButtons.length || !grid) {
+        return;
+    }
+    
+    categoryButtons.forEach(button => {
+        button.addEventListener('click', async function() {
+            // Update active state
+            categoryButtons.forEach(btn => btn.classList.remove('active'));
+            this.classList.add('active');
+            
+            // Get category
+            const category = this.getAttribute('data-category');
+            
+            // Show loading
+            grid.innerHTML = '<div class="items-loading"><i class="fas fa-spinner fa-spin"></i> Carregando...</div>';
+            
+            // Load and render items
+            try {
+                const items = await loadItemsData();
+                renderItemsGrid(items, category);
+    } catch (error) {
+        grid.innerHTML = '<div class="items-error">Erro ao carregar itens. Tente novamente mais tarde.</div>';
+    }
+        });
+    });
+}
+
+// Initialize page
+async function initItemsPage() {
+    const grid = document.getElementById('itemsGrid');
+    
+    if (!grid) {
+        return;
+    }
+    
+    try {
+        // Show loading state
+        grid.innerHTML = '<div class="items-loading"><i class="fas fa-spinner fa-spin"></i> Carregando itens...</div>';
+        
+        // Load items
+        const items = await loadItemsData();
+        
+        if (!items || typeof items !== 'object' || Object.keys(items).length === 0) {
+            grid.innerHTML = '<div class="items-empty">Nenhum item cadastrado no momento.</div>';
+            return;
+        }
+        
+        // Render initial grid (all items)
+        renderItemsGrid(items, 'all');
+        
+        // Initialize category filters
+        initCategoryFilters();
+    } catch (error) {
+        grid.innerHTML = '<div class="items-error">Erro ao carregar itens. Tente novamente mais tarde.</div>';
+    }
+}
+
+// Initialize on page load
+document.addEventListener('DOMContentLoaded', function() {
+    initItemsPage();
+});

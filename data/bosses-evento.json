@@ -1,11 +1,101 @@
 [
-  { "name": "Wicked Pumpkin", "hp": "???", "exp": "???", "sprite": "🎃", "drops": ["Pumpkin Head", "Halloween Candy", "Wicked Staff"] },
-  { "name": "La Calaca", "hp": "???", "exp": "???", "sprite": "💀", "drops": ["Skull Mask", "Day of Dead Outfit", "Skeleton Key"] },
-  { "name": "Haunted Willow", "hp": "???", "exp": "???", "sprite": "🌳", "drops": ["Willow Branch", "Ghost Essence", "Haunted Wood"] },
-  { "name": "Evil Snowman", "hp": "???", "exp": "???", "sprite": "⛄", "drops": ["Snowman Hat", "Ice Carrot", "Frozen Heart"] },
-  { "name": "Evil Santa", "hp": "???", "exp": "???", "sprite": "🎅", "drops": ["Santa Hat", "Coal Bag", "Christmas Gift"] },
-  { "name": "Clyde Rabbit", "hp": "???", "exp": "???", "sprite": "🐰", "drops": ["Rabbit Ears", "Easter Egg", "Carrot Staff"] },
-  { "name": "Bonnie Rabbit", "hp": "???", "exp": "???", "sprite": "🐰", "drops": ["Rabbit Ears", "Easter Egg", "Carrot Staff"] },
-  { "name": "Drakon The Devourer", "hp": "???", "exp": "???", "sprite": "🐉", "drops": ["Devourer Scale", "Drakon's Claw", "Devourer Armor"] },
-  { "name": "Rat King", "hp": "???", "exp": "???", "sprite": "🐀", "drops": ["Rat King Crown", "Royal Rat Tail", "King's Scepter"] }
+  {
+    "name": "Wicked Pumpkin",
+    "hp": "???",
+    "exp": "???",
+    "sprite": "🎃",
+    "drops": [
+      "pumpkin_head",
+      "halloween_candy",
+      "wicked_staff"
+    ]
+  },
+  {
+    "name": "La Calaca",
+    "hp": "???",
+    "exp": "???",
+    "sprite": "💀",
+    "drops": [
+      "skull_mask",
+      "day_of_dead_outfit",
+      "skeleton_key"
+    ]
+  },
+  {
+    "name": "Haunted Willow",
+    "hp": "???",
+    "exp": "???",
+    "sprite": "🌳",
+    "drops": [
+      "willow_branch",
+      "ghost_essence",
+      "haunted_wood"
+    ]
+  },
+  {
+    "name": "Evil Snowman",
+    "hp": "???",
+    "exp": "???",
+    "sprite": "⛄",
+    "drops": [
+      "snowman_hat",
+      "ice_carrot",
+      "frozen_heart"
+    ]
+  },
+  {
+    "name": "Evil Santa",
+    "hp": "???",
+    "exp": "???",
+    "sprite": "🎅",
+    "drops": [
+      "santa_hat",
+      "coal_bag",
+      "christmas_gift"
+    ]
+  },
+  {
+    "name": "Clyde Rabbit",
+    "hp": "???",
+    "exp": "???",
+    "sprite": "🐰",
+    "drops": [
+      "rabbit_ears",
+      "easter_egg",
+      "carrot_staff"
+    ]
+  },
+  {
+    "name": "Bonnie Rabbit",
+    "hp": "???",
+    "exp": "???",
+    "sprite": "🐰",
+    "drops": [
+      "rabbit_ears",
+      "easter_egg",
+      "carrot_staff"
+    ]
+  },
+  {
+    "name": "Drakon The Devourer",
+    "hp": "???",
+    "exp": "???",
+    "sprite": "🐉",
+    "drops": [
+      "devourer_scale",
+      "drakons_claw",
+      "devourer_armor"
+    ]
+  },
+  {
+    "name": "Rat King",
+    "hp": "???",
+    "exp": "???",
+    "sprite": "🐀",
+    "drops": [
+      "rat_king_crown",
+      "royal_rat_tail",
+      "kings_scepter"
+    ]
+  }
 ]

@@ -6,7 +6,7 @@
 // Load component from HTML file
 async function loadComponent(componentPath, position) {
     try {
-        const response = await fetch(componentPath);
+        const response = await fetch(componentPath.startsWith('./') ? componentPath : `./${componentPath}`);
         if (!response.ok) throw new Error(`Failed to load ${componentPath}`);
         const html = await response.text();
         const tempDiv = document.createElement('div');
@@ -30,7 +30,7 @@ async function loadComponent(componentPath, position) {
             initNavigation();
         }
     } catch (error) {
-        console.error(`Error loading component ${componentPath}:`, error);
+        // Component load failed; navigation may be incomplete
     }
 }
 

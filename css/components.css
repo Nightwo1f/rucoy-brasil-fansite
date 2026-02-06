@@ -855,6 +855,71 @@
     font-weight: bold;
 }
 
+/* Fansites Styles */
+.fansites-intro {
+    background: var(--bg-card);
+    padding: 2rem;
+    border-radius: 10px;
+    margin-bottom: 2rem;
+    border-left: 4px solid var(--highlight-color);
+}
+
+.fansites-intro p {
+    color: var(--text-secondary);
+    line-height: 1.8;
+    margin: 0;
+}
+
+.fansites-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.fansite-item {
+    background: var(--bg-card);
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+    border-left: 4px solid var(--highlight-color);
+    transition: var(--transition);
+}
+
+.fansite-item:hover {
+    transform: translateX(5px);
+    box-shadow: 0 6px 12px rgba(233, 69, 96, 0.3);
+}
+
+.fansite-item h3 {
+    margin: 0 0 0.75rem 0;
+    font-size: 1.5rem;
+}
+
+.fansite-item h3 a {
+    color: var(--highlight-color);
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.fansite-item h3 a:hover {
+    color: var(--text-color);
+    text-decoration: underline;
+}
+
+.fansite-item p {
+    color: var(--text-secondary);
+    line-height: 1.8;
+    margin: 0;
+}
+
+.no-fansites,
+.error-message {
+    text-align: center;
+    color: var(--text-secondary);
+    padding: 2rem;
+    font-style: italic;
+}
+
 @media (max-width: 768px) {
     .logo h1 {
         font-size: 1.5rem;

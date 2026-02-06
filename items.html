@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Lista completa de itens do Rucoy Online com informações sobre raridade, atributos e drops.">
+    <title>Itens - Rucoy Brasil</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/monsters.css">
+    <link rel="stylesheet" href="css/items.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header and Sidebar loaded via js/components.js -->
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <div class="section-header">
+                <h2><i class="fas fa-box"></i> Itens do Rucoy Online</h2>
+            </div>
+
+            <div class="items-intro">
+                <p>Explore todos os itens disponíveis no Rucoy Online. Filtre por categoria para encontrar rapidamente o que procura.</p>
+            </div>
+
+            <!-- Category Filters -->
+            <div class="items-categories" id="itemsCategories">
+                <button class="category-btn active" data-category="all">
+                    <i class="fas fa-th"></i> Todos
+                </button>
+                <button class="category-btn" data-category="weapon">
+                    <i class="fas fa-sword"></i> Armas
+                </button>
+                <button class="category-btn" data-category="armor">
+                    <i class="fas fa-shield-alt"></i> Armaduras
+                </button>
+                <button class="category-btn" data-category="helmet">
+                    <i class="fas fa-hard-hat"></i> Capacetes
+                </button>
+                <button class="category-btn" data-category="shield">
+                    <i class="fas fa-shield"></i> Escudos
+                </button>
+                <button class="category-btn" data-category="ring">
+                    <i class="fas fa-ring"></i> Anéis
+                </button>
+                <button class="category-btn" data-category="amulet">
+                    <i class="fas fa-gem"></i> Amuletos
+                </button>
+                <button class="category-btn" data-category="other">
+                    <i class="fas fa-box"></i> Outros
+                </button>
+            </div>
+
+            <!-- Items Grid -->
+            <div class="items-grid" id="itemsGrid">
+                <div class="items-loading">
+                    <i class="fas fa-spinner fa-spin"></i> Carregando itens...
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Item Modal -->
+    <div id="itemModal" class="item-modal">
+        <div class="item-modal-content">
+            <span class="item-modal-close">&times;</span>
+            <div id="itemModalBody"></div>
+        </div>
+    </div>
+
+    <!-- Footer loaded via js/components.js -->
+
+    <script src="js/components.js" defer></script>
+    <script src="js/utils.js" defer></script>
+    <script src="js/modal.js" defer></script>
+    <script src="js/items.js" defer></script>
+</body>
+</html>

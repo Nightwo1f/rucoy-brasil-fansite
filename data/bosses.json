@@ -1,11 +1,101 @@
 [
-  { "name": "Goblin Lord", "hp": 80000, "exp": 50000, "sprite": "👺", "drops": ["Goblin Lord Crown", "Lord's Sword", "Heavy Armor"] },
-  { "name": "Kamon The Cursed", "hp": 150000, "exp": 100000, "sprite": "👹", "drops": ["Cursed Blade", "Kamon's Mask", "Dark Essence"] },
-  { "name": "Vampire King", "hp": 350000, "exp": 400000, "sprite": "🧛", "drops": ["Vampire King Crown", "Royal Blood Vial", "Vampire King Cloak"] },
-  { "name": "Drow Queen", "hp": 450000, "exp": 550000, "sprite": "👑", "drops": ["Queen's Crown", "Royal Drow Staff", "Queen's Robe"] },
-  { "name": "General Krinok", "hp": 600000, "exp": 750000, "sprite": "🛡️", "drops": ["General's Sword", "Krinok's Armor", "Military Badge"] },
-  { "name": "Goliath", "hp": 600000, "exp": 750000, "sprite": "🗿", "drops": ["Goliath's Hammer", "Stone Armor", "Giant's Heart"] },
-  { "name": "Zarron Bravehorn", "hp": 2000000, "exp": 2500000, "sprite": "🐂", "drops": ["Bravehorn Axe", "Zarron's Armor", "Legendary Horn"] },
-  { "name": "Cerberus", "hp": 5000000, "exp": 4000000, "sprite": "🐕", "drops": ["Cerberus Collar", "Hellfire Sword", "Three-Headed Crown"] },
-  { "name": "Slime Lord", "hp": 800000, "exp": 1000000, "sprite": "🟢", "drops": ["Slime Crown", "Gelatinous Armor", "Slime Essence"] }
+  {
+    "name": "Goblin Lord",
+    "hp": 80000,
+    "exp": 50000,
+    "sprite": "👺",
+    "drops": [
+      "goblin_lord_crown",
+      "lords_sword",
+      "heavy_armor"
+    ]
+  },
+  {
+    "name": "Kamon The Cursed",
+    "hp": 150000,
+    "exp": 100000,
+    "sprite": "👹",
+    "drops": [
+      "cursed_blade",
+      "kamons_mask",
+      "dark_essence"
+    ]
+  },
+  {
+    "name": "Vampire King",
+    "hp": 350000,
+    "exp": 400000,
+    "sprite": "🧛",
+    "drops": [
+      "vampire_king_crown",
+      "royal_blood_vial",
+      "vampire_king_cloak"
+    ]
+  },
+  {
+    "name": "Drow Queen",
+    "hp": 450000,
+    "exp": 550000,
+    "sprite": "👑",
+    "drops": [
+      "queens_crown",
+      "royal_drow_staff",
+      "queens_robe"
+    ]
+  },
+  {
+    "name": "General Krinok",
+    "hp": 600000,
+    "exp": 750000,
+    "sprite": "🛡️",
+    "drops": [
+      "generals_sword",
+      "krinoks_armor",
+      "military_badge"
+    ]
+  },
+  {
+    "name": "Goliath",
+    "hp": 600000,
+    "exp": 750000,
+    "sprite": "🗿",
+    "drops": [
+      "goliaths_hammer",
+      "stone_armor",
+      "giants_heart"
+    ]
+  },
+  {
+    "name": "Zarron Bravehorn",
+    "hp": 2000000,
+    "exp": 2500000,
+    "sprite": "🐂",
+    "drops": [
+      "bravehorn_axe",
+      "zarrons_armor",
+      "legendary_horn"
+    ]
+  },
+  {
+    "name": "Cerberus",
+    "hp": 5000000,
+    "exp": 4000000,
+    "sprite": "🐕",
+    "drops": [
+      "cerberus_collar",
+      "hellfire_sword",
+      "threeheaded_crown"
+    ]
+  },
+  {
+    "name": "Slime Lord",
+    "hp": 800000,
+    "exp": 1000000,
+    "sprite": "🟢",
+    "drops": [
+      "slime_crown",
+      "gelatinous_armor",
+      "slime_essence"
+    ]
+  }
 ]

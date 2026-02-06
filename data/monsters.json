@@ -1,46 +1,570 @@
 [
-  { "name": "Rat", "level": 1, "hp": 25, "exp": 5, "gold": "1-4", "sprite": "🐀", "drops": ["Rat Tail", "Small Health Potion"] },
-  { "name": "Rat 2", "level": 3, "hp": 35, "exp": 8, "gold": "1-4", "sprite": "🐀", "drops": ["Rat Tail", "Small Health Potion"] },
-  { "name": "Crow", "level": 6, "hp": 40, "exp": 12, "gold": "6-10", "sprite": "🐦", "drops": ["Crow Feather", "Small Mana Potion"] },
-  { "name": "Wolf", "level": 9, "hp": 50, "exp": 18, "gold": "8-12", "sprite": "🐺", "drops": ["Wolf Pelt", "Leather Boots"] },
-  { "name": "Scorpion", "level": 12, "hp": 50, "exp": 20, "gold": "8-12", "sprite": "🦂", "drops": ["Scorpion Stinger", "Poison Potion"] },
-  { "name": "Cobra", "level": 13, "hp": 50, "exp": 22, "gold": "10-14", "sprite": "🐍", "drops": ["Snake Skin", "Poison Potion"] },
-  { "name": "Worm", "level": 14, "hp": 55, "exp": 25, "gold": "10-14", "sprite": "🪱", "drops": ["Worm Meat", "Health Potion"] },
-  { "name": "Goblin", "level": 15, "hp": 60, "exp": 30, "gold": "16-20", "sprite": "👺", "drops": ["Goblin Ear", "Bronze Sword", "Leather Armor"] },
-  { "name": "Mummy", "level": 25, "hp": 80, "exp": 50, "gold": "17-28", "sprite": "🧟", "drops": ["Mummy Wrapping", "Ancient Scroll"] },
-  { "name": "Pharaoh", "level": 35, "hp": 100, "exp": 75, "gold": "21-44", "sprite": "👑", "drops": ["Pharaoh Crown", "Gold Amulet", "Ancient Scroll"] },
-  { "name": "Assassin", "level": 45, "hp": 120, "exp": 125, "gold": "30-60", "sprite": "🗡️", "drops": ["Assassin Dagger", "Shadow Cloak", "Poison Vial"] },
-  { "name": "Assassin", "level": 50, "hp": 140, "exp": 112, "gold": "30-60", "sprite": "🗡️", "drops": ["Assassin Dagger", "Shadow Cloak", "Poison Vial"] },
-  { "name": "Assassin Ninja", "level": 55, "hp": 180, "exp": 200, "gold": "30-60", "sprite": "🥷", "drops": ["Ninja Star", "Shadow Cloak", "Poison Vial"] },
-  { "name": "Zombie", "level": 65, "hp": 200, "exp": 200, "gold": "40-80", "sprite": "🧟‍♂️", "drops": ["Zombie Brain", "Rotten Flesh", "Health Potion"] },
-  { "name": "Skeleton", "level": 75, "hp": 300, "exp": 250, "gold": "40-120", "sprite": "💀", "drops": ["Bone", "Skeleton Skull", "Iron Sword"] },
-  { "name": "Skeleton Archer", "level": 80, "hp": 300, "exp": 270, "gold": "50-120", "sprite": "🏹", "drops": ["Bone Arrow", "Skeleton Skull", "Iron Bow"] },
-  { "name": "Skeleton Warrior", "level": 90, "hp": 375, "exp": 300, "gold": "50-120", "sprite": "⚔️", "drops": ["Bone Sword", "Skeleton Skull", "Iron Armor"] },
-  { "name": "Vampire", "level": 100, "hp": 450, "exp": 375, "gold": "60-140", "sprite": "🧛", "drops": ["Vampire Fang", "Blood Vial", "Vampire Cloak"] },
-  { "name": "Vampire", "level": 110, "hp": 530, "exp": 430, "gold": "80-150", "sprite": "🧛", "drops": ["Vampire Fang", "Blood Vial", "Vampire Cloak"] },
-  { "name": "Drow Assassin", "level": 120, "hp": 620, "exp": 490, "gold": "100-160", "sprite": "🗡️", "drops": ["Drow Dagger", "Dark Elven Cloak", "Poison Vial"] },
-  { "name": "Drow Ranger", "level": 125, "hp": 600, "exp": 530, "gold": "100-160", "sprite": "🏹", "drops": ["Drow Bow", "Dark Elven Cloak", "Elven Arrow"] },
-  { "name": "Drow Mage", "level": 130, "hp": 600, "exp": 550, "gold": "100-200", "sprite": "🔮", "drops": ["Drow Staff", "Dark Elven Robe", "Mana Potion"] },
-  { "name": "Drow Fighter", "level": 135, "hp": 680, "exp": 580, "gold": "100-200", "sprite": "⚔️", "drops": ["Drow Sword", "Dark Elven Armor", "Elven Shield"] },
-  { "name": "Drow Sorceress", "level": 140, "hp": 600, "exp": 620, "gold": "100-200", "sprite": "✨", "drops": ["Drow Wand", "Dark Elven Robe", "Magic Crystal"] },
-  { "name": "Lizard Warrior", "level": 150, "hp": 680, "exp": 640, "gold": "100-210", "sprite": "🦎", "drops": ["Lizard Scale", "Lizard Sword", "Scale Armor"] },
-  { "name": "Lizard Archer", "level": 160, "hp": 650, "exp": 700, "gold": "100-230", "sprite": "🏹", "drops": ["Lizard Scale", "Lizard Bow", "Scale Armor"] },
-  { "name": "Lizard Shaman", "level": 170, "hp": 600, "exp": 740, "gold": "100-230", "sprite": "🔮", "drops": ["Lizard Scale", "Lizard Staff", "Shaman Robe"] },
-  { "name": "Lizard Captain", "level": 180, "hp": 815, "exp": 770, "gold": "100-250", "sprite": "🛡️", "drops": ["Lizard Scale", "Captain Sword", "Captain Armor"] },
-  { "name": "Lizard High Shaman", "level": 190, "hp": 740, "exp": 800, "gold": "100-250", "sprite": "🔮", "drops": ["Lizard Scale", "High Shaman Staff", "Shaman Robe"] },
-  { "name": "Djinn", "level": 150, "hp": 680, "exp": 640, "gold": "100-210", "sprite": "🧞", "drops": ["Magic Lamp", "Djinn Essence", "Magic Crystal"] },
-  { "name": "Dead Eyes", "level": 170, "hp": 600, "exp": 640, "gold": "100-210", "sprite": "👁️", "drops": ["Dead Eye", "Cursed Scroll", "Dark Essence"] },
-  { "name": "Gargoyle", "level": 190, "hp": 740, "exp": 800, "gold": "100-250", "sprite": "🪨", "drops": ["Stone Fragment", "Gargoyle Wing", "Ancient Stone"] },
-  { "name": "Minotaur", "level": 225, "hp": 4250, "exp": 2500, "gold": "100-300", "sprite": "🐂", "drops": ["Minotaur Horn", "Minotaur Axe", "Heavy Armor"] },
-  { "name": "Minotaur", "level": 250, "hp": 5000, "exp": 3000, "gold": "100-320", "sprite": "🐂", "drops": ["Minotaur Horn", "Minotaur Axe", "Heavy Armor"] },
-  { "name": "Minotaur", "level": 275, "hp": 5750, "exp": 3500, "gold": "?", "sprite": "🐂", "drops": ["Minotaur Horn", "Minotaur Axe", "Heavy Armor"] },
-  { "name": "Dragon Hatchling", "level": 240, "hp": 10000, "exp": 5500, "gold": "?", "sprite": "🐉", "drops": ["Dragon Scale", "Dragon Egg Fragment", "Fire Essence"] },
-  { "name": "Dragon", "level": 250, "hp": 20000, "exp": 11000, "gold": "?", "sprite": "🐉", "drops": ["Dragon Scale", "Dragon Claw", "Fire Essence", "Dragon Armor"] },
-  { "name": "Dragon Warden", "level": 280, "hp": 30000, "exp": 17000, "gold": "?", "sprite": "🐉", "drops": ["Dragon Scale", "Dragon Claw", "Fire Essence", "Warden Armor"] },
-  { "name": "Ice Elemental", "level": 300, "hp": 40000, "exp": 26500, "gold": "?", "sprite": "❄️", "drops": ["Ice Shard", "Frozen Essence", "Ice Armor"] },
-  { "name": "Ice Dragon", "level": 320, "hp": 45000, "exp": 31000, "gold": "?", "sprite": "🐉", "drops": ["Ice Dragon Scale", "Ice Dragon Claw", "Frozen Essence", "Ice Dragon Armor"] },
-  { "name": "Yeti", "level": 350, "hp": 55000, "exp": 35000, "gold": "?", "sprite": "🧊", "drops": ["Yeti Fur", "Ice Crystal", "Yeti Claw"] },
-  { "name": "Lava Golem", "level": 375, "hp": 65000, "exp": 64000, "gold": "?", "sprite": "🌋", "drops": ["Lava Core", "Fire Crystal", "Molten Rock"] },
-  { "name": "Orthrus", "level": 400, "hp": 75000, "exp": 76000, "gold": "?", "sprite": "🐕", "drops": ["Orthrus Fang", "Cerberus Collar", "Hell Essence"] },
-  { "name": "Demon", "level": 450, "hp": 100000, "exp": 250000, "gold": "?", "sprite": "😈", "drops": ["Demon Horn", "Hellfire Sword", "Demon Armor", "Soul Essence"] }
+  {
+    "name": "Rat",
+    "level": 1,
+    "hp": 25,
+    "exp": 5,
+    "gold": "1-4",
+    "sprite": "🐀",
+    "drops": [
+      "rat_tail",
+      "small_health_potion"
+    ]
+  },
+  {
+    "name": "Rat 2",
+    "level": 3,
+    "hp": 35,
+    "exp": 8,
+    "gold": "1-4",
+    "sprite": "🐀",
+    "drops": [
+      "rat_tail",
+      "small_health_potion"
+    ]
+  },
+  {
+    "name": "Crow",
+    "level": 6,
+    "hp": 40,
+    "exp": 12,
+    "gold": "6-10",
+    "sprite": "🐦",
+    "drops": [
+      "crow_feather",
+      "small_mana_potion"
+    ]
+  },
+  {
+    "name": "Wolf",
+    "level": 9,
+    "hp": 50,
+    "exp": 18,
+    "gold": "8-12",
+    "sprite": "🐺",
+    "drops": [
+      "wolf_pelt",
+      "leather_boots"
+    ]
+  },
+  {
+    "name": "Scorpion",
+    "level": 12,
+    "hp": 50,
+    "exp": 20,
+    "gold": "8-12",
+    "sprite": "🦂",
+    "drops": [
+      "scorpion_stinger",
+      "poison_potion"
+    ]
+  },
+  {
+    "name": "Cobra",
+    "level": 13,
+    "hp": 50,
+    "exp": 22,
+    "gold": "10-14",
+    "sprite": "🐍",
+    "drops": [
+      "snake_skin",
+      "poison_potion"
+    ]
+  },
+  {
+    "name": "Worm",
+    "level": 14,
+    "hp": 55,
+    "exp": 25,
+    "gold": "10-14",
+    "sprite": "🪱",
+    "drops": [
+      "worm_meat",
+      "health_potion"
+    ]
+  },
+  {
+    "name": "Goblin",
+    "level": 15,
+    "hp": 60,
+    "exp": 30,
+    "gold": "16-20",
+    "sprite": "👺",
+    "drops": [
+      "goblin_ear",
+      "bronze_sword",
+      "leather_armor"
+    ]
+  },
+  {
+    "name": "Mummy",
+    "level": 25,
+    "hp": 80,
+    "exp": 50,
+    "gold": "17-28",
+    "sprite": "🧟",
+    "drops": [
+      "mummy_wrapping",
+      "ancient_scroll"
+    ]
+  },
+  {
+    "name": "Pharaoh",
+    "level": 35,
+    "hp": 100,
+    "exp": 75,
+    "gold": "21-44",
+    "sprite": "👑",
+    "drops": [
+      "pharaoh_crown",
+      "gold_amulet",
+      "ancient_scroll"
+    ]
+  },
+  {
+    "name": "Assassin",
+    "level": 45,
+    "hp": 120,
+    "exp": 125,
+    "gold": "30-60",
+    "sprite": "🗡️",
+    "drops": [
+      "assassin_dagger",
+      "shadow_cloak",
+      "poison_vial"
+    ]
+  },
+  {
+    "name": "Assassin",
+    "level": 50,
+    "hp": 140,
+    "exp": 112,
+    "gold": "30-60",
+    "sprite": "🗡️",
+    "drops": [
+      "assassin_dagger",
+      "shadow_cloak",
+      "poison_vial"
+    ]
+  },
+  {
+    "name": "Assassin Ninja",
+    "level": 55,
+    "hp": 180,
+    "exp": 200,
+    "gold": "30-60",
+    "sprite": "🥷",
+    "drops": [
+      "ninja_star",
+      "shadow_cloak",
+      "poison_vial"
+    ]
+  },
+  {
+    "name": "Zombie",
+    "level": 65,
+    "hp": 200,
+    "exp": 200,
+    "gold": "40-80",
+    "sprite": "🧟‍♂️",
+    "drops": [
+      "zombie_brain",
+      "rotten_flesh",
+      "health_potion"
+    ]
+  },
+  {
+    "name": "Skeleton",
+    "level": 75,
+    "hp": 300,
+    "exp": 250,
+    "gold": "40-120",
+    "sprite": "💀",
+    "drops": [
+      "bone",
+      "skeleton_skull",
+      "iron_sword"
+    ]
+  },
+  {
+    "name": "Skeleton Archer",
+    "level": 80,
+    "hp": 300,
+    "exp": 270,
+    "gold": "50-120",
+    "sprite": "🏹",
+    "drops": [
+      "bone_arrow",
+      "skeleton_skull",
+      "iron_bow"
+    ]
+  },
+  {
+    "name": "Skeleton Warrior",
+    "level": 90,
+    "hp": 375,
+    "exp": 300,
+    "gold": "50-120",
+    "sprite": "⚔️",
+    "drops": [
+      "bone_sword",
+      "skeleton_skull",
+      "iron_armor"
+    ]
+  },
+  {
+    "name": "Vampire",
+    "level": 100,
+    "hp": 450,
+    "exp": 375,
+    "gold": "60-140",
+    "sprite": "🧛",
+    "drops": [
+      "vampire_fang",
+      "blood_vial",
+      "vampire_cloak"
+    ]
+  },
+  {
+    "name": "Vampire",
+    "level": 110,
+    "hp": 530,
+    "exp": 430,
+    "gold": "80-150",
+    "sprite": "🧛",
+    "drops": [
+      "vampire_fang",
+      "blood_vial",
+      "vampire_cloak"
+    ]
+  },
+  {
+    "name": "Drow Assassin",
+    "level": 120,
+    "hp": 620,
+    "exp": 490,
+    "gold": "100-160",
+    "sprite": "🗡️",
+    "drops": [
+      "drow_dagger",
+      "dark_elven_cloak",
+      "poison_vial"
+    ]
+  },
+  {
+    "name": "Drow Ranger",
+    "level": 125,
+    "hp": 600,
+    "exp": 530,
+    "gold": "100-160",
+    "sprite": "🏹",
+    "drops": [
+      "drow_bow",
+      "dark_elven_cloak",
+      "elven_arrow"
+    ]
+  },
+  {
+    "name": "Drow Mage",
+    "level": 130,
+    "hp": 600,
+    "exp": 550,
+    "gold": "100-200",
+    "sprite": "🔮",
+    "drops": [
+      "drow_staff",
+      "dark_elven_robe",
+      "mana_potion"
+    ]
+  },
+  {
+    "name": "Drow Fighter",
+    "level": 135,
+    "hp": 680,
+    "exp": 580,
+    "gold": "100-200",
+    "sprite": "⚔️",
+    "drops": [
+      "drow_sword",
+      "dark_elven_armor",
+      "elven_shield"
+    ]
+  },
+  {
+    "name": "Drow Sorceress",
+    "level": 140,
+    "hp": 600,
+    "exp": 620,
+    "gold": "100-200",
+    "sprite": "✨",
+    "drops": [
+      "drow_wand",
+      "dark_elven_robe",
+      "magic_crystal"
+    ]
+  },
+  {
+    "name": "Lizard Warrior",
+    "level": 150,
+    "hp": 680,
+    "exp": 640,
+    "gold": "100-210",
+    "sprite": "🦎",
+    "drops": [
+      "lizard_scale",
+      "lizard_sword",
+      "scale_armor"
+    ]
+  },
+  {
+    "name": "Lizard Archer",
+    "level": 160,
+    "hp": 650,
+    "exp": 700,
+    "gold": "100-230",
+    "sprite": "🏹",
+    "drops": [
+      "lizard_scale",
+      "lizard_bow",
+      "scale_armor"
+    ]
+  },
+  {
+    "name": "Lizard Shaman",
+    "level": 170,
+    "hp": 600,
+    "exp": 740,
+    "gold": "100-230",
+    "sprite": "🔮",
+    "drops": [
+      "lizard_scale",
+      "lizard_staff",
+      "shaman_robe"
+    ]
+  },
+  {
+    "name": "Lizard Captain",
+    "level": 180,
+    "hp": 815,
+    "exp": 770,
+    "gold": "100-250",
+    "sprite": "🛡️",
+    "drops": [
+      "lizard_scale",
+      "captain_sword",
+      "captain_armor"
+    ]
+  },
+  {
+    "name": "Lizard High Shaman",
+    "level": 190,
+    "hp": 740,
+    "exp": 800,
+    "gold": "100-250",
+    "sprite": "🔮",
+    "drops": [
+      "lizard_scale",
+      "high_shaman_staff",
+      "shaman_robe"
+    ]
+  },
+  {
+    "name": "Djinn",
+    "level": 150,
+    "hp": 680,
+    "exp": 640,
+    "gold": "100-210",
+    "sprite": "🧞",
+    "drops": [
+      "magic_lamp",
+      "djinn_essence",
+      "magic_crystal"
+    ]
+  },
+  {
+    "name": "Dead Eyes",
+    "level": 170,
+    "hp": 600,
+    "exp": 640,
+    "gold": "100-210",
+    "sprite": "👁️",
+    "drops": [
+      "dead_eye",
+      "cursed_scroll",
+      "dark_essence"
+    ]
+  },
+  {
+    "name": "Gargoyle",
+    "level": 190,
+    "hp": 740,
+    "exp": 800,
+    "gold": "100-250",
+    "sprite": "🪨",
+    "drops": [
+      "stone_fragment",
+      "gargoyle_wing",
+      "ancient_stone"
+    ]
+  },
+  {
+    "name": "Minotaur",
+    "level": 225,
+    "hp": 4250,
+    "exp": 2500,
+    "gold": "100-300",
+    "sprite": "🐂",
+    "drops": [
+      "minotaur_horn",
+      "minotaur_axe",
+      "heavy_armor"
+    ]
+  },
+  {
+    "name": "Minotaur",
+    "level": 250,
+    "hp": 5000,
+    "exp": 3000,
+    "gold": "100-320",
+    "sprite": "🐂",
+    "drops": [
+      "minotaur_horn",
+      "minotaur_axe",
+      "heavy_armor"
+    ]
+  },
+  {
+    "name": "Minotaur",
+    "level": 275,
+    "hp": 5750,
+    "exp": 3500,
+    "gold": "?",
+    "sprite": "🐂",
+    "drops": [
+      "minotaur_horn",
+      "minotaur_axe",
+      "heavy_armor"
+    ]
+  },
+  {
+    "name": "Dragon Hatchling",
+    "level": 240,
+    "hp": 10000,
+    "exp": 5500,
+    "gold": "?",
+    "sprite": "🐉",
+    "drops": [
+      "dragon_scale",
+      "dragon_egg_fragment",
+      "fire_essence"
+    ]
+  },
+  {
+    "name": "Dragon",
+    "level": 250,
+    "hp": 20000,
+    "exp": 11000,
+    "gold": "?",
+    "sprite": "🐉",
+    "drops": [
+      "dragon_scale",
+      "dragon_claw",
+      "fire_essence",
+      "dragon_armor"
+    ]
+  },
+  {
+    "name": "Dragon Warden",
+    "level": 280,
+    "hp": 30000,
+    "exp": 17000,
+    "gold": "?",
+    "sprite": "🐉",
+    "drops": [
+      "dragon_scale",
+      "dragon_claw",
+      "fire_essence",
+      "warden_armor"
+    ]
+  },
+  {
+    "name": "Ice Elemental",
+    "level": 300,
+    "hp": 40000,
+    "exp": 26500,
+    "gold": "?",
+    "sprite": "❄️",
+    "drops": [
+      "ice_shard",
+      "frozen_essence",
+      "ice_armor"
+    ]
+  },
+  {
+    "name": "Ice Dragon",
+    "level": 320,
+    "hp": 45000,
+    "exp": 31000,
+    "gold": "?",
+    "sprite": "🐉",
+    "drops": [
+      "ice_dragon_scale",
+      "ice_dragon_claw",
+      "frozen_essence",
+      "ice_dragon_armor"
+    ]
+  },
+  {
+    "name": "Yeti",
+    "level": 350,
+    "hp": 55000,
+    "exp": 35000,
+    "gold": "?",
+    "sprite": "🧊",
+    "drops": [
+      "yeti_fur",
+      "ice_crystal",
+      "yeti_claw"
+    ]
+  },
+  {
+    "name": "Lava Golem",
+    "level": 375,
+    "hp": 65000,
+    "exp": 64000,
+    "gold": "?",
+    "sprite": "🌋",
+    "drops": [
+      "lava_core",
+      "fire_crystal",
+      "molten_rock"
+    ]
+  },
+  {
+    "name": "Orthrus",
+    "level": 400,
+    "hp": 75000,
+    "exp": 76000,
+    "gold": "?",
+    "sprite": "🐕",
+    "drops": [
+      "orthrus_fang",
+      "cerberus_collar",
+      "hell_essence"
+    ]
+  },
+  {
+    "name": "Demon",
+    "level": 450,
+    "hp": 100000,
+    "exp": 250000,
+    "gold": "?",
+    "sprite": "😈",
+    "drops": [
+      "demon_horn",
+      "hellfire_sword",
+      "demon_armor",
+      "soul_essence"
+    ]
+  }
 ]

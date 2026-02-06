@@ -1,140 +1,1966 @@
 {
-  "Rat Tail": { "type": "Material", "description": "Cauda de rato, pode ser usada em crafting.", "rarity": "Common" },
-  "Small Health Potion": { "type": "Consumable", "description": "Restaura uma pequena quantidade de vida.", "rarity": "Common" },
-  "Crow Feather": { "type": "Material", "description": "Pena de corvo, usada em poções e crafting.", "rarity": "Common" },
-  "Small Mana Potion": { "type": "Consumable", "description": "Restaura uma pequena quantidade de mana.", "rarity": "Common" },
-  "Wolf Pelt": { "type": "Material", "description": "Pele de lobo, usada para criar armaduras leves.", "rarity": "Common" },
-  "Leather Boots": { "type": "Equipment", "description": "Botas de couro básicas.", "rarity": "Common" },
-  "Scorpion Stinger": { "type": "Material", "description": "Ferrão de escorpião venenoso.", "rarity": "Uncommon" },
-  "Poison Potion": { "type": "Consumable", "description": "Poção venenosa que causa dano ao longo do tempo.", "rarity": "Uncommon" },
-  "Snake Skin": { "type": "Material", "description": "Pele de cobra, usada em crafting.", "rarity": "Common" },
-  "Worm Meat": { "type": "Material", "description": "Carne de verme, pode ser consumida.", "rarity": "Common" },
-  "Health Potion": { "type": "Consumable", "description": "Restaura uma quantidade moderada de vida.", "rarity": "Common" },
-  "Goblin Ear": { "type": "Material", "description": "Orelha de goblin, troféu de caça.", "rarity": "Common" },
-  "Bronze Sword": { "type": "Weapon", "description": "Espada de bronze básica.", "rarity": "Common" },
-  "Leather Armor": { "type": "Armor", "description": "Armadura de couro básica.", "rarity": "Common" },
-  "Mummy Wrapping": { "type": "Material", "description": "Faixas de múmia antigas.", "rarity": "Uncommon" },
-  "Ancient Scroll": { "type": "Quest Item", "description": "Pergaminho antigo com escritos misteriosos.", "rarity": "Rare" },
-  "Pharaoh Crown": { "type": "Equipment", "description": "Coroa do faraó, item raro.", "rarity": "Rare" },
-  "Gold Amulet": { "type": "Accessory", "description": "Amuleto de ouro que aumenta atributos.", "rarity": "Rare" },
-  "Assassin Dagger": { "type": "Weapon", "description": "Adaga afiada de assassino.", "rarity": "Uncommon" },
-  "Shadow Cloak": { "type": "Armor", "description": "Manto das sombras que aumenta furtividade.", "rarity": "Uncommon" },
-  "Poison Vial": { "type": "Consumable", "description": "Frasco de veneno concentrado.", "rarity": "Uncommon" },
-  "Ninja Star": { "type": "Weapon", "description": "Estrela ninja arremessável.", "rarity": "Uncommon" },
-  "Zombie Brain": { "type": "Material", "description": "Cérebro de zumbi, usado em poções.", "rarity": "Uncommon" },
-  "Rotten Flesh": { "type": "Material", "description": "Carne podre de zumbi.", "rarity": "Common" },
-  "Bone": { "type": "Material", "description": "Osso de esqueleto.", "rarity": "Common" },
-  "Skeleton Skull": { "type": "Material", "description": "Crânio de esqueleto.", "rarity": "Uncommon" },
-  "Iron Sword": { "type": "Weapon", "description": "Espada de ferro resistente.", "rarity": "Common" },
-  "Bone Arrow": { "type": "Ammunition", "description": "Flecha feita de osso.", "rarity": "Common" },
-  "Iron Bow": { "type": "Weapon", "description": "Arco de ferro.", "rarity": "Common" },
-  "Bone Sword": { "type": "Weapon", "description": "Espada feita de osso.", "rarity": "Uncommon" },
-  "Iron Armor": { "type": "Armor", "description": "Armadura de ferro.", "rarity": "Common" },
-  "Vampire Fang": { "type": "Material", "description": "Presas de vampiro.", "rarity": "Rare" },
-  "Blood Vial": { "type": "Consumable", "description": "Frasco de sangue de vampiro.", "rarity": "Rare" },
-  "Vampire Cloak": { "type": "Armor", "description": "Manto de vampiro que aumenta regeneração.", "rarity": "Rare" },
-  "Drow Dagger": { "type": "Weapon", "description": "Adaga élfica das trevas.", "rarity": "Rare" },
-  "Dark Elven Cloak": { "type": "Armor", "description": "Manto élfico das trevas.", "rarity": "Rare" },
-  "Drow Bow": { "type": "Weapon", "description": "Arco élfico das trevas.", "rarity": "Rare" },
-  "Elven Arrow": { "type": "Ammunition", "description": "Flecha élfica precisa.", "rarity": "Uncommon" },
-  "Drow Staff": { "type": "Weapon", "description": "Cajado élfico das trevas.", "rarity": "Rare" },
-  "Dark Elven Robe": { "type": "Armor", "description": "Vestes élficas das trevas.", "rarity": "Rare" },
-  "Mana Potion": { "type": "Consumable", "description": "Restaura uma quantidade moderada de mana.", "rarity": "Common" },
-  "Drow Sword": { "type": "Weapon", "description": "Espada élfica das trevas.", "rarity": "Rare" },
-  "Dark Elven Armor": { "type": "Armor", "description": "Armadura élfica das trevas.", "rarity": "Rare" },
-  "Elven Shield": { "type": "Shield", "description": "Escudo élfico resistente.", "rarity": "Rare" },
-  "Drow Wand": { "type": "Weapon", "description": "Varinha élfica das trevas.", "rarity": "Rare" },
-  "Magic Crystal": { "type": "Material", "description": "Cristal mágico puro.", "rarity": "Rare" },
-  "Lizard Scale": { "type": "Material", "description": "Escama de lagarto resistente.", "rarity": "Uncommon" },
-  "Lizard Sword": { "type": "Weapon", "description": "Espada feita de escamas de lagarto.", "rarity": "Uncommon" },
-  "Scale Armor": { "type": "Armor", "description": "Armadura feita de escamas.", "rarity": "Uncommon" },
-  "Lizard Bow": { "type": "Weapon", "description": "Arco de lagarto.", "rarity": "Uncommon" },
-  "Lizard Staff": { "type": "Weapon", "description": "Cajado de lagarto xamã.", "rarity": "Uncommon" },
-  "Shaman Robe": { "type": "Armor", "description": "Vestes de xamã.", "rarity": "Uncommon" },
-  "Captain Sword": { "type": "Weapon", "description": "Espada do capitão lagarto.", "rarity": "Rare" },
-  "Captain Armor": { "type": "Armor", "description": "Armadura do capitão lagarto.", "rarity": "Rare" },
-  "High Shaman Staff": { "type": "Weapon", "description": "Cajado do grande xamã.", "rarity": "Rare" },
-  "Magic Lamp": { "type": "Quest Item", "description": "Lâmpada mágica de gênio.", "rarity": "Rare" },
-  "Djinn Essence": { "type": "Material", "description": "Essência de gênio.", "rarity": "Rare" },
-  "Dead Eye": { "type": "Material", "description": "Olho morto que vê além.", "rarity": "Rare" },
-  "Cursed Scroll": { "type": "Quest Item", "description": "Pergaminho amaldiçoado.", "rarity": "Rare" },
-  "Dark Essence": { "type": "Material", "description": "Essência das trevas pura.", "rarity": "Epic" },
-  "Stone Fragment": { "type": "Material", "description": "Fragmento de pedra de gárgula.", "rarity": "Uncommon" },
-  "Gargoyle Wing": { "type": "Material", "description": "Asa de gárgula.", "rarity": "Rare" },
-  "Ancient Stone": { "type": "Material", "description": "Pedra antiga com poder mágico.", "rarity": "Rare" },
-  "Minotaur Horn": { "type": "Material", "description": "Chifre de minotauro poderoso.", "rarity": "Rare" },
-  "Minotaur Axe": { "type": "Weapon", "description": "Machado de minotauro devastador.", "rarity": "Epic" },
-  "Heavy Armor": { "type": "Armor", "description": "Armadura pesada e resistente.", "rarity": "Rare" },
-  "Dragon Scale": { "type": "Material", "description": "Escama de dragão extremamente resistente.", "rarity": "Epic" },
-  "Dragon Egg Fragment": { "type": "Material", "description": "Fragmento de ovo de dragão.", "rarity": "Epic" },
-  "Fire Essence": { "type": "Material", "description": "Essência de fogo puro.", "rarity": "Epic" },
-  "Dragon Claw": { "type": "Material", "description": "Garra de dragão afiada.", "rarity": "Epic" },
-  "Dragon Armor": { "type": "Armor", "description": "Armadura feita de escamas de dragão.", "rarity": "Epic" },
-  "Warden Armor": { "type": "Armor", "description": "Armadura do guardião de dragões.", "rarity": "Epic" },
-  "Ice Shard": { "type": "Material", "description": "Fragmento de gelo mágico.", "rarity": "Epic" },
-  "Frozen Essence": { "type": "Material", "description": "Essência de gelo congelada.", "rarity": "Epic" },
-  "Ice Armor": { "type": "Armor", "description": "Armadura de gelo resistente.", "rarity": "Epic" },
-  "Ice Dragon Scale": { "type": "Material", "description": "Escama de dragão de gelo.", "rarity": "Epic" },
-  "Ice Dragon Claw": { "type": "Material", "description": "Garra de dragão de gelo.", "rarity": "Epic" },
-  "Ice Dragon Armor": { "type": "Armor", "description": "Armadura de dragão de gelo.", "rarity": "Epic" },
-  "Yeti Fur": { "type": "Material", "description": "Pelo de yeti quente e resistente.", "rarity": "Epic" },
-  "Ice Crystal": { "type": "Material", "description": "Cristal de gelo puro.", "rarity": "Epic" },
-  "Yeti Claw": { "type": "Material", "description": "Garra de yeti afiada.", "rarity": "Epic" },
-  "Lava Core": { "type": "Material", "description": "Núcleo de lava em chamas.", "rarity": "Epic" },
-  "Fire Crystal": { "type": "Material", "description": "Cristal de fogo puro.", "rarity": "Epic" },
-  "Molten Rock": { "type": "Material", "description": "Rocha derretida incandescente.", "rarity": "Epic" },
-  "Orthrus Fang": { "type": "Material", "description": "Presas de Orthrus.", "rarity": "Epic" },
-  "Cerberus Collar": { "type": "Accessory", "description": "Coleira de Cérbero que aumenta resistência.", "rarity": "Legendary" },
-  "Hell Essence": { "type": "Material", "description": "Essência do inferno.", "rarity": "Epic" },
-  "Demon Horn": { "type": "Material", "description": "Chifre de demônio poderoso.", "rarity": "Legendary" },
-  "Hellfire Sword": { "type": "Weapon", "description": "Espada de fogo infernal devastadora.", "rarity": "Legendary" },
-  "Demon Armor": { "type": "Armor", "description": "Armadura demoníaca poderosa.", "rarity": "Legendary" },
-  "Soul Essence": { "type": "Material", "description": "Essência de alma pura.", "rarity": "Legendary" },
-  "Goblin Lord Crown": { "type": "Equipment", "description": "Coroa do Lord Goblin, aumenta atributos significativamente.", "rarity": "Epic" },
-  "Lord's Sword": { "type": "Weapon", "description": "Espada poderosa do Lord Goblin.", "rarity": "Epic" },
-  "Cursed Blade": { "type": "Weapon", "description": "Lâmina amaldiçoada de Kamon.", "rarity": "Epic" },
-  "Kamon's Mask": { "type": "Equipment", "description": "Máscara amaldiçoada de Kamon.", "rarity": "Epic" },
-  "Vampire King Crown": { "type": "Equipment", "description": "Coroa do Rei Vampiro, item extremamente raro.", "rarity": "Legendary" },
-  "Royal Blood Vial": { "type": "Consumable", "description": "Frasco de sangue real de vampiro.", "rarity": "Legendary" },
-  "Vampire King Cloak": { "type": "Armor", "description": "Manto real do Rei Vampiro.", "rarity": "Legendary" },
-  "Queen's Crown": { "type": "Equipment", "description": "Coroa da Rainha Drow.", "rarity": "Legendary" },
-  "Royal Drow Staff": { "type": "Weapon", "description": "Cajado real da Rainha Drow.", "rarity": "Legendary" },
-  "Queen's Robe": { "type": "Armor", "description": "Vestes reais da Rainha Drow.", "rarity": "Legendary" },
-  "General's Sword": { "type": "Weapon", "description": "Espada do General Krinok.", "rarity": "Epic" },
-  "Krinok's Armor": { "type": "Armor", "description": "Armadura do General Krinok.", "rarity": "Epic" },
-  "Military Badge": { "type": "Accessory", "description": "Insígnia militar do general.", "rarity": "Rare" },
-  "Goliath's Hammer": { "type": "Weapon", "description": "Martelo gigante de Goliath.", "rarity": "Epic" },
-  "Stone Armor": { "type": "Armor", "description": "Armadura de pedra de Goliath.", "rarity": "Epic" },
-  "Giant's Heart": { "type": "Material", "description": "Coração de gigante poderoso.", "rarity": "Epic" },
-  "Bravehorn Axe": { "type": "Weapon", "description": "Machado lendário de Zarron.", "rarity": "Legendary" },
-  "Zarron's Armor": { "type": "Armor", "description": "Armadura lendária de Zarron.", "rarity": "Legendary" },
-  "Legendary Horn": { "type": "Material", "description": "Chifre lendário de Zarron.", "rarity": "Legendary" },
-  "Three-Headed Crown": { "type": "Equipment", "description": "Coroa de três cabeças de Cérbero.", "rarity": "Legendary" },
-  "Slime Crown": { "type": "Equipment", "description": "Coroa de slime do Lord.", "rarity": "Epic" },
-  "Gelatinous Armor": { "type": "Armor", "description": "Armadura gelatinosa do Slime Lord.", "rarity": "Epic" },
-  "Slime Essence": { "type": "Material", "description": "Essência pura de slime.", "rarity": "Epic" },
-  "Pumpkin Head": { "type": "Equipment", "description": "Cabeça de abóbora do Halloween, item exclusivo de evento.", "rarity": "Epic" },
-  "Halloween Candy": { "type": "Consumable", "description": "Doce especial do Halloween que restaura vida e mana.", "rarity": "Rare" },
-  "Wicked Staff": { "type": "Weapon", "description": "Cajado maléfico do Wicked Pumpkin.", "rarity": "Epic" },
-  "Skull Mask": { "type": "Equipment", "description": "Máscara de caveira do Dia dos Mortos.", "rarity": "Epic" },
-  "Day of Dead Outfit": { "type": "Armor", "description": "Traje tradicional do Dia dos Mortos.", "rarity": "Epic" },
-  "Skeleton Key": { "type": "Quest Item", "description": "Chave esquelética que abre portais especiais.", "rarity": "Rare" },
-  "Willow Branch": { "type": "Material", "description": "Ramo da árvore assombrada.", "rarity": "Rare" },
-  "Ghost Essence": { "type": "Material", "description": "Essência de fantasma pura.", "rarity": "Epic" },
-  "Haunted Wood": { "type": "Material", "description": "Madeira assombrada com propriedades mágicas.", "rarity": "Rare" },
-  "Snowman Hat": { "type": "Equipment", "description": "Chapéu do boneco de neve malvado.", "rarity": "Epic" },
-  "Ice Carrot": { "type": "Material", "description": "Cenoura de gelo congelada.", "rarity": "Rare" },
-  "Frozen Heart": { "type": "Material", "description": "Coração congelado do Evil Snowman.", "rarity": "Epic" },
-  "Santa Hat": { "type": "Equipment", "description": "Chapéu do Papai Noel malvado.", "rarity": "Epic" },
-  "Coal Bag": { "type": "Consumable", "description": "Saco de carvão do Evil Santa.", "rarity": "Rare" },
-  "Christmas Gift": { "type": "Quest Item", "description": "Presente especial de Natal.", "rarity": "Epic" },
-  "Rabbit Ears": { "type": "Equipment", "description": "Orelhas de coelho da Páscoa.", "rarity": "Epic" },
-  "Easter Egg": { "type": "Consumable", "description": "Ovo de Páscoa especial que dá bônus temporários.", "rarity": "Rare" },
-  "Carrot Staff": { "type": "Weapon", "description": "Cajado em forma de cenoura.", "rarity": "Epic" },
-  "Devourer Scale": { "type": "Material", "description": "Escama do Devorador extremamente rara.", "rarity": "Legendary" },
-  "Drakon's Claw": { "type": "Material", "description": "Garra poderosa de Drakon.", "rarity": "Legendary" },
-  "Devourer Armor": { "type": "Armor", "description": "Armadura do Devorador lendária.", "rarity": "Legendary" },
-  "Rat King Crown": { "type": "Equipment", "description": "Coroa do Rei dos Ratos.", "rarity": "Epic" },
-  "Royal Rat Tail": { "type": "Material", "description": "Cauda real do Rat King.", "rarity": "Epic" },
-  "King's Scepter": { "type": "Weapon", "description": "Cetro real do Rat King.", "rarity": "Epic" }
+  "rat_tail": {
+    "id": "rat_tail",
+    "name": "Rat Tail",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "other",
+    "description": "Cauda de rato, pode ser usada em crafting.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "rat",
+      "rat_2"
+    ],
+    "image": "images/items/rat_tail.png"
+  },
+  "small_health_potion": {
+    "id": "small_health_potion",
+    "name": "Small Health Potion",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "other",
+    "description": "Restaura uma pequena quantidade de vida.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "rat",
+      "rat_2"
+    ],
+    "image": "images/items/small_health_potion.png"
+  },
+  "crow_feather": {
+    "id": "crow_feather",
+    "name": "Crow Feather",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "other",
+    "description": "Pena de corvo, usada em poções e crafting.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "crow"
+    ],
+    "image": "images/items/crow_feather.png"
+  },
+  "small_mana_potion": {
+    "id": "small_mana_potion",
+    "name": "Small Mana Potion",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "other",
+    "description": "Restaura uma pequena quantidade de mana.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "crow"
+    ],
+    "image": "images/items/small_mana_potion.png"
+  },
+  "wolf_pelt": {
+    "id": "wolf_pelt",
+    "name": "Wolf Pelt",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "other",
+    "description": "Pele de lobo, usada para criar armaduras leves.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "wolf"
+    ],
+    "image": "images/items/wolf_pelt.png"
+  },
+  "leather_boots": {
+    "id": "leather_boots",
+    "name": "Leather Boots",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "other",
+    "description": "Botas de couro básicas.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "wolf"
+    ],
+    "image": "images/items/leather_boots.png"
+  },
+  "scorpion_stinger": {
+    "id": "scorpion_stinger",
+    "name": "Scorpion Stinger",
+    "rarity": "uncommon",
+    "rarityColor": "rarity-green",
+    "type": "other",
+    "description": "Ferrão de escorpião venenoso.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "scorpion"
+    ],
+    "image": "images/items/scorpion_stinger.png"
+  },
+  "poison_potion": {
+    "id": "poison_potion",
+    "name": "Poison Potion",
+    "rarity": "uncommon",
+    "rarityColor": "rarity-green",
+    "type": "other",
+    "description": "Poção venenosa que causa dano ao longo do tempo.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "cobra",
+      "scorpion"
+    ],
+    "image": "images/items/poison_potion.png"
+  },
+  "snake_skin": {
+    "id": "snake_skin",
+    "name": "Snake Skin",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "other",
+    "description": "Pele de cobra, usada em crafting.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "cobra"
+    ],
+    "image": "images/items/snake_skin.png"
+  },
+  "worm_meat": {
+    "id": "worm_meat",
+    "name": "Worm Meat",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "other",
+    "description": "Carne de verme, pode ser consumida.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "worm"
+    ],
+    "image": "images/items/worm_meat.png"
+  },
+  "health_potion": {
+    "id": "health_potion",
+    "name": "Health Potion",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "other",
+    "description": "Restaura uma quantidade moderada de vida.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "worm",
+      "zombie"
+    ],
+    "image": "images/items/health_potion.png"
+  },
+  "goblin_ear": {
+    "id": "goblin_ear",
+    "name": "Goblin Ear",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "other",
+    "description": "Orelha de goblin, troféu de caça.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "goblin"
+    ],
+    "image": "images/items/goblin_ear.png"
+  },
+  "bronze_sword": {
+    "id": "bronze_sword",
+    "name": "Bronze Sword",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "weapon",
+    "description": "Espada de bronze básica.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "goblin"
+    ],
+    "image": "images/items/bronze_sword.png"
+  },
+  "leather_armor": {
+    "id": "leather_armor",
+    "name": "Leather Armor",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "armor",
+    "description": "Armadura de couro básica.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "goblin"
+    ],
+    "image": "images/items/leather_armor.png"
+  },
+  "mummy_wrapping": {
+    "id": "mummy_wrapping",
+    "name": "Mummy Wrapping",
+    "rarity": "uncommon",
+    "rarityColor": "rarity-green",
+    "type": "other",
+    "description": "Faixas de múmia antigas.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "mummy"
+    ],
+    "image": "images/items/mummy_wrapping.png"
+  },
+  "ancient_scroll": {
+    "id": "ancient_scroll",
+    "name": "Ancient Scroll",
+    "rarity": "rare",
+    "rarityColor": "rarity-blue",
+    "type": "other",
+    "description": "Pergaminho antigo com escritos misteriosos.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "mummy",
+      "pharaoh"
+    ],
+    "image": "images/items/ancient_scroll.png"
+  },
+  "pharaoh_crown": {
+    "id": "pharaoh_crown",
+    "name": "Pharaoh Crown",
+    "rarity": "rare",
+    "rarityColor": "rarity-blue",
+    "type": "helmet",
+    "description": "Coroa do faraó, item raro.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "pharaoh"
+    ],
+    "image": "images/items/pharaoh_crown.png"
+  },
+  "gold_amulet": {
+    "id": "gold_amulet",
+    "name": "Gold Amulet",
+    "rarity": "rare",
+    "rarityColor": "rarity-blue",
+    "type": "amulet",
+    "description": "Amuleto de ouro que aumenta atributos.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "pharaoh"
+    ],
+    "image": "images/items/gold_amulet.png"
+  },
+  "assassin_dagger": {
+    "id": "assassin_dagger",
+    "name": "Assassin Dagger",
+    "rarity": "uncommon",
+    "rarityColor": "rarity-green",
+    "type": "weapon",
+    "description": "Adaga afiada de assassino.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "assassin"
+    ],
+    "image": "images/items/assassin_dagger.png"
+  },
+  "shadow_cloak": {
+    "id": "shadow_cloak",
+    "name": "Shadow Cloak",
+    "rarity": "uncommon",
+    "rarityColor": "rarity-green",
+    "type": "armor",
+    "description": "Manto das sombras que aumenta furtividade.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "assassin",
+      "assassin_ninja"
+    ],
+    "image": "images/items/shadow_cloak.png"
+  },
+  "poison_vial": {
+    "id": "poison_vial",
+    "name": "Poison Vial",
+    "rarity": "uncommon",
+    "rarityColor": "rarity-green",
+    "type": "other",
+    "description": "Frasco de veneno concentrado.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "assassin",
+      "assassin_ninja",
+      "drow_assassin"
+    ],
+    "image": "images/items/poison_vial.png"
+  },
+  "ninja_star": {
+    "id": "ninja_star",
+    "name": "Ninja Star",
+    "rarity": "uncommon",
+    "rarityColor": "rarity-green",
+    "type": "other",
+    "description": "Estrela ninja arremessável.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "assassin_ninja"
+    ],
+    "image": "images/items/ninja_star.png"
+  },
+  "zombie_brain": {
+    "id": "zombie_brain",
+    "name": "Zombie Brain",
+    "rarity": "uncommon",
+    "rarityColor": "rarity-green",
+    "type": "other",
+    "description": "Cérebro de zumbi, usado em poções.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "zombie"
+    ],
+    "image": "images/items/zombie_brain.png"
+  },
+  "rotten_flesh": {
+    "id": "rotten_flesh",
+    "name": "Rotten Flesh",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "other",
+    "description": "Carne podre de zumbi.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "zombie"
+    ],
+    "image": "images/items/rotten_flesh.png"
+  },
+  "bone": {
+    "id": "bone",
+    "name": "Bone",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "other",
+    "description": "Osso de esqueleto.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "skeleton"
+    ],
+    "image": "images/items/bone.png"
+  },
+  "skeleton_skull": {
+    "id": "skeleton_skull",
+    "name": "Skeleton Skull",
+    "rarity": "uncommon",
+    "rarityColor": "rarity-green",
+    "type": "other",
+    "description": "Crânio de esqueleto.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "skeleton",
+      "skeleton_archer",
+      "skeleton_warrior"
+    ],
+    "image": "images/items/skeleton_skull.png"
+  },
+  "iron_sword": {
+    "id": "iron_sword",
+    "name": "Iron Sword",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "weapon",
+    "description": "Espada de ferro resistente.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "skeleton"
+    ],
+    "image": "images/items/iron_sword.png"
+  },
+  "bone_arrow": {
+    "id": "bone_arrow",
+    "name": "Bone Arrow",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "other",
+    "description": "Flecha feita de osso.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "skeleton_archer"
+    ],
+    "image": "images/items/bone_arrow.png"
+  },
+  "iron_bow": {
+    "id": "iron_bow",
+    "name": "Iron Bow",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "weapon",
+    "description": "Arco de ferro.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "skeleton_archer"
+    ],
+    "image": "images/items/iron_bow.png"
+  },
+  "bone_sword": {
+    "id": "bone_sword",
+    "name": "Bone Sword",
+    "rarity": "uncommon",
+    "rarityColor": "rarity-green",
+    "type": "weapon",
+    "description": "Espada feita de osso.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "skeleton_warrior"
+    ],
+    "image": "images/items/bone_sword.png"
+  },
+  "iron_armor": {
+    "id": "iron_armor",
+    "name": "Iron Armor",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "armor",
+    "description": "Armadura de ferro.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "skeleton_warrior"
+    ],
+    "image": "images/items/iron_armor.png"
+  },
+  "vampire_fang": {
+    "id": "vampire_fang",
+    "name": "Vampire Fang",
+    "rarity": "rare",
+    "rarityColor": "rarity-blue",
+    "type": "other",
+    "description": "Presas de vampiro.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "vampire"
+    ],
+    "image": "images/items/vampire_fang.png"
+  },
+  "blood_vial": {
+    "id": "blood_vial",
+    "name": "Blood Vial",
+    "rarity": "rare",
+    "rarityColor": "rarity-blue",
+    "type": "other",
+    "description": "Frasco de sangue de vampiro.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "vampire"
+    ],
+    "image": "images/items/blood_vial.png"
+  },
+  "vampire_cloak": {
+    "id": "vampire_cloak",
+    "name": "Vampire Cloak",
+    "rarity": "rare",
+    "rarityColor": "rarity-blue",
+    "type": "armor",
+    "description": "Manto de vampiro que aumenta regeneração.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "vampire"
+    ],
+    "image": "images/items/vampire_cloak.png"
+  },
+  "drow_dagger": {
+    "id": "drow_dagger",
+    "name": "Drow Dagger",
+    "rarity": "rare",
+    "rarityColor": "rarity-blue",
+    "type": "weapon",
+    "description": "Adaga élfica das trevas.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "drow_assassin"
+    ],
+    "image": "images/items/drow_dagger.png"
+  },
+  "dark_elven_cloak": {
+    "id": "dark_elven_cloak",
+    "name": "Dark Elven Cloak",
+    "rarity": "rare",
+    "rarityColor": "rarity-blue",
+    "type": "armor",
+    "description": "Manto élfico das trevas.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "drow_assassin",
+      "drow_ranger"
+    ],
+    "image": "images/items/dark_elven_cloak.png"
+  },
+  "drow_bow": {
+    "id": "drow_bow",
+    "name": "Drow Bow",
+    "rarity": "rare",
+    "rarityColor": "rarity-blue",
+    "type": "weapon",
+    "description": "Arco élfico das trevas.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "drow_ranger"
+    ],
+    "image": "images/items/drow_bow.png"
+  },
+  "elven_arrow": {
+    "id": "elven_arrow",
+    "name": "Elven Arrow",
+    "rarity": "uncommon",
+    "rarityColor": "rarity-green",
+    "type": "other",
+    "description": "Flecha élfica precisa.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "drow_ranger"
+    ],
+    "image": "images/items/elven_arrow.png"
+  },
+  "drow_staff": {
+    "id": "drow_staff",
+    "name": "Drow Staff",
+    "rarity": "rare",
+    "rarityColor": "rarity-blue",
+    "type": "weapon",
+    "description": "Cajado élfico das trevas.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "drow_mage"
+    ],
+    "image": "images/items/drow_staff.png"
+  },
+  "dark_elven_robe": {
+    "id": "dark_elven_robe",
+    "name": "Dark Elven Robe",
+    "rarity": "rare",
+    "rarityColor": "rarity-blue",
+    "type": "armor",
+    "description": "Vestes élficas das trevas.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "drow_mage",
+      "drow_sorceress"
+    ],
+    "image": "images/items/dark_elven_robe.png"
+  },
+  "mana_potion": {
+    "id": "mana_potion",
+    "name": "Mana Potion",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "other",
+    "description": "Restaura uma quantidade moderada de mana.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "drow_mage"
+    ],
+    "image": "images/items/mana_potion.png"
+  },
+  "drow_sword": {
+    "id": "drow_sword",
+    "name": "Drow Sword",
+    "rarity": "rare",
+    "rarityColor": "rarity-blue",
+    "type": "weapon",
+    "description": "Espada élfica das trevas.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "drow_fighter"
+    ],
+    "image": "images/items/drow_sword.png"
+  },
+  "dark_elven_armor": {
+    "id": "dark_elven_armor",
+    "name": "Dark Elven Armor",
+    "rarity": "rare",
+    "rarityColor": "rarity-blue",
+    "type": "armor",
+    "description": "Armadura élfica das trevas.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "drow_fighter"
+    ],
+    "image": "images/items/dark_elven_armor.png"
+  },
+  "elven_shield": {
+    "id": "elven_shield",
+    "name": "Elven Shield",
+    "rarity": "rare",
+    "rarityColor": "rarity-blue",
+    "type": "shield",
+    "description": "Escudo élfico resistente.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "drow_fighter"
+    ],
+    "image": "images/items/elven_shield.png"
+  },
+  "drow_wand": {
+    "id": "drow_wand",
+    "name": "Drow Wand",
+    "rarity": "rare",
+    "rarityColor": "rarity-blue",
+    "type": "weapon",
+    "description": "Varinha élfica das trevas.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "drow_sorceress"
+    ],
+    "image": "images/items/drow_wand.png"
+  },
+  "magic_crystal": {
+    "id": "magic_crystal",
+    "name": "Magic Crystal",
+    "rarity": "rare",
+    "rarityColor": "rarity-blue",
+    "type": "other",
+    "description": "Cristal mágico puro.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "djinn",
+      "drow_sorceress"
+    ],
+    "image": "images/items/magic_crystal.png"
+  },
+  "lizard_scale": {
+    "id": "lizard_scale",
+    "name": "Lizard Scale",
+    "rarity": "uncommon",
+    "rarityColor": "rarity-green",
+    "type": "other",
+    "description": "Escama de lagarto resistente.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "lizard_archer",
+      "lizard_captain",
+      "lizard_high_shaman",
+      "lizard_shaman",
+      "lizard_warrior"
+    ],
+    "image": "images/items/lizard_scale.png"
+  },
+  "lizard_sword": {
+    "id": "lizard_sword",
+    "name": "Lizard Sword",
+    "rarity": "uncommon",
+    "rarityColor": "rarity-green",
+    "type": "weapon",
+    "description": "Espada feita de escamas de lagarto.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "lizard_warrior"
+    ],
+    "image": "images/items/lizard_sword.png"
+  },
+  "scale_armor": {
+    "id": "scale_armor",
+    "name": "Scale Armor",
+    "rarity": "uncommon",
+    "rarityColor": "rarity-green",
+    "type": "armor",
+    "description": "Armadura feita de escamas.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "lizard_archer",
+      "lizard_warrior"
+    ],
+    "image": "images/items/scale_armor.png"
+  },
+  "lizard_bow": {
+    "id": "lizard_bow",
+    "name": "Lizard Bow",
+    "rarity": "uncommon",
+    "rarityColor": "rarity-green",
+    "type": "weapon",
+    "description": "Arco de lagarto.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "lizard_archer"
+    ],
+    "image": "images/items/lizard_bow.png"
+  },
+  "lizard_staff": {
+    "id": "lizard_staff",
+    "name": "Lizard Staff",
+    "rarity": "uncommon",
+    "rarityColor": "rarity-green",
+    "type": "weapon",
+    "description": "Cajado de lagarto xamã.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "lizard_shaman"
+    ],
+    "image": "images/items/lizard_staff.png"
+  },
+  "shaman_robe": {
+    "id": "shaman_robe",
+    "name": "Shaman Robe",
+    "rarity": "uncommon",
+    "rarityColor": "rarity-green",
+    "type": "armor",
+    "description": "Vestes de xamã.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "lizard_high_shaman",
+      "lizard_shaman"
+    ],
+    "image": "images/items/shaman_robe.png"
+  },
+  "captain_sword": {
+    "id": "captain_sword",
+    "name": "Captain Sword",
+    "rarity": "rare",
+    "rarityColor": "rarity-blue",
+    "type": "weapon",
+    "description": "Espada do capitão lagarto.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "lizard_captain"
+    ],
+    "image": "images/items/captain_sword.png"
+  },
+  "captain_armor": {
+    "id": "captain_armor",
+    "name": "Captain Armor",
+    "rarity": "rare",
+    "rarityColor": "rarity-blue",
+    "type": "armor",
+    "description": "Armadura do capitão lagarto.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "lizard_captain"
+    ],
+    "image": "images/items/captain_armor.png"
+  },
+  "high_shaman_staff": {
+    "id": "high_shaman_staff",
+    "name": "High Shaman Staff",
+    "rarity": "rare",
+    "rarityColor": "rarity-blue",
+    "type": "weapon",
+    "description": "Cajado do grande xamã.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "lizard_high_shaman"
+    ],
+    "image": "images/items/high_shaman_staff.png"
+  },
+  "magic_lamp": {
+    "id": "magic_lamp",
+    "name": "Magic Lamp",
+    "rarity": "rare",
+    "rarityColor": "rarity-blue",
+    "type": "other",
+    "description": "Lâmpada mágica de gênio.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "djinn"
+    ],
+    "image": "images/items/magic_lamp.png"
+  },
+  "djinn_essence": {
+    "id": "djinn_essence",
+    "name": "Djinn Essence",
+    "rarity": "rare",
+    "rarityColor": "rarity-blue",
+    "type": "other",
+    "description": "Essência de gênio.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "djinn"
+    ],
+    "image": "images/items/djinn_essence.png"
+  },
+  "dead_eye": {
+    "id": "dead_eye",
+    "name": "Dead Eye",
+    "rarity": "rare",
+    "rarityColor": "rarity-blue",
+    "type": "other",
+    "description": "Olho morto que vê além.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "dead_eyes"
+    ],
+    "image": "images/items/dead_eye.png"
+  },
+  "cursed_scroll": {
+    "id": "cursed_scroll",
+    "name": "Cursed Scroll",
+    "rarity": "rare",
+    "rarityColor": "rarity-blue",
+    "type": "other",
+    "description": "Pergaminho amaldiçoado.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "dead_eyes"
+    ],
+    "image": "images/items/cursed_scroll.png"
+  },
+  "dark_essence": {
+    "id": "dark_essence",
+    "name": "Dark Essence",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "other",
+    "description": "Essência das trevas pura.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "dead_eyes",
+      "kamon_the_cursed"
+    ],
+    "image": "images/items/dark_essence.png"
+  },
+  "stone_fragment": {
+    "id": "stone_fragment",
+    "name": "Stone Fragment",
+    "rarity": "uncommon",
+    "rarityColor": "rarity-green",
+    "type": "other",
+    "description": "Fragmento de pedra de gárgula.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "gargoyle"
+    ],
+    "image": "images/items/stone_fragment.png"
+  },
+  "gargoyle_wing": {
+    "id": "gargoyle_wing",
+    "name": "Gargoyle Wing",
+    "rarity": "rare",
+    "rarityColor": "rarity-blue",
+    "type": "other",
+    "description": "Asa de gárgula.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "gargoyle"
+    ],
+    "image": "images/items/gargoyle_wing.png"
+  },
+  "ancient_stone": {
+    "id": "ancient_stone",
+    "name": "Ancient Stone",
+    "rarity": "rare",
+    "rarityColor": "rarity-blue",
+    "type": "other",
+    "description": "Pedra antiga com poder mágico.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "gargoyle"
+    ],
+    "image": "images/items/ancient_stone.png"
+  },
+  "minotaur_horn": {
+    "id": "minotaur_horn",
+    "name": "Minotaur Horn",
+    "rarity": "rare",
+    "rarityColor": "rarity-blue",
+    "type": "other",
+    "description": "Chifre de minotauro poderoso.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "minotaur"
+    ],
+    "image": "images/items/minotaur_horn.png"
+  },
+  "minotaur_axe": {
+    "id": "minotaur_axe",
+    "name": "Minotaur Axe",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "weapon",
+    "description": "Machado de minotauro devastador.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "minotaur"
+    ],
+    "image": "images/items/minotaur_axe.png"
+  },
+  "heavy_armor": {
+    "id": "heavy_armor",
+    "name": "Heavy Armor",
+    "rarity": "rare",
+    "rarityColor": "rarity-blue",
+    "type": "armor",
+    "description": "Armadura pesada e resistente.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "goblin_lord",
+      "minotaur"
+    ],
+    "image": "images/items/heavy_armor.png"
+  },
+  "dragon_scale": {
+    "id": "dragon_scale",
+    "name": "Dragon Scale",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "other",
+    "description": "Escama de dragão extremamente resistente.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "dragon",
+      "dragon_hatchling",
+      "dragon_warden"
+    ],
+    "image": "images/items/dragon_scale.png"
+  },
+  "dragon_egg_fragment": {
+    "id": "dragon_egg_fragment",
+    "name": "Dragon Egg Fragment",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "other",
+    "description": "Fragmento de ovo de dragão.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "dragon_hatchling"
+    ],
+    "image": "images/items/dragon_egg_fragment.png"
+  },
+  "fire_essence": {
+    "id": "fire_essence",
+    "name": "Fire Essence",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "other",
+    "description": "Essência de fogo puro.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "dragon",
+      "dragon_hatchling",
+      "dragon_warden"
+    ],
+    "image": "images/items/fire_essence.png"
+  },
+  "dragon_claw": {
+    "id": "dragon_claw",
+    "name": "Dragon Claw",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "other",
+    "description": "Garra de dragão afiada.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "dragon",
+      "dragon_warden"
+    ],
+    "image": "images/items/dragon_claw.png"
+  },
+  "dragon_armor": {
+    "id": "dragon_armor",
+    "name": "Dragon Armor",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "armor",
+    "description": "Armadura feita de escamas de dragão.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "dragon"
+    ],
+    "image": "images/items/dragon_armor.png"
+  },
+  "warden_armor": {
+    "id": "warden_armor",
+    "name": "Warden Armor",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "armor",
+    "description": "Armadura do guardião de dragões.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "dragon_warden"
+    ],
+    "image": "images/items/warden_armor.png"
+  },
+  "ice_shard": {
+    "id": "ice_shard",
+    "name": "Ice Shard",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "other",
+    "description": "Fragmento de gelo mágico.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "ice_elemental"
+    ],
+    "image": "images/items/ice_shard.png"
+  },
+  "frozen_essence": {
+    "id": "frozen_essence",
+    "name": "Frozen Essence",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "other",
+    "description": "Essência de gelo congelada.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "ice_dragon",
+      "ice_elemental"
+    ],
+    "image": "images/items/frozen_essence.png"
+  },
+  "ice_armor": {
+    "id": "ice_armor",
+    "name": "Ice Armor",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "armor",
+    "description": "Armadura de gelo resistente.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "ice_elemental"
+    ],
+    "image": "images/items/ice_armor.png"
+  },
+  "ice_dragon_scale": {
+    "id": "ice_dragon_scale",
+    "name": "Ice Dragon Scale",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "other",
+    "description": "Escama de dragão de gelo.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "ice_dragon"
+    ],
+    "image": "images/items/ice_dragon_scale.png"
+  },
+  "ice_dragon_claw": {
+    "id": "ice_dragon_claw",
+    "name": "Ice Dragon Claw",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "other",
+    "description": "Garra de dragão de gelo.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "ice_dragon"
+    ],
+    "image": "images/items/ice_dragon_claw.png"
+  },
+  "ice_dragon_armor": {
+    "id": "ice_dragon_armor",
+    "name": "Ice Dragon Armor",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "armor",
+    "description": "Armadura de dragão de gelo.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "ice_dragon"
+    ],
+    "image": "images/items/ice_dragon_armor.png"
+  },
+  "yeti_fur": {
+    "id": "yeti_fur",
+    "name": "Yeti Fur",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "other",
+    "description": "Pelo de yeti quente e resistente.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "yeti"
+    ],
+    "image": "images/items/yeti_fur.png"
+  },
+  "ice_crystal": {
+    "id": "ice_crystal",
+    "name": "Ice Crystal",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "other",
+    "description": "Cristal de gelo puro.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "yeti"
+    ],
+    "image": "images/items/ice_crystal.png"
+  },
+  "yeti_claw": {
+    "id": "yeti_claw",
+    "name": "Yeti Claw",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "other",
+    "description": "Garra de yeti afiada.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "yeti"
+    ],
+    "image": "images/items/yeti_claw.png"
+  },
+  "lava_core": {
+    "id": "lava_core",
+    "name": "Lava Core",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "other",
+    "description": "Núcleo de lava em chamas.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "lava_golem"
+    ],
+    "image": "images/items/lava_core.png"
+  },
+  "fire_crystal": {
+    "id": "fire_crystal",
+    "name": "Fire Crystal",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "other",
+    "description": "Cristal de fogo puro.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "lava_golem"
+    ],
+    "image": "images/items/fire_crystal.png"
+  },
+  "molten_rock": {
+    "id": "molten_rock",
+    "name": "Molten Rock",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "other",
+    "description": "Rocha derretida incandescente.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "lava_golem"
+    ],
+    "image": "images/items/molten_rock.png"
+  },
+  "orthrus_fang": {
+    "id": "orthrus_fang",
+    "name": "Orthrus Fang",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "other",
+    "description": "Presas de Orthrus.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "orthrus"
+    ],
+    "image": "images/items/orthrus_fang.png"
+  },
+  "cerberus_collar": {
+    "id": "cerberus_collar",
+    "name": "Cerberus Collar",
+    "rarity": "legendary",
+    "rarityColor": "rarity-yellow",
+    "type": "amulet",
+    "description": "Coleira de Cérbero que aumenta resistência.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "cerberus",
+      "orthrus"
+    ],
+    "image": "images/items/cerberus_collar.png"
+  },
+  "hell_essence": {
+    "id": "hell_essence",
+    "name": "Hell Essence",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "other",
+    "description": "Essência do inferno.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "orthrus"
+    ],
+    "image": "images/items/hell_essence.png"
+  },
+  "demon_horn": {
+    "id": "demon_horn",
+    "name": "Demon Horn",
+    "rarity": "legendary",
+    "rarityColor": "rarity-yellow",
+    "type": "other",
+    "description": "Chifre de demônio poderoso.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "demon"
+    ],
+    "image": "images/items/demon_horn.png"
+  },
+  "hellfire_sword": {
+    "id": "hellfire_sword",
+    "name": "Hellfire Sword",
+    "rarity": "legendary",
+    "rarityColor": "rarity-yellow",
+    "type": "weapon",
+    "description": "Espada de fogo infernal devastadora.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "cerberus",
+      "demon"
+    ],
+    "image": "images/items/hellfire_sword.png"
+  },
+  "demon_armor": {
+    "id": "demon_armor",
+    "name": "Demon Armor",
+    "rarity": "legendary",
+    "rarityColor": "rarity-yellow",
+    "type": "armor",
+    "description": "Armadura demoníaca poderosa.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "demon"
+    ],
+    "image": "images/items/demon_armor.png"
+  },
+  "soul_essence": {
+    "id": "soul_essence",
+    "name": "Soul Essence",
+    "rarity": "legendary",
+    "rarityColor": "rarity-yellow",
+    "type": "other",
+    "description": "Essência de alma pura.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "demon"
+    ],
+    "image": "images/items/soul_essence.png"
+  },
+  "goblin_lord_crown": {
+    "id": "goblin_lord_crown",
+    "name": "Goblin Lord Crown",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "helmet",
+    "description": "Coroa do Lord Goblin, aumenta atributos significativamente.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "goblin_lord"
+    ],
+    "image": "images/items/goblin_lord_crown.png"
+  },
+  "lords_sword": {
+    "id": "lords_sword",
+    "name": "Lord's Sword",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "weapon",
+    "description": "Espada poderosa do Lord Goblin.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "goblin_lord"
+    ],
+    "image": "images/items/lords_sword.png"
+  },
+  "cursed_blade": {
+    "id": "cursed_blade",
+    "name": "Cursed Blade",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "weapon",
+    "description": "Lâmina amaldiçoada de Kamon.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "kamon_the_cursed"
+    ],
+    "image": "images/items/cursed_blade.png"
+  },
+  "kamons_mask": {
+    "id": "kamons_mask",
+    "name": "Kamon's Mask",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "helmet",
+    "description": "Máscara amaldiçoada de Kamon.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "kamon_the_cursed"
+    ],
+    "image": "images/items/kamons_mask.png"
+  },
+  "vampire_king_crown": {
+    "id": "vampire_king_crown",
+    "name": "Vampire King Crown",
+    "rarity": "legendary",
+    "rarityColor": "rarity-yellow",
+    "type": "helmet",
+    "description": "Coroa do Rei Vampiro, item extremamente raro.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "vampire_king"
+    ],
+    "image": "images/items/vampire_king_crown.png"
+  },
+  "royal_blood_vial": {
+    "id": "royal_blood_vial",
+    "name": "Royal Blood Vial",
+    "rarity": "legendary",
+    "rarityColor": "rarity-yellow",
+    "type": "other",
+    "description": "Frasco de sangue real de vampiro.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "vampire_king"
+    ],
+    "image": "images/items/royal_blood_vial.png"
+  },
+  "vampire_king_cloak": {
+    "id": "vampire_king_cloak",
+    "name": "Vampire King Cloak",
+    "rarity": "legendary",
+    "rarityColor": "rarity-yellow",
+    "type": "armor",
+    "description": "Manto real do Rei Vampiro.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "vampire_king"
+    ],
+    "image": "images/items/vampire_king_cloak.png"
+  },
+  "queens_crown": {
+    "id": "queens_crown",
+    "name": "Queen's Crown",
+    "rarity": "legendary",
+    "rarityColor": "rarity-yellow",
+    "type": "helmet",
+    "description": "Coroa da Rainha Drow.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "drow_queen"
+    ],
+    "image": "images/items/queens_crown.png"
+  },
+  "royal_drow_staff": {
+    "id": "royal_drow_staff",
+    "name": "Royal Drow Staff",
+    "rarity": "legendary",
+    "rarityColor": "rarity-yellow",
+    "type": "weapon",
+    "description": "Cajado real da Rainha Drow.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "drow_queen"
+    ],
+    "image": "images/items/royal_drow_staff.png"
+  },
+  "queens_robe": {
+    "id": "queens_robe",
+    "name": "Queen's Robe",
+    "rarity": "legendary",
+    "rarityColor": "rarity-yellow",
+    "type": "armor",
+    "description": "Vestes reais da Rainha Drow.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "drow_queen"
+    ],
+    "image": "images/items/queens_robe.png"
+  },
+  "generals_sword": {
+    "id": "generals_sword",
+    "name": "General's Sword",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "weapon",
+    "description": "Espada do General Krinok.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "general_krinok"
+    ],
+    "image": "images/items/generals_sword.png"
+  },
+  "krinoks_armor": {
+    "id": "krinoks_armor",
+    "name": "Krinok's Armor",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "armor",
+    "description": "Armadura do General Krinok.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "general_krinok"
+    ],
+    "image": "images/items/krinoks_armor.png"
+  },
+  "military_badge": {
+    "id": "military_badge",
+    "name": "Military Badge",
+    "rarity": "rare",
+    "rarityColor": "rarity-blue",
+    "type": "other",
+    "description": "Insígnia militar do general.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "general_krinok"
+    ],
+    "image": "images/items/military_badge.png"
+  },
+  "goliaths_hammer": {
+    "id": "goliaths_hammer",
+    "name": "Goliath's Hammer",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "weapon",
+    "description": "Martelo gigante de Goliath.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "goliath"
+    ],
+    "image": "images/items/goliaths_hammer.png"
+  },
+  "stone_armor": {
+    "id": "stone_armor",
+    "name": "Stone Armor",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "armor",
+    "description": "Armadura de pedra de Goliath.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "goliath"
+    ],
+    "image": "images/items/stone_armor.png"
+  },
+  "giants_heart": {
+    "id": "giants_heart",
+    "name": "Giant's Heart",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "other",
+    "description": "Coração de gigante poderoso.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "goliath"
+    ],
+    "image": "images/items/giants_heart.png"
+  },
+  "bravehorn_axe": {
+    "id": "bravehorn_axe",
+    "name": "Bravehorn Axe",
+    "rarity": "legendary",
+    "rarityColor": "rarity-yellow",
+    "type": "weapon",
+    "description": "Machado lendário de Zarron.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "zarron_bravehorn"
+    ],
+    "image": "images/items/bravehorn_axe.png"
+  },
+  "zarrons_armor": {
+    "id": "zarrons_armor",
+    "name": "Zarron's Armor",
+    "rarity": "legendary",
+    "rarityColor": "rarity-yellow",
+    "type": "armor",
+    "description": "Armadura lendária de Zarron.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "zarron_bravehorn"
+    ],
+    "image": "images/items/zarrons_armor.png"
+  },
+  "legendary_horn": {
+    "id": "legendary_horn",
+    "name": "Legendary Horn",
+    "rarity": "legendary",
+    "rarityColor": "rarity-yellow",
+    "type": "other",
+    "description": "Chifre lendário de Zarron.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "zarron_bravehorn"
+    ],
+    "image": "images/items/legendary_horn.png"
+  },
+  "threeheaded_crown": {
+    "id": "threeheaded_crown",
+    "name": "Three-Headed Crown",
+    "rarity": "legendary",
+    "rarityColor": "rarity-yellow",
+    "type": "helmet",
+    "description": "Coroa de três cabeças de Cérbero.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "cerberus"
+    ],
+    "image": "images/items/threeheaded_crown.png"
+  },
+  "slime_crown": {
+    "id": "slime_crown",
+    "name": "Slime Crown",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "helmet",
+    "description": "Coroa de slime do Lord.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "slime_lord"
+    ],
+    "image": "images/items/slime_crown.png"
+  },
+  "gelatinous_armor": {
+    "id": "gelatinous_armor",
+    "name": "Gelatinous Armor",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "armor",
+    "description": "Armadura gelatinosa do Slime Lord.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "slime_lord"
+    ],
+    "image": "images/items/gelatinous_armor.png"
+  },
+  "slime_essence": {
+    "id": "slime_essence",
+    "name": "Slime Essence",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "other",
+    "description": "Essência pura de slime.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "slime_lord"
+    ],
+    "image": "images/items/slime_essence.png"
+  },
+  "pumpkin_head": {
+    "id": "pumpkin_head",
+    "name": "Pumpkin Head",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "helmet",
+    "description": "Cabeça de abóbora do Halloween, item exclusivo de evento.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "wicked_pumpkin"
+    ],
+    "image": "images/items/pumpkin_head.png"
+  },
+  "halloween_candy": {
+    "id": "halloween_candy",
+    "name": "Halloween Candy",
+    "rarity": "rare",
+    "rarityColor": "rarity-blue",
+    "type": "other",
+    "description": "Doce especial do Halloween que restaura vida e mana.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "wicked_pumpkin"
+    ],
+    "image": "images/items/halloween_candy.png"
+  },
+  "wicked_staff": {
+    "id": "wicked_staff",
+    "name": "Wicked Staff",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "weapon",
+    "description": "Cajado maléfico do Wicked Pumpkin.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "wicked_pumpkin"
+    ],
+    "image": "images/items/wicked_staff.png"
+  },
+  "skull_mask": {
+    "id": "skull_mask",
+    "name": "Skull Mask",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "helmet",
+    "description": "Máscara de caveira do Dia dos Mortos.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "la_calaca"
+    ],
+    "image": "images/items/skull_mask.png"
+  },
+  "day_of_dead_outfit": {
+    "id": "day_of_dead_outfit",
+    "name": "Day of Dead Outfit",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "armor",
+    "description": "Traje tradicional do Dia dos Mortos.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "la_calaca"
+    ],
+    "image": "images/items/day_of_dead_outfit.png"
+  },
+  "skeleton_key": {
+    "id": "skeleton_key",
+    "name": "Skeleton Key",
+    "rarity": "rare",
+    "rarityColor": "rarity-blue",
+    "type": "other",
+    "description": "Chave esquelética que abre portais especiais.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "la_calaca"
+    ],
+    "image": "images/items/skeleton_key.png"
+  },
+  "willow_branch": {
+    "id": "willow_branch",
+    "name": "Willow Branch",
+    "rarity": "rare",
+    "rarityColor": "rarity-blue",
+    "type": "other",
+    "description": "Ramo da árvore assombrada.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "haunted_willow"
+    ],
+    "image": "images/items/willow_branch.png"
+  },
+  "ghost_essence": {
+    "id": "ghost_essence",
+    "name": "Ghost Essence",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "other",
+    "description": "Essência de fantasma pura.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "haunted_willow"
+    ],
+    "image": "images/items/ghost_essence.png"
+  },
+  "haunted_wood": {
+    "id": "haunted_wood",
+    "name": "Haunted Wood",
+    "rarity": "rare",
+    "rarityColor": "rarity-blue",
+    "type": "other",
+    "description": "Madeira assombrada com propriedades mágicas.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "haunted_willow"
+    ],
+    "image": "images/items/haunted_wood.png"
+  },
+  "snowman_hat": {
+    "id": "snowman_hat",
+    "name": "Snowman Hat",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "helmet",
+    "description": "Chapéu do boneco de neve malvado.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "evil_snowman"
+    ],
+    "image": "images/items/snowman_hat.png"
+  },
+  "ice_carrot": {
+    "id": "ice_carrot",
+    "name": "Ice Carrot",
+    "rarity": "rare",
+    "rarityColor": "rarity-blue",
+    "type": "other",
+    "description": "Cenoura de gelo congelada.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "evil_snowman"
+    ],
+    "image": "images/items/ice_carrot.png"
+  },
+  "frozen_heart": {
+    "id": "frozen_heart",
+    "name": "Frozen Heart",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "other",
+    "description": "Coração congelado do Evil Snowman.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "evil_snowman"
+    ],
+    "image": "images/items/frozen_heart.png"
+  },
+  "santa_hat": {
+    "id": "santa_hat",
+    "name": "Santa Hat",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "helmet",
+    "description": "Chapéu do Papai Noel malvado.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "evil_santa"
+    ],
+    "image": "images/items/santa_hat.png"
+  },
+  "coal_bag": {
+    "id": "coal_bag",
+    "name": "Coal Bag",
+    "rarity": "rare",
+    "rarityColor": "rarity-blue",
+    "type": "other",
+    "description": "Saco de carvão do Evil Santa.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "evil_santa"
+    ],
+    "image": "images/items/coal_bag.png"
+  },
+  "christmas_gift": {
+    "id": "christmas_gift",
+    "name": "Christmas Gift",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "other",
+    "description": "Presente especial de Natal.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "evil_santa"
+    ],
+    "image": "images/items/christmas_gift.png"
+  },
+  "rabbit_ears": {
+    "id": "rabbit_ears",
+    "name": "Rabbit Ears",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "other",
+    "description": "Orelhas de coelho da Páscoa.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "bonnie_rabbit",
+      "clyde_rabbit"
+    ],
+    "image": "images/items/rabbit_ears.png"
+  },
+  "easter_egg": {
+    "id": "easter_egg",
+    "name": "Easter Egg",
+    "rarity": "rare",
+    "rarityColor": "rarity-blue",
+    "type": "other",
+    "description": "Ovo de Páscoa especial que dá bônus temporários.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "bonnie_rabbit",
+      "clyde_rabbit"
+    ],
+    "image": "images/items/easter_egg.png"
+  },
+  "carrot_staff": {
+    "id": "carrot_staff",
+    "name": "Carrot Staff",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "weapon",
+    "description": "Cajado em forma de cenoura.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "bonnie_rabbit",
+      "clyde_rabbit"
+    ],
+    "image": "images/items/carrot_staff.png"
+  },
+  "devourer_scale": {
+    "id": "devourer_scale",
+    "name": "Devourer Scale",
+    "rarity": "legendary",
+    "rarityColor": "rarity-yellow",
+    "type": "other",
+    "description": "Escama do Devorador extremamente rara.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "drakon_the_devourer"
+    ],
+    "image": "images/items/devourer_scale.png"
+  },
+  "drakons_claw": {
+    "id": "drakons_claw",
+    "name": "Drakon's Claw",
+    "rarity": "legendary",
+    "rarityColor": "rarity-yellow",
+    "type": "other",
+    "description": "Garra poderosa de Drakon.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "drakon_the_devourer"
+    ],
+    "image": "images/items/drakons_claw.png"
+  },
+  "devourer_armor": {
+    "id": "devourer_armor",
+    "name": "Devourer Armor",
+    "rarity": "legendary",
+    "rarityColor": "rarity-yellow",
+    "type": "armor",
+    "description": "Armadura do Devorador lendária.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "drakon_the_devourer"
+    ],
+    "image": "images/items/devourer_armor.png"
+  },
+  "rat_king_crown": {
+    "id": "rat_king_crown",
+    "name": "Rat King Crown",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "helmet",
+    "description": "Coroa do Rei dos Ratos.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "rat_king"
+    ],
+    "image": "images/items/rat_king_crown.png"
+  },
+  "royal_rat_tail": {
+    "id": "royal_rat_tail",
+    "name": "Royal Rat Tail",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "other",
+    "description": "Cauda real do Rat King.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "rat_king"
+    ],
+    "image": "images/items/royal_rat_tail.png"
+  },
+  "kings_scepter": {
+    "id": "kings_scepter",
+    "name": "King's Scepter",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "weapon",
+    "description": "Cetro real do Rat King.",
+    "attributes": "-",
+    "sellPrice": "-",
+    "droppedBy": [
+      "rat_king"
+    ],
+    "image": "images/items/kings_scepter.png"
+  }
 }

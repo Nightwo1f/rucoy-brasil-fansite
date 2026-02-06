@@ -8,7 +8,6 @@ async function populateMonstersTable() {
     const tbody = document.getElementById('monstersTableBody');
     
     if (!tbody) {
-        console.warn('Monsters table body not found');
         return;
     }
     
@@ -16,13 +15,19 @@ async function populateMonstersTable() {
         // Show loading state
         tbody.style.opacity = '0.5';
         
-        const response = await fetch('data/monsters.json');
+        const response = await fetch('./data/monsters.json');
         if (!response.ok) throw new Error(`Failed to load monsters data: ${response.status}`);
         
         const monstersData = await response.json();
         
         // Clear existing content
         tbody.innerHTML = '';
+        
+        if (!Array.isArray(monstersData) || monstersData.length === 0) {
+            tbody.innerHTML = '<tr><td colspan="7" style="text-align: center; color: var(--text-secondary);">Nenhum monstro cadastrado no momento.</td></tr>';
+            tbody.style.opacity = '1';
+            return;
+        }
         
         // Render each monster using shared render function
         monstersData.forEach(monster => {
@@ -33,7 +38,6 @@ async function populateMonstersTable() {
         // Restore opacity
         tbody.style.opacity = '1';
     } catch (error) {
-        console.error('Error loading monsters data:', error);
         tbody.innerHTML = '<tr><td colspan="7" style="text-align: center; color: var(--text-secondary);">Erro ao carregar dados dos monstros.</td></tr>';
         tbody.style.opacity = '1';
     }
