@@ -1,0 +1,392 @@
+/* Monsters Page Styles */
+.monsters-intro {
+    background: var(--bg-card);
+    padding: 2rem;
+    border-radius: 10px;
+    margin-bottom: 2rem;
+    border-left: 4px solid var(--highlight-color);
+}
+
+.monsters-intro p {
+    color: var(--text-secondary);
+    line-height: 1.8;
+    margin-bottom: 1rem;
+}
+
+.monsters-intro p:last-child {
+    margin-bottom: 0;
+}
+
+.monsters-intro .warning {
+    color: #ffa500;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.monsters-table-container {
+    background: var(--bg-card);
+    padding: 2rem;
+    border-radius: 10px;
+    overflow-x: auto;
+    box-shadow: var(--shadow);
+}
+
+.monsters-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 800px;
+}
+
+.monsters-table thead {
+    background: var(--secondary-color);
+}
+
+.monsters-table th {
+    padding: 1rem;
+    text-align: center;
+    color: var(--highlight-color);
+    font-weight: bold;
+    border-bottom: 2px solid var(--highlight-color);
+    white-space: nowrap;
+}
+
+.monsters-table td {
+    padding: 1rem;
+    text-align: center;
+    color: var(--text-secondary);
+    border-bottom: 1px solid var(--border-color);
+    vertical-align: middle;
+}
+
+.monsters-table tbody tr:hover {
+    background: var(--secondary-color);
+    transition: var(--transition);
+}
+
+.monster-sprite {
+    width: 48px;
+    height: 48px;
+    background: var(--bg-dark);
+    border: 2px solid var(--border-color);
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    font-size: 1.5rem;
+}
+
+.monster-name {
+    color: var(--text-color);
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.monster-level {
+    color: var(--highlight-color);
+    font-weight: bold;
+}
+
+.monster-hp {
+    color: #ff6b6b;
+    font-weight: bold;
+}
+
+.monster-exp {
+    color: #4ecdc4;
+    font-weight: bold;
+}
+
+.monster-gold {
+    color: #ffd93d;
+    font-weight: bold;
+}
+
+/* Drop Items Styles */
+.drop-items {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    justify-content: center;
+    align-items: center;
+}
+
+.drop-item {
+    background: var(--accent-color);
+    color: var(--text-color);
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: var(--transition);
+    font-size: 0.9rem;
+    border: 2px solid transparent;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.drop-item:hover {
+    background: var(--highlight-color);
+    border-color: var(--text-color);
+    transform: scale(1.05);
+}
+
+.drop-item i {
+    font-size: 0.8rem;
+}
+
+.no-drop {
+    color: var(--text-secondary);
+    font-style: italic;
+    font-size: 0.9rem;
+}
+
+/* Item Modal */
+.item-modal {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(5px);
+    animation: fadeIn 0.3s ease;
+}
+
+.item-modal.active {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.item-modal-content {
+    background: var(--bg-card);
+    padding: 2rem;
+    border-radius: 10px;
+    max-width: 600px;
+    width: 90%;
+    max-height: 80vh;
+    overflow-y: auto;
+    position: relative;
+    border: 2px solid var(--highlight-color);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    animation: slideUp 0.3s ease;
+}
+
+.item-modal-close {
+    position: absolute;
+    right: 1rem;
+    top: 1rem;
+    font-size: 2rem;
+    font-weight: bold;
+    color: var(--text-secondary);
+    cursor: pointer;
+    transition: var(--transition);
+    line-height: 1;
+}
+
+.item-modal-close:hover {
+    color: var(--highlight-color);
+    transform: rotate(90deg);
+}
+
+.item-modal-header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 2px solid var(--border-color);
+}
+
+.item-modal-icon {
+    font-size: 3rem;
+    color: var(--highlight-color);
+}
+
+.item-modal-title {
+    color: var(--text-color);
+    font-size: 1.8rem;
+    margin: 0;
+}
+
+.item-modal-body {
+    color: var(--text-secondary);
+    line-height: 1.8;
+}
+
+.item-info-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.75rem 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.item-info-row:last-child {
+    border-bottom: none;
+}
+
+.item-info-label {
+    color: var(--highlight-color);
+    font-weight: bold;
+}
+
+.item-info-value {
+    color: var(--text-color);
+}
+
+.item-description {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border-color);
+    font-style: italic;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(50px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Boss Info Sections */
+.boss-info-section {
+    background: var(--bg-card);
+    padding: 2rem;
+    border-radius: 10px;
+    margin-bottom: 2rem;
+    border-left: 4px solid var(--highlight-color);
+    box-shadow: var(--shadow);
+}
+
+.boss-info-section h3 {
+    color: var(--highlight-color);
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.boss-info-section p {
+    color: var(--text-secondary);
+    line-height: 1.8;
+    margin-bottom: 1rem;
+}
+
+.boss-info-section p:last-child {
+    margin-bottom: 0;
+}
+
+.boss-info-section strong {
+    color: var(--text-color);
+}
+
+.boss-points-list {
+    list-style: none;
+    padding-left: 0;
+    margin: 1rem 0;
+}
+
+.boss-points-list li {
+    color: var(--text-secondary);
+    padding: 0.75rem 0;
+    padding-left: 2rem;
+    position: relative;
+    line-height: 1.6;
+}
+
+.boss-points-list li:before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: var(--highlight-color);
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.table-title {
+    color: var(--highlight-color);
+    margin-bottom: 1.5rem;
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.boss-navigation {
+    margin-top: 3rem;
+    text-align: center;
+}
+
+.btn-nav {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: var(--highlight-color);
+    color: var(--text-color);
+    padding: 1rem 2rem;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: var(--transition);
+    box-shadow: var(--shadow);
+}
+
+.btn-nav:hover {
+    background: #d63447;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(233, 69, 96, 0.4);
+}
+
+.btn-nav i {
+    font-size: 1.2rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .monsters-table-container {
+        padding: 1rem;
+    }
+
+    .monsters-table {
+        font-size: 0.85rem;
+    }
+
+    .monsters-table th,
+    .monsters-table td {
+        padding: 0.5rem;
+    }
+
+    .monster-sprite {
+        width: 36px;
+        height: 36px;
+        font-size: 1.2rem;
+    }
+
+    .drop-item {
+        font-size: 0.8rem;
+        padding: 0.4rem 0.8rem;
+    }
+
+    .item-modal-content {
+        padding: 1.5rem;
+        width: 95%;
+    }
+}

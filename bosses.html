@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Lista completa de bosses normais do Rucoy Online com informações sobre HP, EXP e drops.">
+    <title>Bosses Normais - Rucoy Brasil</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/monsters.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header and Sidebar loaded via js/components.js -->
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <div class="section-header">
+                <h2><i class="fas fa-crown"></i> Bosses Normais</h2>
+            </div>
+
+            <!-- Informação Geral -->
+            <div class="boss-info-section">
+                <h3><i class="fas fa-info-circle"></i> Informação</h3>
+                <p>Assim como em outros RPGs, no Rucoy Online também temos <strong>Bosses</strong>, um monstro muito poderoso que pode proporcionar itens muito fortes e úteis.</p>
+                <p>No Rucoy, temos tanto os <strong>Bosses Normais</strong> como os <strong>Bosses de Evento</strong>, que como o nome diz, só aparecem quando há um evento específico no jogo.</p>
+                <p class="warning"><i class="fas fa-exclamation-triangle"></i> <strong>Atenção:</strong> Os dados sobre HP e EXP são de fontes não-confiáveis, portanto não tome esses valores como certeiros.</p>
+            </div>
+
+            <!-- Onde Vivem -->
+            <div class="boss-info-section">
+                <h3><i class="fas fa-map-marker-alt"></i> Onde vivem?</h3>
+                <p>A maioria dos bosses com exceção de alguns como <strong>Goblin Lord</strong>, <strong>Kamon The Cursed</strong> e <strong>Slime Lord</strong>, costumam ter um aviso no chat, primeiro é enviado um aviso faltando alguns minutos para o Boss nascer e logo depois um segundo aviso informando que o Boss nasceu.</p>
+                <p>A localização mais precisa pra cada Boss pode ser conferida nas suas informações, clicando em seus nomes na lista.</p>
+            </div>
+
+            <!-- Como Enfrentá-los -->
+            <div class="boss-info-section">
+                <h3><i class="fas fa-sword"></i> Como Enfrentá-los?</h3>
+                <p><strong>Na maioria das vezes</strong> não é recomendável você tentar ir sozinho atrás desses Bosses, pois eles dão muito dano e possuem muito HP, o que pode ser um desafio para um jogador solo.</p>
+                <p>Felizmente, isso muito dificilmente irá acontecer e, normalmente, sempre terá gente por perto para ajudar a matar o Boss.</p>
+                <p>Se for resistente, você pode ajudar seus aliados com ajuda do <strong>Healer Set</strong>, esse é um set muito útil nessas ocasiões, mas tome cuidado pois sua armor é baixa, use esse set se estiver com mais gente ou se sua defesa for suficiente para resistir ao Boss.</p>
+            </div>
+
+            <!-- Boss Points -->
+            <div class="boss-info-section">
+                <h3><i class="fas fa-star"></i> O que são Boss Points?</h3>
+                <p>As <strong>Boss Points</strong> são como medidores de probabilidade de você dropar um item em algum boss, as formas de adquirir Boss Points e, consequentemente, mais chances de dropar são:</p>
+                <ul class="boss-points-list">
+                    <li>Usando <strong>Healer Set</strong> com uma porcentagem maior que 40% <strong>E</strong> usando <strong>Ultimate Health Potion</strong> em seus aliados</li>
+                    <li>Combando no Boss</li>
+                    <li>Atacando seus Minions</li>
+                </ul>
+                <p>Ao fazer uma ou mais dessas coisas, você pode aumentar suas chances de dropar algum item no Boss, e você pode conferir quais suas chances de dropar após a morte do Boss, no Server Chat aparece uma mensagem informando quais suas chances de dropar um item em alguma raridade específica (as chances de drop pra cada raridade são individuais).</p>
+            </div>
+
+            <!-- Tabela de Bosses -->
+            <div class="monsters-table-container">
+                <h3 class="table-title"><i class="fas fa-list"></i> Lista de Bosses Normais</h3>
+                <table class="monsters-table">
+                    <thead>
+                        <tr>
+                            <th>Sprite</th>
+                            <th>Nome</th>
+                            <th>HP Especulado</th>
+                            <th>EXP Especulado</th>
+                            <th>Drop</th>
+                        </tr>
+                    </thead>
+                    <tbody id="bossesTableBody">
+                        <!-- Bosses will be inserted here by JavaScript -->
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="boss-navigation">
+                <a href="bosses-evento.html" class="btn-nav">
+                    <i class="fas fa-calendar-alt"></i> Ver Bosses de Evento →
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Item Modal -->
+    <div id="itemModal" class="item-modal">
+        <div class="item-modal-content">
+            <span class="item-modal-close">&times;</span>
+            <div id="itemModalBody"></div>
+        </div>
+    </div>
+
+    <!-- Footer loaded via js/components.js -->
+
+    <script src="js/components.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/render.js"></script>
+    <script src="js/modal.js"></script>
+    <script src="js/bosses.js"></script>
+</body>
+</html>

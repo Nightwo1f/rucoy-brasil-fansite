@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Lista completa de bosses de evento do Rucoy Online que aparecem apenas durante eventos especiais.">
+    <title>Bosses de Evento - Rucoy Brasil</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/monsters.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header and Sidebar loaded via js/components.js -->
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <div class="section-header">
+                <h2><i class="fas fa-calendar-star"></i> Bosses de Evento</h2>
+            </div>
+
+            <!-- Informação Geral -->
+            <div class="boss-info-section">
+                <h3><i class="fas fa-info-circle"></i> Informação</h3>
+                <p>Os <strong>Bosses de Evento</strong> são bosses especiais que aparecem apenas durante eventos específicos no jogo, como Halloween, Natal, Páscoa, entre outros.</p>
+                <p>Esses bosses geralmente dropam itens exclusivos relacionados ao evento e são mais raros de encontrar do que os bosses normais.</p>
+                <p class="warning"><i class="fas fa-exclamation-triangle"></i> <strong>Atenção:</strong> Os dados sobre HP e EXP são de fontes não-confiáveis, portanto não tome esses valores como certeiros.</p>
+            </div>
+
+            <!-- Tabela de Bosses de Evento -->
+            <div class="monsters-table-container">
+                <h3 class="table-title"><i class="fas fa-list"></i> Lista de Bosses de Evento</h3>
+                <table class="monsters-table">
+                    <thead>
+                        <tr>
+                            <th>Sprite</th>
+                            <th>Nome</th>
+                            <th>HP Especulado</th>
+                            <th>EXP Especulado</th>
+                            <th>Drop</th>
+                        </tr>
+                    </thead>
+                    <tbody id="eventBossesTableBody">
+                        <!-- Event Bosses will be inserted here by JavaScript -->
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="boss-navigation">
+                <a href="bosses.html" class="btn-nav">
+                    ← Ver Bosses Normais
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Item Modal -->
+    <div id="itemModal" class="item-modal">
+        <div class="item-modal-content">
+            <span class="item-modal-close">&times;</span>
+            <div id="itemModalBody"></div>
+        </div>
+    </div>
+
+    <!-- Footer loaded via js/components.js -->
+
+    <script src="js/components.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/render.js"></script>
+    <script src="js/modal.js"></script>
+    <script src="js/bosses-evento.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Lista completa de monstros normais do Rucoy Online com informações de HP, EXP, Gold e drops.">
+    <title>Monstros Normais - Rucoy Brasil</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/monsters.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header and Sidebar loaded via js/components.js -->
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <div class="section-header">
+                <h2><i class="fas fa-dragon"></i> Monstros Normais</h2>
+            </div>
+
+            <div class="monsters-intro">
+                <p>Os <strong>Mobs</strong> são como chamamos os Monstros do Rucoy Online, criaturas dos mais variados tipos, níveis e força, são eles quem nos proporcionam Exp para subir nossos Níveis e Skill, caso tiver sorte, você pode adquirir Itens e Gold.</p>
+                <p class="warning"><i class="fas fa-exclamation-triangle"></i> <strong>Atenção:</strong> A precisão do valor de Gold pode estar incorreta.</p>
+            </div>
+
+            <div class="monsters-table-container">
+                <table class="monsters-table">
+                    <thead>
+                        <tr>
+                            <th>Sprite</th>
+                            <th>Nome</th>
+                            <th>Level</th>
+                            <th>HP</th>
+                            <th>EXP</th>
+                            <th>Gold Dropado</th>
+                            <th>Drop</th>
+                        </tr>
+                    </thead>
+                    <tbody id="monstersTableBody">
+                        <!-- Monsters will be inserted here by JavaScript -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <!-- Item Modal -->
+    <div id="itemModal" class="item-modal">
+        <div class="item-modal-content">
+            <span class="item-modal-close">&times;</span>
+            <div id="itemModalBody"></div>
+        </div>
+    </div>
+
+    <!-- Footer loaded via js/components.js -->
+
+    <script src="js/components.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/render.js"></script>
+    <script src="js/modal.js"></script>
+    <script src="js/monsters.js"></script>
+</body>
+</html>

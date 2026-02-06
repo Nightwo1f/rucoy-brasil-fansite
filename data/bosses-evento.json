@@ -1,0 +1,11 @@
+[
+  { "name": "Wicked Pumpkin", "hp": "???", "exp": "???", "sprite": "🎃", "drops": ["Pumpkin Head", "Halloween Candy", "Wicked Staff"] },
+  { "name": "La Calaca", "hp": "???", "exp": "???", "sprite": "💀", "drops": ["Skull Mask", "Day of Dead Outfit", "Skeleton Key"] },
+  { "name": "Haunted Willow", "hp": "???", "exp": "???", "sprite": "🌳", "drops": ["Willow Branch", "Ghost Essence", "Haunted Wood"] },
+  { "name": "Evil Snowman", "hp": "???", "exp": "???", "sprite": "⛄", "drops": ["Snowman Hat", "Ice Carrot", "Frozen Heart"] },
+  { "name": "Evil Santa", "hp": "???", "exp": "???", "sprite": "🎅", "drops": ["Santa Hat", "Coal Bag", "Christmas Gift"] },
+  { "name": "Clyde Rabbit", "hp": "???", "exp": "???", "sprite": "🐰", "drops": ["Rabbit Ears", "Easter Egg", "Carrot Staff"] },
+  { "name": "Bonnie Rabbit", "hp": "???", "exp": "???", "sprite": "🐰", "drops": ["Rabbit Ears", "Easter Egg", "Carrot Staff"] },
+  { "name": "Drakon The Devourer", "hp": "???", "exp": "???", "sprite": "🐉", "drops": ["Devourer Scale", "Drakon's Claw", "Devourer Armor"] },
+  { "name": "Rat King", "hp": "???", "exp": "???", "sprite": "🐀", "drops": ["Rat King Crown", "Royal Rat Tail", "King's Scepter"] }
+]
