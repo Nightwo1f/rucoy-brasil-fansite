@@ -430,7 +430,14 @@
     font-size: 1.2rem;
 }
 
-/* Responsive */
+/* Responsive: ensure content stays visible on mobile */
+@media (max-width: 1024px) {
+    .monsters-table-container {
+        width: 100%;
+        max-width: 100%;
+    }
+}
+
 @media (max-width: 768px) {
     .monsters-table-container {
         padding: 1rem;

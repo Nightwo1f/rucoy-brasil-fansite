@@ -13,7 +13,8 @@ async function loadFansites() {
     try {
         container.style.opacity = '0.5';
         
-        const response = await fetch('./data/fansites.json');
+        var dataPath = typeof getDataPath === 'function' ? getDataPath() : './';
+        const response = await fetch(dataPath + 'data/fansites.json');
         if (!response.ok) throw new Error(`Failed to load fansites: ${response.status}`);
         
         const fansites = await response.json();

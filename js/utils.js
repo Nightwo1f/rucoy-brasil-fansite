@@ -3,6 +3,13 @@
  * Shared utility functions used across the site
  */
 
+// Resolve base URL for current document (works on GitHub Pages, Live Server, file://)
+function getDataPath() {
+    var loc = window.location;
+    var path = loc.pathname.replace(/\/[^/]*$/, '/') || '/';
+    return loc.origin + path;
+}
+
 // Format number with locale string
 function formatNumber(num) {
     if (typeof num === 'string') return num;

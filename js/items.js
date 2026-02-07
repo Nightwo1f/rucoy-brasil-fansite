@@ -22,6 +22,17 @@ async function loadItemsData() {
     }
 }
 
+// Supported item types (filter categories); items with unknown type fall under "other"
+var ITEM_TYPES = ['sword', 'axe', 'bow', 'staff', 'dagger', 'helmet', 'armor', 'legs', 'boots', 'shield', 'ring', 'amulet', 'potion', 'scroll', 'consumable', 'material', 'quest', 'weapon', 'other'];
+
+// Normalize item type: ensure string, fallback to "other"
+function normalizeItemType(item) {
+    var t = item && item.type;
+    if (t === undefined || t === null || typeof t !== 'string') return 'other';
+    t = t.trim().toLowerCase();
+    return t || 'other';
+}
+
 // Render items grid
 function renderItemsGrid(items, category = 'all') {
     const grid = document.getElementById('itemsGrid');
@@ -30,10 +41,19 @@ function renderItemsGrid(items, category = 'all') {
         return;
     }
     
-    // Filter items by category
+    // Filter items by category; items without a known type show under "other"
     let filteredItems = Object.values(items);
     if (category !== 'all') {
-        filteredItems = filteredItems.filter(item => item.type === category);
+        if (category === 'other') {
+            filteredItems = filteredItems.filter(function(item) {
+                var t = normalizeItemType(item);
+                return t === 'other' || ITEM_TYPES.indexOf(t) < 0;
+            });
+        } else {
+            filteredItems = filteredItems.filter(function(item) {
+                return normalizeItemType(item) === category;
+            });
+        }
     }
     
     // Sort by rarity (mythic > legendary > epic > rare > uncommon > common)

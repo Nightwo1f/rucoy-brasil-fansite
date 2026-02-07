@@ -7,14 +7,14 @@
         </div>
         <nav class="main-nav" aria-label="Navegação principal">
             <ul>
-                <li><a href="index.html" data-nav="index">INÍCIO</a></li>
-                <li><a href="premium.html" data-nav="premium">PREMIUM</a></li>
-                <li><a href="download.html" data-nav="download">BAIXAR</a></li>
-                <li><a href="duvidas.html" data-nav="duvidas">DÚVIDAS FREQUENTES</a></li>
-                <li><a href="forum.html" data-nav="forum">FÓRUM</a></li>
-                <li><a href="sobre.html" data-nav="sobre">O RUCOY</a></li>
-                <li><a href="fansites.html" data-nav="fansites">FANSITES</a></li>
-                <li><a href="noticias.html" data-nav="noticias">NOTÍCIAS</a></li>
+                <li><a href="index.html" data-nav="index" target="_self">INÍCIO</a></li>
+                <li><a href="premium.html" data-nav="premium" target="_self">PREMIUM</a></li>
+                <li><a href="download.html" data-nav="download" target="_self">BAIXAR</a></li>
+                <li><a href="duvidas.html" data-nav="duvidas" target="_self">DÚVIDAS FREQUENTES</a></li>
+                <li><a href="forum.html" data-nav="forum" target="_self">FÓRUM</a></li>
+                <li><a href="sobre.html" data-nav="sobre" target="_self">O RUCOY</a></li>
+                <li><a href="fansites.html" data-nav="fansites" target="_self">FANSITES</a></li>
+                <li><a href="noticias.html" data-nav="noticias" target="_self">NOTÍCIAS</a></li>
             </ul>
         </nav>
         <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu" aria-expanded="false">
@@ -25,65 +25,81 @@
 
 <!-- Sidebar Menu -->
 <aside class="sidebar" aria-label="Menu lateral">
+    <!-- Main nav links inside sidebar (visible only on mobile for full navigation) -->
+    <div class="sidebar-main-nav" aria-label="Menu principal">
+        <h3>MENU PRINCIPAL</h3>
+        <ul>
+            <li><a href="index.html" data-nav="index" target="_self">INÍCIO</a></li>
+            <li><a href="premium.html" data-nav="premium" target="_self">PREMIUM</a></li>
+            <li><a href="download.html" data-nav="download" target="_self">BAIXAR</a></li>
+            <li><a href="duvidas.html" data-nav="duvidas" target="_self">DÚVIDAS FREQUENTES</a></li>
+            <li><a href="forum.html" data-nav="forum" target="_self">FÓRUM</a></li>
+            <li><a href="sobre.html" data-nav="sobre" target="_self">O RUCOY</a></li>
+            <li><a href="fansites.html" data-nav="fansites" target="_self">FANSITES</a></li>
+            <li><a href="noticias.html" data-nav="noticias" target="_self">NOTÍCIAS</a></li>
+        </ul>
+    </div>
     <div class="sidebar-section">
         <h3>GERAL</h3>
         <ul>
-            <li><a href="contato.html">CONTATO</a></li>
-            <li><a href="tabela-experiencia.html">TABELA DE EXPERIÊNCIA</a></li>
-            <li><a href="calculadora-stamina.html">CALCULADORA DE STAMINA</a></li>
-            <li><a href="onde-cacar.html">ONDE CAÇAR?</a></li>
-            <li><a href="skills-avancadas.html">SKILLS AVANÇADAS</a></li>
-            <li><a href="skills.html">SKILLS</a></li>
-            <li><a href="pets.html">PETS</a></li>
-            <li><a href="ferreiros.html">FERREIROS</a></li>
-            <li><a href="mapas.html">MAPAS</a></li>
-            <li><a href="potions.html">POÇÕES</a></li>
-            <li><a href="items.html" data-sidebar="items">ITENS</a></li>
+            <li><a href="contato.html" target="_self">CONTATO</a></li>
+            <li><a href="tabela-experiencia.html" target="_self">TABELA DE EXPERIÊNCIA</a></li>
+            <li><a href="calculadora-stamina.html" target="_self">CALCULADORA DE STAMINA</a></li>
+            <li><a href="onde-cacar.html" target="_self">ONDE CAÇAR?</a></li>
+            <li><a href="skills-avancadas.html" target="_self">SKILLS AVANÇADAS</a></li>
+            <li><a href="skills.html" target="_self">SKILLS</a></li>
+            <li><a href="pets.html" target="_self">PETS</a></li>
+            <li><a href="ferreiros.html" target="_self">FERREIROS</a></li>
+            <li><a href="mapas.html" target="_self">MAPAS</a></li>
+            <li><a href="potions.html" target="_self">POÇÕES</a></li>
+            <li><a href="items.html" data-sidebar="items" target="_self">ITENS</a></li>
         </ul>
     </div>
 
     <div class="sidebar-section">
         <h3>MONSTROS</h3>
         <ul>
-            <li><a href="monstros-normais.html" data-sidebar="monstros-normais">NORMAIS</a></li>
-            <li><a href="bosses.html" data-sidebar="bosses">BOSS</a></li>
-            <li><a href="bosses-evento.html" data-sidebar="bosses-evento">BOSS EVENTO</a></li>
+            <li><a href="monstros-normais.html" data-sidebar="monstros-normais" target="_self">NORMAIS</a></li>
+            <li><a href="bosses.html" data-sidebar="bosses" target="_self">BOSS</a></li>
+            <li><a href="bosses-evento.html" data-sidebar="bosses-evento" target="_self">BOSS EVENTO</a></li>
         </ul>
     </div>
 
     <div class="sidebar-section">
         <h3>QUESTS</h3>
         <ul>
-            <li><a href="quests.html">TODAS AS QUESTS</a></li>
+            <li><a href="quests.html" target="_self">TODAS AS QUESTS</a></li>
         </ul>
     </div>
 
     <div class="sidebar-section">
         <h3>EQUIPAMENTOS</h3>
         <ul>
-            <li><a href="equipamentos.html">VOCAÇÃO</a></li>
-            <li><a href="armas.html">ARMAS</a></li>
-            <li><a href="armaduras.html">ARMADURAS</a></li>
-            <li><a href="aneis.html">ANÉIS</a></li>
-            <li><a href="amuletos.html">AMULETOS</a></li>
+            <li><a href="equipamentos.html" target="_self">VOCAÇÃO</a></li>
+            <li><a href="armas.html" target="_self">ARMAS</a></li>
+            <li><a href="armaduras.html" target="_self">ARMADURAS</a></li>
+            <li><a href="aneis.html" target="_self">ANÉIS</a></li>
+            <li><a href="amuletos.html" target="_self">AMULETOS</a></li>
         </ul>
     </div>
 
     <div class="sidebar-section">
         <h3>MODS</h3>
         <ul>
-            <li><a href="mods.html">TUTORIAL (YOUTUBE)</a></li>
-            <li><a href="mods-pack.html">MEGA PACK</a></li>
+            <li><a href="mods.html" target="_self">TUTORIAL (YOUTUBE)</a></li>
+            <li><a href="mods-pack.html" target="_self">MEGA PACK</a></li>
         </ul>
     </div>
 
     <div class="sidebar-section">
         <h3>RANKING</h3>
         <ul>
-            <li><a href="ranking-level.html">RANK LVL</a></li>
-            <li><a href="ranking-pvp.html">RANK PVP</a></li>
-            <li><a href="ranking-conquista.html">RANK CONQUISTA</a></li>
-            <li><a href="ranking-diario.html">RANK DIÁRIO</a></li>
+            <li><a href="ranking-level.html" target="_self">RANK LVL</a></li>
+            <li><a href="ranking-pvp.html" target="_self">RANK PVP</a></li>
+            <li><a href="ranking-conquista.html" target="_self">RANK CONQUISTA</a></li>
+            <li><a href="ranking-diario.html" target="_self">RANK DIÁRIO</a></li>
         </ul>
     </div>
 </aside>
+<!-- Overlay for mobile sidebar (closes sidebar when clicked) -->
+<div class="sidebar-overlay" id="sidebarOverlay" aria-hidden="true"></div>

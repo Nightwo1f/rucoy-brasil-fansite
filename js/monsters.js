@@ -14,7 +14,7 @@ async function populateMonstersTable() {
     try {
         // Show loading state
         tbody.style.opacity = '0.5';
-        
+        // Relative path: works on GitHub Pages, Live Server and file://
         const response = await fetch('./data/monsters.json');
         if (!response.ok) throw new Error(`Failed to load monsters data: ${response.status}`);
         

@@ -1,104 +1,96 @@
 /**
  * Component Loader
- * Loads header and footer components dynamically
+ * Header + Sidebar + Footer
+ * Versão estabilizada para mobile, JSON fetch e GitHub Pages
  */
 
-// Load component from HTML file
-async function loadComponent(componentPath, position) {
+async function loadComponent(path, position) {
     try {
-        const response = await fetch(componentPath.startsWith('./') ? componentPath : `./${componentPath}`);
-        if (!response.ok) throw new Error(`Failed to load ${componentPath}`);
+        const response = await fetch(path.startsWith('./') ? path : `./${path}`);
+        if (!response.ok) throw new Error(`Erro ao carregar ${path}`);
+
         const html = await response.text();
-        const tempDiv = document.createElement('div');
-        tempDiv.innerHTML = html;
-        
-        // Insert all elements (header.html contains both header and sidebar)
-        const elements = Array.from(tempDiv.children);
-        
+        const wrapper = document.createElement('div');
+        wrapper.innerHTML = html;
+
+        const nodes = Array.from(wrapper.children);
+
         if (position === 'prepend') {
-            elements.forEach((element, index) => {
-                document.body.insertBefore(element, document.body.firstChild);
+            nodes.reverse().forEach(node => {
+                document.body.insertBefore(node, document.body.firstChild);
             });
-        } else if (position === 'append') {
-            elements.forEach(element => {
-                document.body.appendChild(element);
-            });
+        } else {
+            nodes.forEach(node => document.body.appendChild(node));
         }
-        
-        // Initialize component-specific functionality after load
-        if (componentPath.includes('header')) {
-            initNavigation();
-        }
-    } catch (error) {
-        // Component load failed; navigation may be incomplete
+    } catch (err) {
+        console.error(err);
     }
 }
 
-// Initialize navigation active states
 function initNavigation() {
-    const currentPage = window.location.pathname.split('/').pop() || 'index.html';
-    
-    // Main navigation
+    const currentPage =
+        window.location.pathname.split('/').pop() || 'index.html';
+
+    // ===== ATIVO NO MENU =====
     document.querySelectorAll('[data-nav]').forEach(link => {
-        const linkPage = link.getAttribute('href').split('/').pop();
-        if (linkPage === currentPage) {
+        if (link.getAttribute('href') === currentPage) {
             link.classList.add('active');
-            link.setAttribute('aria-current', 'page');
         }
     });
-    
-    // Sidebar navigation
+
     document.querySelectorAll('[data-sidebar]').forEach(link => {
-        const linkPage = link.getAttribute('href').split('/').pop();
-        if (linkPage === currentPage) {
+        if (link.getAttribute('href') === currentPage) {
             link.classList.add('active');
         }
     });
-    
-    // Mobile menu toggle - initialize only once
-    const mobileMenuToggle = document.getElementById('mobileMenuToggle');
+
+    // ===== MOBILE MENU =====
+    const toggle = document.getElementById('mobileMenuToggle');
     const sidebar = document.querySelector('.sidebar');
-    
-    if (mobileMenuToggle && sidebar && !mobileMenuToggle.dataset.initialized) {
-        // Mark as initialized to prevent duplicate handlers
-        mobileMenuToggle.dataset.initialized = 'true';
-        
-        // Toggle sidebar on button click
-        mobileMenuToggle.addEventListener('click', function(e) {
-            e.stopPropagation(); // Prevent event bubbling to document
-            e.preventDefault(); // Prevent any default behavior
-            const isExpanded = sidebar.classList.toggle('active');
-            mobileMenuToggle.setAttribute('aria-expanded', isExpanded);
-        });
-        
-        // Close sidebar when clicking outside (only on mobile)
-        // Store handler reference to allow removal if needed
-        if (!window.mobileMenuOutsideClickHandler) {
-            window.mobileMenuOutsideClickHandler = function(event) {
-                if (window.innerWidth <= 1024 && sidebar && mobileMenuToggle) {
-                    if (!sidebar.contains(event.target) && 
-                        !mobileMenuToggle.contains(event.target) && 
-                        sidebar.classList.contains('active')) {
-                        sidebar.classList.remove('active');
-                        mobileMenuToggle.setAttribute('aria-expanded', 'false');
-                    }
-                }
-            };
-            // Use capture phase to ensure it fires before other click handlers
-            document.addEventListener('click', window.mobileMenuOutsideClickHandler, true);
+
+    if (!toggle || !sidebar) return;
+    if (toggle.dataset.ready) return;
+
+    toggle.dataset.ready = 'true';
+
+    toggle.addEventListener('click', e => {
+        e.preventDefault();
+        e.stopPropagation();
+        sidebar.classList.toggle('active');
+        toggle.setAttribute(
+            'aria-expanded',
+            sidebar.classList.contains('active')
+        );
+    });
+
+    // Fecha sidebar clicando fora (somente mobile)
+    document.addEventListener('click', e => {
+        if (window.innerWidth > 1024) return;
+        if (!sidebar.classList.contains('active')) return;
+
+        if (
+            !sidebar.contains(e.target) &&
+            !toggle.contains(e.target)
+        ) {
+            sidebar.classList.remove('active');
+            toggle.setAttribute('aria-expanded', 'false');
         }
-    }
+    });
+
+    // NÃO impedir navegação normal
+    sidebar.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+            if (window.innerWidth <= 1024) {
+                sidebar.classList.remove('active');
+                toggle.setAttribute('aria-expanded', 'false');
+            }
+        });
+    });
 }
 
-// Load all components on page load
-document.addEventListener('DOMContentLoaded', async function() {
-    // Load header (includes sidebar) at the beginning
-    await loadComponent('components/header.html', 'prepend');
-    
-    // Load footer at the end
-    await loadComponent('components/footer.html', 'append');
-    
-    // Initialize navigation immediately after components are inserted
-    // No timeout needed - components are already in DOM after await
+document.addEventListener('DOMContentLoaded', async () => {
+    await loadComponent('./components/header.html', 'prepend');
+    await loadComponent('./components/footer.html', 'append');
+
     initNavigation();
 });

@@ -17,6 +17,7 @@ async function loadItemsData() {
         return itemsCachePromise;
     }
     
+    // Relative path: works on GitHub Pages, Live Server and file://
     itemsCachePromise = fetch('./data/items.json')
         .then(response => {
             if (!response.ok) throw new Error(`Failed to load items: ${response.status}`);

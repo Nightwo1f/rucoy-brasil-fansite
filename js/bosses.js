@@ -14,7 +14,7 @@ async function populateBossesTable() {
     try {
         // Show loading state
         tbody.style.opacity = '0.5';
-        
+        // Relative path: works on GitHub Pages, Live Server and file://
         const response = await fetch('./data/bosses.json');
         if (!response.ok) throw new Error(`Failed to load bosses data: ${response.status}`);
         
