@@ -1,76 +1,79 @@
-# Rucoy Brasil - Blog do Rucoy Online
+# Rucoy Brasil Fansite
 
-Este é um blog completo adaptado do TibiaME Brasil para o jogo Rucoy Online. O site oferece informações, guias, notícias e recursos para jogadores do Rucoy Online.
+Site de fas nao oficial para reunir informacoes, guias, itens, monstros, bosses, noticias e links uteis sobre Rucoy Online.
 
-## 🎮 Sobre o Projeto
+## Como Rodar Localmente
 
-O Rucoy Brasil é um site de fãs dedicado ao MMORPG Rucoy Online, oferecendo:
-- Notícias atualizadas do jogo
-- Guias e tutoriais
-- Informações sobre classes, skills e equipamentos
-- Rankings e estatísticas
-- Links para download
-- E muito mais!
+Este projeto usa HTML, CSS e JavaScript puro, mas precisa ser servido por HTTP porque os componentes e dados JSON sao carregados com `fetch()`. Abrir `index.html` diretamente com `file://` pode quebrar o header, footer, sidebar e listas carregadas de `data/*.json`.
 
-## 📁 Estrutura do Projeto
+Na raiz do projeto, rode:
 
-```
-rucoy/
-├── index.html          # Página principal
-├── noticias.html       # Página de notícias
-├── download.html       # Página de download
-├── sobre.html          # Página sobre o jogo
-├── css/
-│   └── style.css      # Estilos principais
-├── js/
-│   └── main.js        # JavaScript principal
-└── README.md          # Este arquivo
+```bash
+python -m http.server 8080 --bind 127.0.0.1
 ```
 
-## 🚀 Como Usar
+Depois acesse:
 
-1. Abra o arquivo `index.html` em seu navegador
-2. Navegue pelas diferentes seções usando o menu
-3. O site é totalmente responsivo e funciona em dispositivos móveis e desktop
+```text
+http://127.0.0.1:8080/index.html
+```
 
-## 🎨 Características
+Se a porta `8080` ja estiver em uso, escolha outra:
 
-- **Design Moderno**: Interface limpa e moderna com tema escuro
-- **Responsivo**: Funciona perfeitamente em celulares, tablets e desktops
-- **Navegação Intuitiva**: Menu lateral e superior para fácil acesso
-- **Links Oficiais**: Integração com o site oficial do Rucoy Online
-- **Estatísticas**: Exibição de dados do servidor e rankings
+```bash
+python -m http.server 3000 --bind 127.0.0.1
+```
 
-## 📱 Plataformas Suportadas
+E acesse:
 
-- Android
-- iOS
-- Windows PC
-- Navegadores Web
+```text
+http://127.0.0.1:3000/index.html
+```
 
-## 🔗 Links Importantes
+## Estrutura
 
-- **Site Oficial**: https://www.rucoyonline.com
-- **Rankings**: https://www.rucoyonline.com/highscores/experience
+```text
+.
+├── components/        # Header, sidebar e footer carregados via JavaScript
+├── css/               # Estilos base, layout, componentes, itens e monstros
+├── data/              # Dados JSON de itens, monstros, bosses e fansites
+├── js/                # Scripts de componentes, renderizacao, modais e paginas
+├── index.html         # Pagina inicial
+├── items.html         # Lista geral de itens
+├── monstros-normais.html
+├── bosses.html
+└── bosses-evento.html
+```
 
-## 🛠️ Tecnologias Utilizadas
+## Paginas Atuais
+
+- `index.html`
+- `download.html`
+- `sobre.html`
+- `noticias.html`
+- `fansites.html`
+- `items.html`
+- `armas.html`
+- `armaduras.html`
+- `amuletos.html`
+- `aneis.html`
+- `potions.html`
+- `monstros-normais.html`
+- `bosses.html`
+- `bosses-evento.html`
+
+Algumas paginas ainda sao placeholders e precisam de conteudo antes de serem consideradas prontas.
+
+## Tecnologias
 
 - HTML5
-- CSS3 (com variáveis CSS e Grid Layout)
-- JavaScript (Vanilla)
-- Font Awesome (ícones)
-- Design responsivo com Media Queries
+- CSS3
+- JavaScript vanilla
+- JSON local para dados
+- Font Awesome via CDN
 
-## 📝 Notas
+## Observacoes
 
-- Este é um site de fãs não oficial
-- Todos os direitos do Rucoy Online pertencem aos seus respectivos proprietários
-- O conteúdo é adaptado do blog TibiaME Brasil para o Rucoy Online
-
-## 📄 Licença
-
-Este projeto é apenas para fins educacionais e de fãs. Rucoy Online é uma marca registrada de seus respectivos proprietários.
-
----
-
-**Desenvolvido com ❤️ para a comunidade Rucoy Brasil**
+- Este e um fansite nao oficial.
+- Rucoy Online pertence aos seus respectivos proprietarios.
+- Para publicar em GitHub Pages, mantenha os caminhos relativos atuais (`./components`, `./data`, `css`, `js`).
