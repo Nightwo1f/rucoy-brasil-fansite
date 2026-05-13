@@ -48,7 +48,7 @@ function renderMonsterRow(monster) {
     const spriteCell = document.createElement('td');
     const monsterName = monster.name != null ? String(monster.name) : '-';
     const monsterSprite = monster.sprite != null ? String(monster.sprite) : '';
-    spriteCell.innerHTML = `<div class="monster-sprite" aria-label="${monsterName} sprite">${monsterSprite}</div>`;
+    spriteCell.innerHTML = renderCreatureImage(monster.image, monsterName, monsterSprite);
     
     const nameCell = document.createElement('td');
     nameCell.innerHTML = `<span class="monster-name">${monsterName}</span>`;
@@ -92,7 +92,7 @@ function renderBossRow(boss) {
     const spriteCell = document.createElement('td');
     const bossName = boss.name != null ? String(boss.name) : '-';
     const bossSprite = boss.sprite != null ? String(boss.sprite) : '';
-    spriteCell.innerHTML = `<div class="monster-sprite" aria-label="${bossName} sprite">${bossSprite}</div>`;
+    spriteCell.innerHTML = renderCreatureImage(boss.image, bossName, bossSprite);
     
     const nameCell = document.createElement('td');
     nameCell.innerHTML = `<span class="monster-name">${bossName}</span>`;
@@ -137,11 +137,11 @@ async function renderDropsAsync(itemIds) {
             const item = items[itemId];
             const dropItem = document.createElement('span');
             dropItem.className = `drop-item ${item ? item.rarityColor : ''}`;
-            dropItem.textContent = item ? item.name : itemId;
+            dropItem.textContent = item ? item.name : humanizeId(itemId);
             dropItem.setAttribute('data-item', itemId);
             dropItem.setAttribute('role', 'button');
             dropItem.setAttribute('tabindex', '0');
-            dropItem.setAttribute('aria-label', `Ver detalhes de ${item ? item.name : itemId}`);
+            dropItem.setAttribute('aria-label', `Ver detalhes de ${item ? item.name : humanizeId(itemId)}`);
             
             dropItem.addEventListener('click', (e) => {
                 e.preventDefault();
@@ -218,4 +218,25 @@ function formatNumber(num) {
     if (typeof num === 'string') return num;
     if (typeof num.toLocaleString !== 'function') return String(num);
     return num.toLocaleString();
+}
+
+function renderCreatureImage(image, name, fallback) {
+    if (image) {
+        return `
+            <div class="monster-sprite" aria-label="${name} sprite">
+                <img src="${image}" alt="${name}" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                <span style="display:none;">${fallback || ''}</span>
+            </div>
+        `;
+    }
+
+    return `<div class="monster-sprite" aria-label="${name} sprite">${fallback || ''}</div>`;
+}
+
+function humanizeId(value) {
+    return String(value || '')
+        .replace(/_/g, ' ')
+        .replace(/\b\w/g, function(letter) {
+            return letter.toUpperCase();
+        });
 }

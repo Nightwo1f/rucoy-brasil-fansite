@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Lista completa de itens do Rucoy Online com informações sobre raridade, atributos e drops.">
+    <meta name="description" content="Lista completa de itens do Rucoy Online com informacoes sobre raridade, atributos e drops.">
     <title>Itens - Rucoy Brasil FanSite</title>
     <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/layout.css">
@@ -15,7 +15,6 @@
 <body>
     <!-- Header and Sidebar loaded via js/components.js -->
 
-    <!-- Main Content -->
     <main class="main-content">
         <div class="container">
             <div class="section-header">
@@ -23,74 +22,57 @@
             </div>
 
             <div class="items-intro">
-                <p>Explore todos os itens disponíveis no Rucoy Online. Filtre por categoria para encontrar rapidamente o que procura.</p>
+                <p>Explore os itens importados da Rucoy Wiki. Filtre por categoria ou use a busca para encontrar rapidamente o que procura.</p>
             </div>
 
-            <!-- Category Filters -->
             <div class="items-categories" id="itemsCategories">
                 <button class="category-btn active" data-category="all">
                     <i class="fas fa-th"></i> Todos
                 </button>
-                <button class="category-btn" data-category="sword">
-                    <i class="fas fa-sword"></i> Espada
-                </button>
-                <button class="category-btn" data-category="axe">
-                    <i class="fas fa-axe"></i> Machado
-                </button>
-                <button class="category-btn" data-category="bow">
-                    <i class="fas fa-bow-arrow"></i> Arco
-                </button>
-                <button class="category-btn" data-category="staff">
-                    <i class="fas fa-wand-magic-sparkles"></i> Cajado
-                </button>
-                <button class="category-btn" data-category="dagger">
-                    <i class="fas fa-dagger"></i> Adaga
-                </button>
-                <button class="category-btn" data-category="helmet">
-                    <i class="fas fa-hard-hat"></i> Capacete
+                <button class="category-btn" data-category="weapon">
+                    <i class="fas fa-shield-halved"></i> Armas
                 </button>
                 <button class="category-btn" data-category="armor">
-                    <i class="fas fa-vest-patches"></i> Armadura
+                    <i class="fas fa-vest-patches"></i> Armor
+                </button>
+                <button class="category-btn" data-category="light_armor">
+                    <i class="fas fa-person-running"></i> Light Armor
+                </button>
+                <button class="category-btn" data-category="robe">
+                    <i class="fas fa-hat-wizard"></i> Robe
+                </button>
+                <button class="category-btn" data-category="helmet">
+                    <i class="fas fa-hard-hat"></i> Helmet
+                </button>
+                <button class="category-btn" data-category="hood">
+                    <i class="fas fa-user-ninja"></i> Hood
+                </button>
+                <button class="category-btn" data-category="hat">
+                    <i class="fas fa-hat-wizard"></i> Hat
                 </button>
                 <button class="category-btn" data-category="legs">
-                    <i class="fas fa-socks"></i> Calças
+                    <i class="fas fa-socks"></i> Legs
                 </button>
                 <button class="category-btn" data-category="boots">
-                    <i class="fas fa-boot"></i> Botas
+                    <i class="fas fa-shoe-prints"></i> Boots
                 </button>
                 <button class="category-btn" data-category="shield">
-                    <i class="fas fa-shield"></i> Escudo
+                    <i class="fas fa-shield"></i> Shield
                 </button>
                 <button class="category-btn" data-category="ring">
-                    <i class="fas fa-ring"></i> Anel
+                    <i class="fas fa-ring"></i> Ring
                 </button>
                 <button class="category-btn" data-category="amulet">
-                    <i class="fas fa-gem"></i> Amuleto
+                    <i class="fas fa-gem"></i> Amulet
                 </button>
                 <button class="category-btn" data-category="potion">
-                    <i class="fas fa-flask"></i> Poção
-                </button>
-                <button class="category-btn" data-category="scroll">
-                    <i class="fas fa-scroll"></i> Pergaminho
-                </button>
-                <button class="category-btn" data-category="consumable">
-                    <i class="fas fa-utensils"></i> Consumível
-                </button>
-                <button class="category-btn" data-category="material">
-                    <i class="fas fa-cubes"></i> Material
-                </button>
-                <button class="category-btn" data-category="quest">
-                    <i class="fas fa-book"></i> Quest
-                </button>
-                <button class="category-btn" data-category="weapon">
-                    <i class="fas fa-sword"></i> Arma
+                    <i class="fas fa-flask"></i> Potion
                 </button>
                 <button class="category-btn" data-category="other">
                     <i class="fas fa-box"></i> Outros
                 </button>
             </div>
 
-            <!-- Items Grid -->
             <div class="items-grid" id="itemsGrid">
                 <div class="items-loading">
                     <i class="fas fa-spinner fa-spin"></i> Carregando itens...
@@ -99,7 +81,6 @@
         </div>
     </main>
 
-    <!-- Item Modal -->
     <div id="itemModal" class="item-modal">
         <div class="item-modal-content">
             <span class="item-modal-close">&times;</span>

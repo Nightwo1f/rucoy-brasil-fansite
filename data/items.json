@@ -1,518 +1,327 @@
 {
-  "rat_tail": {
-    "id": "rat_tail",
-    "name": "Rat Tail",
-    "rarity": "common",
-    "rarityColor": "rarity-white",
-    "type": "other",
-    "description": "Cauda de rato, pode ser usada em crafting.",
-    "attributes": "-",
-    "sellPrice": "-",
+  "golden_training_dagger": {
+    "id": "golden_training_dagger",
+    "name": "Golden Training Dagger",
+    "rarity": "legendary",
+    "rarityColor": "rarity-yellow",
+    "type": "weapon",
+    "slot": "weapon",
+    "vocation": "melee",
+    "sourceCategory": "Sword List",
+    "image": "",
+    "attributes": "Damage: 4 7 9 11 13",
+    "sellPrice": "N/A",
+    "buyPrice": "1,500 Diamonds (Attack 4 only)",
     "droppedBy": [
-      "rat",
-      "rat_2"
+      "Gear Merchant Demon Lv 450"
     ],
-    "image": "images/items/rat_tail.png"
+    "description": ""
   },
-  "small_health_potion": {
-    "id": "small_health_potion",
-    "name": "Small Health Potion",
-    "rarity": "common",
-    "rarityColor": "rarity-white",
-    "type": "other",
-    "description": "Restaura uma pequena quantidade de vida.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "rat",
-      "rat_2"
-    ],
-    "image": "images/items/small_health_potion.png"
-  },
-  "crow_feather": {
-    "id": "crow_feather",
-    "name": "Crow Feather",
-    "rarity": "common",
-    "rarityColor": "rarity-white",
-    "type": "other",
-    "description": "Pena de corvo, usada em poções e crafting.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "crow"
-    ],
-    "image": "images/items/crow_feather.png"
-  },
-  "small_mana_potion": {
-    "id": "small_mana_potion",
-    "name": "Small Mana Potion",
-    "rarity": "common",
-    "rarityColor": "rarity-white",
-    "type": "other",
-    "description": "Restaura uma pequena quantidade de mana.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "crow"
-    ],
-    "image": "images/items/small_mana_potion.png"
-  },
-  "wolf_pelt": {
-    "id": "wolf_pelt",
-    "name": "Wolf Pelt",
-    "rarity": "common",
-    "rarityColor": "rarity-white",
-    "type": "other",
-    "description": "Pele de lobo, usada para criar armaduras leves.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "wolf"
-    ],
-    "image": "images/items/wolf_pelt.png"
-  },
-  "leather_boots": {
-    "id": "leather_boots",
-    "name": "Leather Boots",
-    "rarity": "common",
-    "rarityColor": "rarity-white",
-    "type": "other",
-    "description": "Botas de couro básicas.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "wolf"
-    ],
-    "image": "images/items/leather_boots.png"
-  },
-  "scorpion_stinger": {
-    "id": "scorpion_stinger",
-    "name": "Scorpion Stinger",
-    "rarity": "uncommon",
-    "rarityColor": "rarity-green",
-    "type": "other",
-    "description": "Ferrão de escorpião venenoso.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "scorpion"
-    ],
-    "image": "images/items/scorpion_stinger.png"
-  },
-  "poison_potion": {
-    "id": "poison_potion",
-    "name": "Poison Potion",
-    "rarity": "uncommon",
-    "rarityColor": "rarity-green",
-    "type": "other",
-    "description": "Poção venenosa que causa dano ao longo do tempo.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "cobra",
-      "scorpion"
-    ],
-    "image": "images/items/poison_potion.png"
-  },
-  "snake_skin": {
-    "id": "snake_skin",
-    "name": "Snake Skin",
-    "rarity": "common",
-    "rarityColor": "rarity-white",
-    "type": "other",
-    "description": "Pele de cobra, usada em crafting.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "cobra"
-    ],
-    "image": "images/items/snake_skin.png"
-  },
-  "worm_meat": {
-    "id": "worm_meat",
-    "name": "Worm Meat",
-    "rarity": "common",
-    "rarityColor": "rarity-white",
-    "type": "other",
-    "description": "Carne de verme, pode ser consumida.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "worm"
-    ],
-    "image": "images/items/worm_meat.png"
-  },
-  "health_potion": {
-    "id": "health_potion",
-    "name": "Health Potion",
-    "rarity": "common",
-    "rarityColor": "rarity-white",
-    "type": "other",
-    "description": "Restaura uma quantidade moderada de vida.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "worm",
-      "zombie"
-    ],
-    "image": "images/items/health_potion.png"
-  },
-  "goblin_ear": {
-    "id": "goblin_ear",
-    "name": "Goblin Ear",
-    "rarity": "common",
-    "rarityColor": "rarity-white",
-    "type": "other",
-    "description": "Orelha de goblin, troféu de caça.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "goblin"
-    ],
-    "image": "images/items/goblin_ear.png"
-  },
-  "bronze_sword": {
-    "id": "bronze_sword",
-    "name": "Bronze Sword",
+  "training_dagger": {
+    "id": "training_dagger",
+    "name": "Training Dagger",
     "rarity": "common",
     "rarityColor": "rarity-white",
     "type": "weapon",
-    "description": "Espada de bronze básica.",
-    "attributes": "-",
-    "sellPrice": "-",
+    "slot": "weapon",
+    "vocation": "melee",
+    "sourceCategory": "Sword List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/1/1e/Training_Dagger.png/revision/latest/scale-to-width-down/52?cb=20170126172642",
+    "attributes": "Damage: 5",
+    "sellPrice": "N/A",
+    "buyPrice": "1,000 Gold",
     "droppedBy": [
-      "goblin"
+      "Gear Merchant"
     ],
-    "image": "images/items/bronze_sword.png"
+    "description": ""
   },
-  "leather_armor": {
-    "id": "leather_armor",
-    "name": "Leather Armor",
-    "rarity": "common",
-    "rarityColor": "rarity-white",
-    "type": "armor",
-    "description": "Armadura de couro básica.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "goblin"
-    ],
-    "image": "images/items/leather_armor.png"
-  },
-  "mummy_wrapping": {
-    "id": "mummy_wrapping",
-    "name": "Mummy Wrapping",
-    "rarity": "uncommon",
-    "rarityColor": "rarity-green",
-    "type": "other",
-    "description": "Faixas de múmia antigas.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "mummy"
-    ],
-    "image": "images/items/mummy_wrapping.png"
-  },
-  "ancient_scroll": {
-    "id": "ancient_scroll",
-    "name": "Ancient Scroll",
-    "rarity": "rare",
-    "rarityColor": "rarity-blue",
-    "type": "other",
-    "description": "Pergaminho antigo com escritos misteriosos.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "mummy",
-      "pharaoh"
-    ],
-    "image": "images/items/ancient_scroll.png"
-  },
-  "pharaoh_crown": {
-    "id": "pharaoh_crown",
-    "name": "Pharaoh Crown",
-    "rarity": "rare",
-    "rarityColor": "rarity-blue",
-    "type": "helmet",
-    "description": "Coroa do faraó, item raro.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "pharaoh"
-    ],
-    "image": "images/items/pharaoh_crown.png"
-  },
-  "gold_amulet": {
-    "id": "gold_amulet",
-    "name": "Gold Amulet",
-    "rarity": "rare",
-    "rarityColor": "rarity-blue",
-    "type": "amulet",
-    "description": "Amuleto de ouro que aumenta atributos.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "pharaoh"
-    ],
-    "image": "images/items/gold_amulet.png"
-  },
-  "assassin_dagger": {
-    "id": "assassin_dagger",
-    "name": "Assassin Dagger",
-    "rarity": "uncommon",
-    "rarityColor": "rarity-green",
-    "type": "weapon",
-    "description": "Adaga afiada de assassino.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "assassin"
-    ],
-    "image": "images/items/assassin_dagger.png"
-  },
-  "shadow_cloak": {
-    "id": "shadow_cloak",
-    "name": "Shadow Cloak",
-    "rarity": "uncommon",
-    "rarityColor": "rarity-green",
-    "type": "armor",
-    "description": "Manto das sombras que aumenta furtividade.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "assassin",
-      "assassin_ninja"
-    ],
-    "image": "images/items/shadow_cloak.png"
-  },
-  "poison_vial": {
-    "id": "poison_vial",
-    "name": "Poison Vial",
-    "rarity": "uncommon",
-    "rarityColor": "rarity-green",
-    "type": "other",
-    "description": "Frasco de veneno concentrado.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "assassin",
-      "assassin_ninja",
-      "drow_assassin"
-    ],
-    "image": "images/items/poison_vial.png"
-  },
-  "ninja_star": {
-    "id": "ninja_star",
-    "name": "Ninja Star",
-    "rarity": "uncommon",
-    "rarityColor": "rarity-green",
-    "type": "other",
-    "description": "Estrela ninja arremessável.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "assassin_ninja"
-    ],
-    "image": "images/items/ninja_star.png"
-  },
-  "zombie_brain": {
-    "id": "zombie_brain",
-    "name": "Zombie Brain",
-    "rarity": "uncommon",
-    "rarityColor": "rarity-green",
-    "type": "other",
-    "description": "Cérebro de zumbi, usado em poções.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "zombie"
-    ],
-    "image": "images/items/zombie_brain.png"
-  },
-  "rotten_flesh": {
-    "id": "rotten_flesh",
-    "name": "Rotten Flesh",
-    "rarity": "common",
-    "rarityColor": "rarity-white",
-    "type": "other",
-    "description": "Carne podre de zumbi.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "zombie"
-    ],
-    "image": "images/items/rotten_flesh.png"
-  },
-  "bone": {
-    "id": "bone",
-    "name": "Bone",
-    "rarity": "common",
-    "rarityColor": "rarity-white",
-    "type": "other",
-    "description": "Osso de esqueleto.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "skeleton"
-    ],
-    "image": "images/items/bone.png"
-  },
-  "skeleton_skull": {
-    "id": "skeleton_skull",
-    "name": "Skeleton Skull",
-    "rarity": "uncommon",
-    "rarityColor": "rarity-green",
-    "type": "other",
-    "description": "Crânio de esqueleto.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "skeleton",
-      "skeleton_archer",
-      "skeleton_warrior"
-    ],
-    "image": "images/items/skeleton_skull.png"
-  },
-  "iron_sword": {
-    "id": "iron_sword",
-    "name": "Iron Sword",
+  "dagger": {
+    "id": "dagger",
+    "name": "Dagger",
     "rarity": "common",
     "rarityColor": "rarity-white",
     "type": "weapon",
-    "description": "Espada de ferro resistente.",
-    "attributes": "-",
-    "sellPrice": "-",
+    "slot": "weapon",
+    "vocation": "melee",
+    "sourceCategory": "Sword List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/4/45/Dagger.png/revision/latest/scale-to-width-down/52?cb=20170107162754",
+    "attributes": "Damage: 15 17 19",
+    "sellPrice": "40, Gold 80 Gold, 165 Gold",
+    "buyPrice": "N/A",
     "droppedBy": [
-      "skeleton"
+      "Goblin Lv 15"
     ],
-    "image": "images/items/iron_sword.png"
+    "description": ""
   },
-  "bone_arrow": {
-    "id": "bone_arrow",
-    "name": "Bone Arrow",
+  "short_sword": {
+    "id": "short_sword",
+    "name": "Short Sword",
     "rarity": "common",
     "rarityColor": "rarity-white",
-    "type": "other",
-    "description": "Flecha feita de osso.",
-    "attributes": "-",
-    "sellPrice": "-",
+    "type": "weapon",
+    "slot": "weapon",
+    "vocation": "melee",
+    "sourceCategory": "Sword List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/c/ca/Short_Sword.png/revision/latest/scale-to-width-down/52?cb=20170107163440",
+    "attributes": "Damage: 20 22 24",
+    "sellPrice": "110 Gold, 345 Gold, 690 Gold",
+    "buyPrice": "430 Gold",
     "droppedBy": [
-      "skeleton_archer"
+      "Mummy Lv 25 Pharaoh Lv 35 Assassin Lv 45 Yellow Assassin Lv 50"
     ],
-    "image": "images/items/bone_arrow.png"
+    "description": ""
+  },
+  "sword": {
+    "id": "sword",
+    "name": "Sword",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "weapon",
+    "slot": "weapon",
+    "vocation": "melee",
+    "sourceCategory": "Sword List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/8/89/Sword.png/revision/latest/scale-to-width-down/52?cb=20170107163549",
+    "attributes": "Damage: 25 27 29",
+    "sellPrice": "N/A",
+    "buyPrice": "7,200 Gold",
+    "droppedBy": [
+      "Zombie Lv 65 Skeleton Warrior Lv 90"
+    ],
+    "description": ""
+  },
+  "broadsword": {
+    "id": "broadsword",
+    "name": "Broadsword",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "weapon",
+    "slot": "weapon",
+    "vocation": "melee",
+    "sourceCategory": "Sword List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/8/87/Broadsword.png/revision/latest/scale-to-width-down/50?cb=20161207174646",
+    "attributes": "Damage: 30 32 34 + 1 Melee",
+    "sellPrice": "12,400 Gold",
+    "buyPrice": "N/A",
+    "droppedBy": [
+      "Drow Fighter Lv 135"
+    ],
+    "description": ""
+  },
+  "lizard_slayer": {
+    "id": "lizard_slayer",
+    "name": "Lizard Slayer",
+    "rarity": "rare",
+    "rarityColor": "rarity-blue",
+    "type": "weapon",
+    "slot": "weapon",
+    "vocation": "melee",
+    "sourceCategory": "Sword List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/1/11/Lizard_Slayer.png/revision/latest/scale-to-width-down/52?cb=20170107163912",
+    "attributes": "Damage: 35 37 39 41 + 1 Melee 43 + 2 Melee",
+    "sellPrice": "45,000 Gold",
+    "buyPrice": "N/A",
+    "droppedBy": [
+      "Lizard Warrior Lv 150"
+    ],
+    "description": ""
+  },
+  "gargoyle_slayer": {
+    "id": "gargoyle_slayer",
+    "name": "Gargoyle Slayer",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "weapon",
+    "slot": "weapon",
+    "vocation": "melee",
+    "sourceCategory": "Sword List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/6/67/Gargoyle_Slayer.png/revision/latest/scale-to-width-down/50?cb=20220725215920",
+    "attributes": "Damage: 35 37 39 41 + 1 Melee 43 + 2 Melee",
+    "sellPrice": "45,000 Gold",
+    "buyPrice": "N/A",
+    "droppedBy": [
+      "Gargoyle Lv 190"
+    ],
+    "description": ""
+  },
+  "dragon_slayer": {
+    "id": "dragon_slayer",
+    "name": "Dragon Slayer",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "weapon",
+    "slot": "weapon",
+    "vocation": "melee",
+    "sourceCategory": "Sword List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/0/0e/Dragon_Slayer.png/revision/latest/scale-to-width-down/51?cb=20170127033543",
+    "attributes": "Damage: 40 + 1 Melee 42 + 2 Melee 44 + 3 Melee 46 + 4 Melee 48 + 5 Melee",
+    "sellPrice": "155,000 Gold",
+    "buyPrice": "N/A",
+    "droppedBy": [
+      "Dragon Lv 250"
+    ],
+    "description": ""
+  },
+  "minotaur_slayer": {
+    "id": "minotaur_slayer",
+    "name": "Minotaur Slayer",
+    "rarity": "rare",
+    "rarityColor": "rarity-blue",
+    "type": "weapon",
+    "slot": "weapon",
+    "vocation": "melee",
+    "sourceCategory": "Sword List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/2/2d/Minotaur_Slayer.png/revision/latest/scale-to-width-down/50?cb=20220725215956",
+    "attributes": "Damage: 40 + 1 Melee 42 + 2 Melee 44 + 3 Melee 46 + 4 Melee 48 + 5 Melee",
+    "sellPrice": "155,000 Gold",
+    "buyPrice": "N/A",
+    "droppedBy": [
+      "Minotaur Lv 225"
+    ],
+    "description": ""
+  },
+  "icy_broadsword": {
+    "id": "icy_broadsword",
+    "name": "Icy Broadsword",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "weapon",
+    "slot": "weapon",
+    "vocation": "melee",
+    "sourceCategory": "Sword List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/8/83/Icy_Broadsword.png/revision/latest/scale-to-width-down/52?cb=20170531122110",
+    "attributes": "Damage: 45 + 1 Melee 47 + 2 Melee 49 + 3 Melee 51 + 4 Melee 53 + 5 Melee",
+    "sellPrice": "205,000 Gold",
+    "buyPrice": "N/A",
+    "droppedBy": [
+      "Yeti Lv 350"
+    ],
+    "description": ""
+  },
+  "lava_broadsword": {
+    "id": "lava_broadsword",
+    "name": "Lava Broadsword",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "weapon",
+    "slot": "weapon",
+    "vocation": "melee",
+    "sourceCategory": "Sword List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/b/b5/Lava_Broadsword.png/revision/latest/scale-to-width-down/52?cb=20220725213316",
+    "attributes": "Damage: 45 + 1 Melee 47 + 2 Melee 49 + 3 Melee 51 + 4 Melee 53 + 5 Melee",
+    "sellPrice": "205,000 Gold",
+    "buyPrice": "N/A",
+    "droppedBy": [
+      "Orthrus Lv 400"
+    ],
+    "description": ""
+  },
+  "golden_broadsword": {
+    "id": "golden_broadsword",
+    "name": "Golden Broadsword",
+    "rarity": "legendary",
+    "rarityColor": "rarity-yellow",
+    "type": "weapon",
+    "slot": "weapon",
+    "vocation": "melee",
+    "sourceCategory": "Sword List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/8/8a/Golden_Broadsword.png/revision/latest/scale-to-width-down/52?cb=20220604021154",
+    "attributes": "Damage: 50 + 1 Melee 52 + 2 Melee 54 + 3 Melee 56 + 4 Melee 58 + 5 Melee 60 + 10 Melee",
+    "sellPrice": "?",
+    "buyPrice": "N/A",
+    "droppedBy": [
+      "Demon Lv 450"
+    ],
+    "description": ""
+  },
+  "golden_training_bow": {
+    "id": "golden_training_bow",
+    "name": "Golden Training Bow",
+    "rarity": "legendary",
+    "rarityColor": "rarity-yellow",
+    "type": "weapon",
+    "slot": "weapon",
+    "vocation": "distance",
+    "sourceCategory": "Bow List",
+    "image": "",
+    "attributes": "Damage: 4 7 9 11 13",
+    "sellPrice": "N/A",
+    "buyPrice": "1,500 Diamonds (Attack 4 only)",
+    "droppedBy": [
+      "Gear Merchant Demon Lv 450"
+    ],
+    "description": ""
+  },
+  "training_bow": {
+    "id": "training_bow",
+    "name": "Training Bow",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "weapon",
+    "slot": "weapon",
+    "vocation": "distance",
+    "sourceCategory": "Bow List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/c/c1/Training_Bow.png/revision/latest/scale-to-width-down/52?cb=20170126172653",
+    "attributes": "Damage: 5",
+    "sellPrice": "N/A",
+    "buyPrice": "1,000 Gold",
+    "droppedBy": [
+      "Gear Merchant"
+    ],
+    "description": ""
+  },
+  "bow": {
+    "id": "bow",
+    "name": "Bow",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "weapon",
+    "slot": "weapon",
+    "vocation": "distance",
+    "sourceCategory": "Bow List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/6/65/Bow.png/revision/latest/scale-to-width-down/52?cb=20170313165243",
+    "attributes": "Damage: 15 17 19",
+    "sellPrice": "40, Gold 80 Gold, 165 Gold",
+    "buyPrice": "N/A",
+    "droppedBy": [
+      "Goblin Lv 15"
+    ],
+    "description": ""
+  },
+  "studded_bow": {
+    "id": "studded_bow",
+    "name": "Studded Bow",
+    "rarity": "uncommon",
+    "rarityColor": "rarity-green",
+    "type": "weapon",
+    "slot": "weapon",
+    "vocation": "distance",
+    "sourceCategory": "Bow List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/5/53/Studded_Bow.png/revision/latest/scale-to-width-down/52?cb=20170126172453",
+    "attributes": "Damage: 20 22 24",
+    "sellPrice": "110 Gold, 345 Gold, 690 Gold",
+    "buyPrice": "430 Gold",
+    "droppedBy": [
+      "Mummy Lv 25 Pharaoh Lv 35 Assassin Lv 45 Yellow Assassin Lv 50"
+    ],
+    "description": ""
   },
   "iron_bow": {
     "id": "iron_bow",
     "name": "Iron Bow",
-    "rarity": "common",
-    "rarityColor": "rarity-white",
-    "type": "weapon",
-    "description": "Arco de ferro.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "skeleton_archer"
-    ],
-    "image": "images/items/iron_bow.png"
-  },
-  "bone_sword": {
-    "id": "bone_sword",
-    "name": "Bone Sword",
     "rarity": "uncommon",
     "rarityColor": "rarity-green",
     "type": "weapon",
-    "description": "Espada feita de osso.",
-    "attributes": "-",
-    "sellPrice": "-",
+    "slot": "weapon",
+    "vocation": "distance",
+    "sourceCategory": "Bow List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/6/62/Iron_Bow.png/revision/latest/scale-to-width-down/52?cb=20170126172506",
+    "attributes": "Damage: 25 27 29",
+    "sellPrice": "N/A",
+    "buyPrice": "7,200 Gold",
     "droppedBy": [
-      "skeleton_warrior"
+      "Skeleton Archer Lv 85"
     ],
-    "image": "images/items/bone_sword.png"
-  },
-  "iron_armor": {
-    "id": "iron_armor",
-    "name": "Iron Armor",
-    "rarity": "common",
-    "rarityColor": "rarity-white",
-    "type": "armor",
-    "description": "Armadura de ferro.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "skeleton_warrior"
-    ],
-    "image": "images/items/iron_armor.png"
-  },
-  "vampire_fang": {
-    "id": "vampire_fang",
-    "name": "Vampire Fang",
-    "rarity": "rare",
-    "rarityColor": "rarity-blue",
-    "type": "other",
-    "description": "Presas de vampiro.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "vampire"
-    ],
-    "image": "images/items/vampire_fang.png"
-  },
-  "blood_vial": {
-    "id": "blood_vial",
-    "name": "Blood Vial",
-    "rarity": "rare",
-    "rarityColor": "rarity-blue",
-    "type": "other",
-    "description": "Frasco de sangue de vampiro.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "vampire"
-    ],
-    "image": "images/items/blood_vial.png"
-  },
-  "vampire_cloak": {
-    "id": "vampire_cloak",
-    "name": "Vampire Cloak",
-    "rarity": "rare",
-    "rarityColor": "rarity-blue",
-    "type": "armor",
-    "description": "Manto de vampiro que aumenta regeneração.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "vampire"
-    ],
-    "image": "images/items/vampire_cloak.png"
-  },
-  "drow_dagger": {
-    "id": "drow_dagger",
-    "name": "Drow Dagger",
-    "rarity": "rare",
-    "rarityColor": "rarity-blue",
-    "type": "weapon",
-    "description": "Adaga élfica das trevas.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "drow_assassin"
-    ],
-    "image": "images/items/drow_dagger.png"
-  },
-  "dark_elven_cloak": {
-    "id": "dark_elven_cloak",
-    "name": "Dark Elven Cloak",
-    "rarity": "rare",
-    "rarityColor": "rarity-blue",
-    "type": "armor",
-    "description": "Manto élfico das trevas.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "drow_assassin",
-      "drow_ranger"
-    ],
-    "image": "images/items/dark_elven_cloak.png"
+    "description": ""
   },
   "drow_bow": {
     "id": "drow_bow",
@@ -520,490 +329,485 @@
     "rarity": "rare",
     "rarityColor": "rarity-blue",
     "type": "weapon",
-    "description": "Arco élfico das trevas.",
-    "attributes": "-",
-    "sellPrice": "-",
+    "slot": "weapon",
+    "vocation": "distance",
+    "sourceCategory": "Bow List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/5/53/Drow_Bow.png/revision/latest/scale-to-width-down/52?cb=20170127015658",
+    "attributes": "Damage: 30 32 34 + 1 Distance",
+    "sellPrice": "12,400 Gold",
+    "buyPrice": "N/A",
     "droppedBy": [
-      "drow_ranger"
+      "Drow Ranger Lv 125"
     ],
-    "image": "images/items/drow_bow.png"
-  },
-  "elven_arrow": {
-    "id": "elven_arrow",
-    "name": "Elven Arrow",
-    "rarity": "uncommon",
-    "rarityColor": "rarity-green",
-    "type": "other",
-    "description": "Flecha élfica precisa.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "drow_ranger"
-    ],
-    "image": "images/items/elven_arrow.png"
-  },
-  "drow_staff": {
-    "id": "drow_staff",
-    "name": "Drow Staff",
-    "rarity": "rare",
-    "rarityColor": "rarity-blue",
-    "type": "weapon",
-    "description": "Cajado élfico das trevas.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "drow_mage"
-    ],
-    "image": "images/items/drow_staff.png"
-  },
-  "dark_elven_robe": {
-    "id": "dark_elven_robe",
-    "name": "Dark Elven Robe",
-    "rarity": "rare",
-    "rarityColor": "rarity-blue",
-    "type": "armor",
-    "description": "Vestes élficas das trevas.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "drow_mage",
-      "drow_sorceress"
-    ],
-    "image": "images/items/dark_elven_robe.png"
-  },
-  "mana_potion": {
-    "id": "mana_potion",
-    "name": "Mana Potion",
-    "rarity": "common",
-    "rarityColor": "rarity-white",
-    "type": "other",
-    "description": "Restaura uma quantidade moderada de mana.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "drow_mage"
-    ],
-    "image": "images/items/mana_potion.png"
-  },
-  "drow_sword": {
-    "id": "drow_sword",
-    "name": "Drow Sword",
-    "rarity": "rare",
-    "rarityColor": "rarity-blue",
-    "type": "weapon",
-    "description": "Espada élfica das trevas.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "drow_fighter"
-    ],
-    "image": "images/items/drow_sword.png"
-  },
-  "dark_elven_armor": {
-    "id": "dark_elven_armor",
-    "name": "Dark Elven Armor",
-    "rarity": "rare",
-    "rarityColor": "rarity-blue",
-    "type": "armor",
-    "description": "Armadura élfica das trevas.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "drow_fighter"
-    ],
-    "image": "images/items/dark_elven_armor.png"
-  },
-  "elven_shield": {
-    "id": "elven_shield",
-    "name": "Elven Shield",
-    "rarity": "rare",
-    "rarityColor": "rarity-blue",
-    "type": "shield",
-    "description": "Escudo élfico resistente.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "drow_fighter"
-    ],
-    "image": "images/items/elven_shield.png"
-  },
-  "drow_wand": {
-    "id": "drow_wand",
-    "name": "Drow Wand",
-    "rarity": "rare",
-    "rarityColor": "rarity-blue",
-    "type": "weapon",
-    "description": "Varinha élfica das trevas.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "drow_sorceress"
-    ],
-    "image": "images/items/drow_wand.png"
-  },
-  "magic_crystal": {
-    "id": "magic_crystal",
-    "name": "Magic Crystal",
-    "rarity": "rare",
-    "rarityColor": "rarity-blue",
-    "type": "other",
-    "description": "Cristal mágico puro.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "djinn",
-      "drow_sorceress"
-    ],
-    "image": "images/items/magic_crystal.png"
-  },
-  "lizard_scale": {
-    "id": "lizard_scale",
-    "name": "Lizard Scale",
-    "rarity": "uncommon",
-    "rarityColor": "rarity-green",
-    "type": "other",
-    "description": "Escama de lagarto resistente.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "lizard_archer",
-      "lizard_captain",
-      "lizard_high_shaman",
-      "lizard_shaman",
-      "lizard_warrior"
-    ],
-    "image": "images/items/lizard_scale.png"
-  },
-  "lizard_sword": {
-    "id": "lizard_sword",
-    "name": "Lizard Sword",
-    "rarity": "uncommon",
-    "rarityColor": "rarity-green",
-    "type": "weapon",
-    "description": "Espada feita de escamas de lagarto.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "lizard_warrior"
-    ],
-    "image": "images/items/lizard_sword.png"
-  },
-  "scale_armor": {
-    "id": "scale_armor",
-    "name": "Scale Armor",
-    "rarity": "uncommon",
-    "rarityColor": "rarity-green",
-    "type": "armor",
-    "description": "Armadura feita de escamas.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "lizard_archer",
-      "lizard_warrior"
-    ],
-    "image": "images/items/scale_armor.png"
+    "description": ""
   },
   "lizard_bow": {
     "id": "lizard_bow",
     "name": "Lizard Bow",
-    "rarity": "uncommon",
-    "rarityColor": "rarity-green",
+    "rarity": "rare",
+    "rarityColor": "rarity-blue",
     "type": "weapon",
-    "description": "Arco de lagarto.",
-    "attributes": "-",
-    "sellPrice": "-",
+    "slot": "weapon",
+    "vocation": "distance",
+    "sourceCategory": "Bow List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/9/93/Lizard_Bow.png/revision/latest/scale-to-width-down/50?cb=20170127030510",
+    "attributes": "Damage: 35 37 39 41 + 1 Distance 43 + 2 Distance",
+    "sellPrice": "45,000 Gold",
+    "buyPrice": "N/A",
     "droppedBy": [
-      "lizard_archer"
+      "Lizard Archer Lv 160"
     ],
-    "image": "images/items/lizard_bow.png"
+    "description": ""
   },
-  "lizard_staff": {
-    "id": "lizard_staff",
-    "name": "Lizard Staff",
-    "rarity": "uncommon",
-    "rarityColor": "rarity-green",
+  "gargoyle_bow": {
+    "id": "gargoyle_bow",
+    "name": "Gargoyle Bow",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
     "type": "weapon",
-    "description": "Cajado de lagarto xamã.",
-    "attributes": "-",
-    "sellPrice": "-",
+    "slot": "weapon",
+    "vocation": "distance",
+    "sourceCategory": "Bow List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/c/c1/Gargoyle_Bow.png/revision/latest/scale-to-width-down/49?cb=20220725215859",
+    "attributes": "Damage: 35 37 39 41 + 1 Distance 43 + 2 Distance",
+    "sellPrice": "45,000 Gold",
+    "buyPrice": "N/A",
     "droppedBy": [
-      "lizard_shaman"
+      "Gargoyle Lv 190"
     ],
-    "image": "images/items/lizard_staff.png"
+    "description": ""
   },
-  "shaman_robe": {
-    "id": "shaman_robe",
-    "name": "Shaman Robe",
+  "dragon_bow": {
+    "id": "dragon_bow",
+    "name": "Dragon Bow",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "weapon",
+    "slot": "weapon",
+    "vocation": "distance",
+    "sourceCategory": "Bow List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/0/01/Dragon_Bow.png/revision/latest/scale-to-width-down/52?cb=20170127033304",
+    "attributes": "Damage: 40 + 1 Distance 42 + 2 Distance 44 + 3 Distance 46 + 4 Distance 48 + 5 Distance",
+    "sellPrice": "155,000 Gold",
+    "buyPrice": "N/A",
+    "droppedBy": [
+      "Dragon Lv 250"
+    ],
+    "description": ""
+  },
+  "minotaur_bow": {
+    "id": "minotaur_bow",
+    "name": "Minotaur Bow",
+    "rarity": "rare",
+    "rarityColor": "rarity-blue",
+    "type": "weapon",
+    "slot": "weapon",
+    "vocation": "distance",
+    "sourceCategory": "Bow List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/9/95/Minotaur_Bow.png/revision/latest/scale-to-width-down/50?cb=20220725215954",
+    "attributes": "Damage: 40 + 1 Distance 42 + 2 Distance 44 + 3 Distance 46 + 4 Distance 48 + 5 Distance",
+    "sellPrice": "155,000 Gold",
+    "buyPrice": "N/A",
+    "droppedBy": [
+      "Minotaur Lv 225"
+    ],
+    "description": ""
+  },
+  "icy_bow": {
+    "id": "icy_bow",
+    "name": "Icy Bow",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "weapon",
+    "slot": "weapon",
+    "vocation": "distance",
+    "sourceCategory": "Bow List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/4/49/Icy_Bow.png/revision/latest/scale-to-width-down/52?cb=20170531123111",
+    "attributes": "Damage: 45 + 1 Distance 47 + 2 Distance 49 + 3 Distance 51 + 4 Distance 53 + 5 Distance",
+    "sellPrice": "205,000 Gold",
+    "buyPrice": "N/A",
+    "droppedBy": [
+      "Yeti Lv 350"
+    ],
+    "description": ""
+  },
+  "lava_bow": {
+    "id": "lava_bow",
+    "name": "Lava Bow",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "weapon",
+    "slot": "weapon",
+    "vocation": "distance",
+    "sourceCategory": "Bow List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/f/fb/Lava_Bow.png/revision/latest/scale-to-width-down/52?cb=20220725213316",
+    "attributes": "Damage: 45 + 1 Distance 47 + 2 Distance 49 + 3 Distance 51 + 4 Distance 53 + 5 Distance",
+    "sellPrice": "205,000 Gold",
+    "buyPrice": "N/A",
+    "droppedBy": [
+      "Orthrus Lv 400"
+    ],
+    "description": ""
+  },
+  "golden_bow": {
+    "id": "golden_bow",
+    "name": "Golden Bow",
+    "rarity": "legendary",
+    "rarityColor": "rarity-yellow",
+    "type": "weapon",
+    "slot": "weapon",
+    "vocation": "distance",
+    "sourceCategory": "Bow List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/d/d0/Golden_Bow.png/revision/latest/scale-to-width-down/52?cb=20220605185153",
+    "attributes": "Damage: 50 + 1 Distance 52 + 2 Distance 54 + 3 Distance 56 + 4 Distance 58 + 5 Distance 60 + 10 Distance",
+    "sellPrice": "?",
+    "buyPrice": "N/A",
+    "droppedBy": [
+      "Demon Lv 450"
+    ],
+    "description": ""
+  },
+  "golden_training_wand": {
+    "id": "golden_training_wand",
+    "name": "Golden Training Wand",
+    "rarity": "legendary",
+    "rarityColor": "rarity-yellow",
+    "type": "weapon",
+    "slot": "weapon",
+    "vocation": "magic",
+    "sourceCategory": "Wand List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/7/71/Golden_Training_Wand.PNG/revision/latest/scale-to-width-down/48?cb=20240605004515",
+    "attributes": "Damage: 4 7 9 11 13",
+    "sellPrice": "N/A",
+    "buyPrice": "1,500 Diamonds (Attack 4 only)",
+    "droppedBy": [
+      "Gear Merchant Demon Lv 450"
+    ],
+    "description": ""
+  },
+  "training_wand": {
+    "id": "training_wand",
+    "name": "Training Wand",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "weapon",
+    "slot": "weapon",
+    "vocation": "magic",
+    "sourceCategory": "Wand List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/a/a3/Training_Wand.png/revision/latest/scale-to-width-down/52?cb=20170126172707",
+    "attributes": "Damage: 5",
+    "sellPrice": "N/A",
+    "buyPrice": "1,000 Gold",
+    "droppedBy": [
+      "Gear Merchant"
+    ],
+    "description": ""
+  },
+  "wooden_wand": {
+    "id": "wooden_wand",
+    "name": "Wooden Wand",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "weapon",
+    "slot": "weapon",
+    "vocation": "magic",
+    "sourceCategory": "Wand List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/f/f3/Wooden_Wand.png/revision/latest/scale-to-width-down/49?cb=20170313170316",
+    "attributes": "Damage: 15 17 19",
+    "sellPrice": "40, Gold 80 Gold, 165 Gold",
+    "buyPrice": "N/A",
+    "droppedBy": [
+      "Goblin Lv 15"
+    ],
+    "description": ""
+  },
+  "novice_wand": {
+    "id": "novice_wand",
+    "name": "Novice Wand",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "weapon",
+    "slot": "weapon",
+    "vocation": "magic",
+    "sourceCategory": "Wand List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/8/85/Novice_Wand.png/revision/latest/scale-to-width-down/52?cb=20170216133211",
+    "attributes": "Damage: 20 22 24",
+    "sellPrice": "110 Gold, 345 Gold, 690 Gold",
+    "buyPrice": "430 Gold",
+    "droppedBy": [
+      "Pharaoh Lv 35 Assassin Lv 45 Yellow Assassin Lv 50"
+    ],
+    "description": ""
+  },
+  "priest_wand": {
+    "id": "priest_wand",
+    "name": "Priest Wand",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "weapon",
+    "slot": "weapon",
+    "vocation": "magic",
+    "sourceCategory": "Wand List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/b/be/Priest_Wand.png/revision/latest/scale-to-width-down/52?cb=20170126172530",
+    "attributes": "Damage: 25 27 29",
+    "sellPrice": "N/A",
+    "buyPrice": "7,200 Gold",
+    "droppedBy": [
+      "Skeleton Lv 75"
+    ],
+    "description": ""
+  },
+  "royal_priest_wand": {
+    "id": "royal_priest_wand",
+    "name": "Royal Priest Wand",
+    "rarity": "legendary",
+    "rarityColor": "rarity-yellow",
+    "type": "weapon",
+    "slot": "weapon",
+    "vocation": "magic",
+    "sourceCategory": "Wand List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/c/cf/Royal_Priest_Wand.png/revision/latest/scale-to-width-down/52?cb=20170127031024",
+    "attributes": "Damage: 30 32 34 + 1 Magic",
+    "sellPrice": "12,400 Gold",
+    "buyPrice": "N/A",
+    "droppedBy": [
+      "Drow Mage Lv 130 Drow Sorceress Lv 140"
+    ],
+    "description": ""
+  },
+  "shaman_wand": {
+    "id": "shaman_wand",
+    "name": "Shaman Wand",
+    "rarity": "rare",
+    "rarityColor": "rarity-blue",
+    "type": "weapon",
+    "slot": "weapon",
+    "vocation": "magic",
+    "sourceCategory": "Wand List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/d/d8/Shaman_Wand.png/revision/latest/scale-to-width-down/50?cb=20170127031116",
+    "attributes": "Damage: 35 37 39 41 + 1 Magic 43 + 2 Magic",
+    "sellPrice": "45,000 Gold",
+    "buyPrice": "N/A",
+    "droppedBy": [
+      "Lizard High Shaman Lv 190"
+    ],
+    "description": ""
+  },
+  "gargoyle_wand": {
+    "id": "gargoyle_wand",
+    "name": "Gargoyle Wand",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "weapon",
+    "slot": "weapon",
+    "vocation": "magic",
+    "sourceCategory": "Wand List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/6/62/Gargoyle_Wand.png/revision/latest/scale-to-width-down/52?cb=20220725215920",
+    "attributes": "Damage: 35 37 39 41 + 1 Magic 43 + 2 Magic",
+    "sellPrice": "45,000 Gold",
+    "buyPrice": "N/A",
+    "droppedBy": [
+      "Gargoyle Lv 190 Dead Eyes Lv 170"
+    ],
+    "description": ""
+  },
+  "dragon_wand": {
+    "id": "dragon_wand",
+    "name": "Dragon Wand",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "weapon",
+    "slot": "weapon",
+    "vocation": "magic",
+    "sourceCategory": "Wand List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/f/f6/Dragon_Wand.png/revision/latest/scale-to-width-down/52?cb=20170127033552",
+    "attributes": "Damage: 40 + 1 Magic 42 + 2 Magic 44 + 3 Magic 46 + 4 Magic 48 + 5 Magic",
+    "sellPrice": "155,000 Gold",
+    "buyPrice": "N/A",
+    "droppedBy": [
+      "Dragon Lv 250"
+    ],
+    "description": ""
+  },
+  "minotaur_wand": {
+    "id": "minotaur_wand",
+    "name": "Minotaur Wand",
+    "rarity": "rare",
+    "rarityColor": "rarity-blue",
+    "type": "weapon",
+    "slot": "weapon",
+    "vocation": "magic",
+    "sourceCategory": "Wand List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/5/56/Minotaur_Wand.png/revision/latest/scale-to-width-down/52?cb=20220725215956",
+    "attributes": "Damage: 40 + 1 Magic 42 + 2 Magic 44 + 3 Magic 46 + 4 Magic 48 + 5 Magic",
+    "sellPrice": "155,000 Gold",
+    "buyPrice": "N/A",
+    "droppedBy": [
+      "Minotaur Lv 225"
+    ],
+    "description": ""
+  },
+  "icy_wand": {
+    "id": "icy_wand",
+    "name": "Icy Wand",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "weapon",
+    "slot": "weapon",
+    "vocation": "magic",
+    "sourceCategory": "Wand List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/c/c2/Icy_Wand.png/revision/latest/scale-to-width-down/52?cb=20170531122716",
+    "attributes": "Damage: 45 + 1 Magic 47 + 2 Magic 49 + 3 Magic 51 + 4 Magic 53 + 5 Magic",
+    "sellPrice": "205,000 Gold",
+    "buyPrice": "N/A",
+    "droppedBy": [
+      "Yeti Lv 350"
+    ],
+    "description": ""
+  },
+  "lava_wand": {
+    "id": "lava_wand",
+    "name": "Lava Wand",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "weapon",
+    "slot": "weapon",
+    "vocation": "magic",
+    "sourceCategory": "Wand List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/7/7c/Lava_Wand.png/revision/latest/scale-to-width-down/52?cb=20220725213316",
+    "attributes": "Damage: 45 + 1 Magic 47 + 2 Magic 49 + 3 Magic 51 + 4 Magic 53 + 5 Magic",
+    "sellPrice": "205,000 Gold",
+    "buyPrice": "N/A",
+    "droppedBy": [
+      "Orthrus Lv 400"
+    ],
+    "description": ""
+  },
+  "golden_wand": {
+    "id": "golden_wand",
+    "name": "Golden Wand",
+    "rarity": "legendary",
+    "rarityColor": "rarity-yellow",
+    "type": "weapon",
+    "slot": "weapon",
+    "vocation": "magic",
+    "sourceCategory": "Wand List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/7/76/Golden_Wand-removebg-preview.png/revision/latest?cb=20220605185153",
+    "attributes": "Damage: 50 + 1 Magic 52 + 2 Magic 54 + 3 Magic 56 + 4 Magic 58 + 5 Magic 60 + 10 Magic",
+    "sellPrice": "?",
+    "buyPrice": "N/A",
+    "droppedBy": [
+      "Demon Lv 450"
+    ],
+    "description": ""
+  },
+  "leather_armor": {
+    "id": "leather_armor",
+    "name": "Leather Armor",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "armor",
+    "slot": "armor",
+    "vocation": "melee",
+    "sourceCategory": "Armor List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/f/f9/Leather_Armor-0.png/revision/latest/scale-to-width-down/58?cb=20170313173428",
+    "attributes": "Defense: 6",
+    "sellPrice": "40",
+    "buyPrice": "No",
+    "droppedBy": [
+      "Goblin Lv 15"
+    ],
+    "description": ""
+  },
+  "studded_armor": {
+    "id": "studded_armor",
+    "name": "Studded Armor",
     "rarity": "uncommon",
     "rarityColor": "rarity-green",
     "type": "armor",
-    "description": "Vestes de xamã.",
-    "attributes": "-",
-    "sellPrice": "-",
+    "slot": "armor",
+    "vocation": "melee",
+    "sourceCategory": "Armor List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/6/6d/Studded_Armor-0.png/revision/latest/scale-to-width-down/58?cb=20170313173503",
+    "attributes": "Defense: 12",
+    "sellPrice": "410",
+    "buyPrice": "1.650",
     "droppedBy": [
-      "lizard_high_shaman",
-      "lizard_shaman"
+      "Yellow Assassin Lv 50"
     ],
-    "image": "images/items/shaman_robe.png"
+    "description": ""
   },
-  "captain_sword": {
-    "id": "captain_sword",
-    "name": "Captain Sword",
-    "rarity": "rare",
-    "rarityColor": "rarity-blue",
-    "type": "weapon",
-    "description": "Espada do capitão lagarto.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "lizard_captain"
-    ],
-    "image": "images/items/captain_sword.png"
-  },
-  "captain_armor": {
-    "id": "captain_armor",
-    "name": "Captain Armor",
-    "rarity": "rare",
-    "rarityColor": "rarity-blue",
-    "type": "armor",
-    "description": "Armadura do capitão lagarto.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "lizard_captain"
-    ],
-    "image": "images/items/captain_armor.png"
-  },
-  "high_shaman_staff": {
-    "id": "high_shaman_staff",
-    "name": "High Shaman Staff",
-    "rarity": "rare",
-    "rarityColor": "rarity-blue",
-    "type": "weapon",
-    "description": "Cajado do grande xamã.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "lizard_high_shaman"
-    ],
-    "image": "images/items/high_shaman_staff.png"
-  },
-  "magic_lamp": {
-    "id": "magic_lamp",
-    "name": "Magic Lamp",
-    "rarity": "rare",
-    "rarityColor": "rarity-blue",
-    "type": "other",
-    "description": "Lâmpada mágica de gênio.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "djinn"
-    ],
-    "image": "images/items/magic_lamp.png"
-  },
-  "djinn_essence": {
-    "id": "djinn_essence",
-    "name": "Djinn Essence",
-    "rarity": "rare",
-    "rarityColor": "rarity-blue",
-    "type": "other",
-    "description": "Essência de gênio.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "djinn"
-    ],
-    "image": "images/items/djinn_essence.png"
-  },
-  "dead_eye": {
-    "id": "dead_eye",
-    "name": "Dead Eye",
-    "rarity": "rare",
-    "rarityColor": "rarity-blue",
-    "type": "other",
-    "description": "Olho morto que vê além.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "dead_eyes"
-    ],
-    "image": "images/items/dead_eye.png"
-  },
-  "cursed_scroll": {
-    "id": "cursed_scroll",
-    "name": "Cursed Scroll",
-    "rarity": "rare",
-    "rarityColor": "rarity-blue",
-    "type": "other",
-    "description": "Pergaminho amaldiçoado.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "dead_eyes"
-    ],
-    "image": "images/items/cursed_scroll.png"
-  },
-  "dark_essence": {
-    "id": "dark_essence",
-    "name": "Dark Essence",
-    "rarity": "epic",
-    "rarityColor": "rarity-purple",
-    "type": "other",
-    "description": "Essência das trevas pura.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "dead_eyes",
-      "kamon_the_cursed"
-    ],
-    "image": "images/items/dark_essence.png"
-  },
-  "stone_fragment": {
-    "id": "stone_fragment",
-    "name": "Stone Fragment",
+  "iron_armor": {
+    "id": "iron_armor",
+    "name": "Iron Armor",
     "rarity": "uncommon",
     "rarityColor": "rarity-green",
-    "type": "other",
-    "description": "Fragmento de pedra de gárgula.",
-    "attributes": "-",
-    "sellPrice": "-",
+    "type": "armor",
+    "slot": "armor",
+    "vocation": "melee",
+    "sourceCategory": "Armor List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/4/45/Iron_Armor-0.png/revision/latest/scale-to-width-down/59?cb=20170313173545",
+    "attributes": "Defense: 18",
+    "sellPrice": "1.800",
+    "buyPrice": "7.200",
     "droppedBy": [
-      "gargoyle"
+      "Skeleton Warrior Lv 90"
     ],
-    "image": "images/items/stone_fragment.png"
+    "description": ""
   },
-  "gargoyle_wing": {
-    "id": "gargoyle_wing",
-    "name": "Gargoyle Wing",
-    "rarity": "rare",
-    "rarityColor": "rarity-blue",
-    "type": "other",
-    "description": "Asa de gárgula.",
-    "attributes": "-",
-    "sellPrice": "-",
+  "soldier_armor": {
+    "id": "soldier_armor",
+    "name": "Soldier Armor",
+    "rarity": "uncommon",
+    "rarityColor": "rarity-green",
+    "type": "armor",
+    "slot": "armor",
+    "vocation": "melee",
+    "sourceCategory": "Armor List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/c/cd/Soldier_Armor-0.png/revision/latest/scale-to-width-down/59?cb=20170601061615",
+    "attributes": "Defense: 24",
+    "sellPrice": "4.400",
+    "buyPrice": "17.600",
     "droppedBy": [
-      "gargoyle"
+      "Red Vampire Lv 110"
     ],
-    "image": "images/items/gargoyle_wing.png"
+    "description": ""
   },
-  "ancient_stone": {
-    "id": "ancient_stone",
-    "name": "Ancient Stone",
-    "rarity": "rare",
-    "rarityColor": "rarity-blue",
-    "type": "other",
-    "description": "Pedra antiga com poder mágico.",
-    "attributes": "-",
-    "sellPrice": "-",
+  "steel_armor": {
+    "id": "steel_armor",
+    "name": "Steel Armor",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "armor",
+    "slot": "armor",
+    "vocation": "melee",
+    "sourceCategory": "Armor List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/5/57/Steel_Armor-0.png/revision/latest/scale-to-width-down/58?cb=20170313173637",
+    "attributes": "Defense: 30",
+    "sellPrice": "12.400",
+    "buyPrice": "No",
     "droppedBy": [
-      "gargoyle"
+      "Drow Fighter Lv 135"
     ],
-    "image": "images/items/ancient_stone.png"
+    "description": ""
   },
-  "minotaur_horn": {
-    "id": "minotaur_horn",
-    "name": "Minotaur Horn",
-    "rarity": "rare",
-    "rarityColor": "rarity-blue",
-    "type": "other",
-    "description": "Chifre de minotauro poderoso.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "minotaur"
-    ],
-    "image": "images/items/minotaur_horn.png"
-  },
-  "minotaur_axe": {
-    "id": "minotaur_axe",
-    "name": "Minotaur Axe",
-    "rarity": "epic",
-    "rarityColor": "rarity-purple",
-    "type": "weapon",
-    "description": "Machado de minotauro devastador.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "minotaur"
-    ],
-    "image": "images/items/minotaur_axe.png"
-  },
-  "heavy_armor": {
-    "id": "heavy_armor",
-    "name": "Heavy Armor",
+  "lizard_armor": {
+    "id": "lizard_armor",
+    "name": "Lizard Armor",
     "rarity": "rare",
     "rarityColor": "rarity-blue",
     "type": "armor",
-    "description": "Armadura pesada e resistente.",
-    "attributes": "-",
-    "sellPrice": "-",
+    "slot": "armor",
+    "vocation": "melee",
+    "sourceCategory": "Armor List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/9/9f/Lizard_Armor-0.png/revision/latest/scale-to-width-down/58?cb=20170313173651",
+    "attributes": "Defense: 36",
+    "sellPrice": "52.500",
+    "buyPrice": "No",
     "droppedBy": [
-      "goblin_lord",
-      "minotaur"
+      "Lizard Captain Lv 180"
     ],
-    "image": "images/items/heavy_armor.png"
-  },
-  "dragon_scale": {
-    "id": "dragon_scale",
-    "name": "Dragon Scale",
-    "rarity": "epic",
-    "rarityColor": "rarity-purple",
-    "type": "other",
-    "description": "Escama de dragão extremamente resistente.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "dragon",
-      "dragon_hatchling",
-      "dragon_warden"
-    ],
-    "image": "images/items/dragon_scale.png"
-  },
-  "dragon_egg_fragment": {
-    "id": "dragon_egg_fragment",
-    "name": "Dragon Egg Fragment",
-    "rarity": "epic",
-    "rarityColor": "rarity-purple",
-    "type": "other",
-    "description": "Fragmento de ovo de dragão.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "dragon_hatchling"
-    ],
-    "image": "images/items/dragon_egg_fragment.png"
-  },
-  "fire_essence": {
-    "id": "fire_essence",
-    "name": "Fire Essence",
-    "rarity": "epic",
-    "rarityColor": "rarity-purple",
-    "type": "other",
-    "description": "Essência de fogo puro.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "dragon",
-      "dragon_hatchling",
-      "dragon_warden"
-    ],
-    "image": "images/items/fire_essence.png"
-  },
-  "dragon_claw": {
-    "id": "dragon_claw",
-    "name": "Dragon Claw",
-    "rarity": "epic",
-    "rarityColor": "rarity-purple",
-    "type": "other",
-    "description": "Garra de dragão afiada.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "dragon",
-      "dragon_warden"
-    ],
-    "image": "images/items/dragon_claw.png"
+    "description": ""
   },
   "dragon_armor": {
     "id": "dragon_armor",
@@ -1011,956 +815,1881 @@
     "rarity": "epic",
     "rarityColor": "rarity-purple",
     "type": "armor",
-    "description": "Armadura feita de escamas de dragão.",
-    "attributes": "-",
-    "sellPrice": "-",
+    "slot": "armor",
+    "vocation": "melee",
+    "sourceCategory": "Armor List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/7/72/Dragon_Armor-1.png/revision/latest?cb=20170313173440",
+    "attributes": "Defense: 42",
+    "sellPrice": "?",
+    "buyPrice": "No",
     "droppedBy": [
-      "dragon"
+      "Dragon Warden Lv 280"
     ],
-    "image": "images/items/dragon_armor.png"
+    "description": ""
   },
-  "warden_armor": {
-    "id": "warden_armor",
-    "name": "Warden Armor",
-    "rarity": "epic",
-    "rarityColor": "rarity-purple",
+  "frozen_armor": {
+    "id": "frozen_armor",
+    "name": "Frozen Armor",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
     "type": "armor",
-    "description": "Armadura do guardião de dragões.",
-    "attributes": "-",
-    "sellPrice": "-",
+    "slot": "armor",
+    "vocation": "melee",
+    "sourceCategory": "Armor List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/7/76/Frozen_Armor.png/revision/latest/scale-to-width-down/54?cb=20170531124416",
+    "attributes": "Defense: 48",
+    "sellPrice": "?",
+    "buyPrice": "No",
     "droppedBy": [
-      "dragon_warden"
+      "Yeti Lv 350"
     ],
-    "image": "images/items/warden_armor.png"
+    "description": ""
   },
-  "ice_shard": {
-    "id": "ice_shard",
-    "name": "Ice Shard",
+  "leather_light_armor": {
+    "id": "leather_light_armor",
+    "name": "Leather Light Armor",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "light_armor",
+    "slot": "armor",
+    "vocation": "distance",
+    "sourceCategory": "Light Armor List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/6/60/Leather_Light_Armor.png/revision/latest/scale-to-width-down/54?cb=20170531100825",
+    "attributes": "Defense: 3",
+    "sellPrice": "N/A",
+    "buyPrice": "3",
+    "droppedBy": [],
+    "description": ""
+  },
+  "studded_light_armor": {
+    "id": "studded_light_armor",
+    "name": "Studded Light Armor",
+    "rarity": "uncommon",
+    "rarityColor": "rarity-green",
+    "type": "light_armor",
+    "slot": "armor",
+    "vocation": "distance",
+    "sourceCategory": "Light Armor List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/e/e1/Studded_Light_Armor.png/revision/latest/scale-to-width-down/54?cb=20170531101011",
+    "attributes": "Defense: 6",
+    "sellPrice": "N/A",
+    "buyPrice": "4",
+    "droppedBy": [],
+    "description": ""
+  },
+  "iron_light_armor": {
+    "id": "iron_light_armor",
+    "name": "Iron Light Armor",
+    "rarity": "uncommon",
+    "rarityColor": "rarity-green",
+    "type": "light_armor",
+    "slot": "armor",
+    "vocation": "distance",
+    "sourceCategory": "Light Armor List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/4/48/Iron_Light_Armor.png/revision/latest/scale-to-width-down/54?cb=20170531094349",
+    "attributes": "Defense: 9",
+    "sellPrice": "1",
+    "buyPrice": "5",
+    "droppedBy": [],
+    "description": ""
+  },
+  "soldier_light_armor": {
+    "id": "soldier_light_armor",
+    "name": "Soldier Light Armor",
+    "rarity": "uncommon",
+    "rarityColor": "rarity-green",
+    "type": "light_armor",
+    "slot": "armor",
+    "vocation": "distance",
+    "sourceCategory": "Light Armor List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/0/02/Soldier_Light_Armor.png/revision/latest/scale-to-width-down/54?cb=20170531100940",
+    "attributes": "Defense: 12",
+    "sellPrice": "2",
+    "buyPrice": "6",
+    "droppedBy": [],
+    "description": ""
+  },
+  "steel_light_armor": {
+    "id": "steel_light_armor",
+    "name": "Steel Light armor",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "light_armor",
+    "slot": "armor",
+    "vocation": "distance",
+    "sourceCategory": "Light Armor List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/1/13/Steel_Light_Armor.png/revision/latest/scale-to-width-down/54?cb=20170531101001",
+    "attributes": "Defense: 15",
+    "sellPrice": "3",
+    "buyPrice": "7",
+    "droppedBy": [],
+    "description": ""
+  },
+  "lizard_light_armor": {
+    "id": "lizard_light_armor",
+    "name": "Lizard Light Armor",
+    "rarity": "rare",
+    "rarityColor": "rarity-blue",
+    "type": "light_armor",
+    "slot": "armor",
+    "vocation": "distance",
+    "sourceCategory": "Light Armor List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/6/68/Lizard_Light_Armor.png/revision/latest/scale-to-width-down/54?cb=20170531100850",
+    "attributes": "Defense: 18",
+    "sellPrice": "4",
+    "buyPrice": "8",
+    "droppedBy": [],
+    "description": ""
+  },
+  "dragon_light_armor": {
+    "id": "dragon_light_armor",
+    "name": "Dragon Light Armor",
     "rarity": "epic",
     "rarityColor": "rarity-purple",
-    "type": "other",
-    "description": "Fragmento de gelo mágico.",
+    "type": "light_armor",
+    "slot": "armor",
+    "vocation": "distance",
+    "sourceCategory": "Light Armor List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/f/f8/Dragon_Light_Armor.png/revision/latest/scale-to-width-down/54?cb=20170531094239",
+    "attributes": "Defense: 21",
+    "sellPrice": "5",
+    "buyPrice": "9",
+    "droppedBy": [],
+    "description": ""
+  },
+  "frozen_light_armor": {
+    "id": "frozen_light_armor",
+    "name": "Frozen Light Armor",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "light_armor",
+    "slot": "armor",
+    "vocation": "distance",
+    "sourceCategory": "Light Armor List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/a/a4/Frozen_Light_Robe.png/revision/latest/scale-to-width-down/54?cb=20170531094323",
     "attributes": "-",
     "sellPrice": "-",
-    "droppedBy": [
-      "ice_elemental"
-    ],
-    "image": "images/items/ice_shard.png"
+    "buyPrice": "-",
+    "droppedBy": [],
+    "description": ""
   },
-  "frozen_essence": {
-    "id": "frozen_essence",
-    "name": "Frozen Essence",
+  "robe": {
+    "id": "robe",
+    "name": "Robe",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "robe",
+    "slot": "armor",
+    "vocation": "magic",
+    "sourceCategory": "Robes List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/6/64/Robe.png/revision/latest/scale-to-width-down/54?cb=20170531100219",
+    "attributes": "Defense: 2",
+    "sellPrice": "N / D",
+    "buyPrice": "1",
+    "droppedBy": [
+      "40"
+    ],
+    "description": ""
+  },
+  "brown_robe_level_35": {
+    "id": "brown_robe_level_35",
+    "name": "Brown Robe Level. 35",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "robe",
+    "slot": "armor",
+    "vocation": "magic",
+    "sourceCategory": "Robes List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/9/93/Brown_Robe.png/revision/latest/scale-to-width-down/54?cb=20170603194944",
+    "attributes": "Defense: 4",
+    "sellPrice": "N / D",
+    "buyPrice": "2",
+    "droppedBy": [],
+    "description": ""
+  },
+  "mage_robe_level_75": {
+    "id": "mage_robe_level_75",
+    "name": "Mage Robe Level. 75",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "robe",
+    "slot": "armor",
+    "vocation": "magic",
+    "sourceCategory": "Robes List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/d/d7/Mage_Robe.png/revision/latest/scale-to-width-down/54?cb=20170531100926",
+    "attributes": "Defense: 6",
+    "sellPrice": "N / D",
+    "buyPrice": "3",
+    "droppedBy": [],
+    "description": ""
+  },
+  "soldier_robe_level_100": {
+    "id": "soldier_robe_level_100",
+    "name": "Soldier Robe Level. 100",
+    "rarity": "uncommon",
+    "rarityColor": "rarity-green",
+    "type": "robe",
+    "slot": "armor",
+    "vocation": "magic",
+    "sourceCategory": "Robes List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/6/6e/Soldier_Robe.png/revision/latest/scale-to-width-down/54?cb=20170531100950",
+    "attributes": "Defense: 8",
+    "sellPrice": "N / D",
+    "buyPrice": "4",
+    "droppedBy": [],
+    "description": ""
+  },
+  "drow_robe_level_125": {
+    "id": "drow_robe_level_125",
+    "name": "Drow Robe Level. 125",
+    "rarity": "rare",
+    "rarityColor": "rarity-blue",
+    "type": "robe",
+    "slot": "armor",
+    "vocation": "magic",
+    "sourceCategory": "Robes List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/0/00/Drow_Robe.png/revision/latest/scale-to-width-down/54?cb=20170531094311",
+    "attributes": "Defense: 10",
+    "sellPrice": "N / D",
+    "buyPrice": "5",
+    "droppedBy": [],
+    "description": ""
+  },
+  "lizard_robe_level_175": {
+    "id": "lizard_robe_level_175",
+    "name": "Lizard Robe Level. 175",
+    "rarity": "rare",
+    "rarityColor": "rarity-blue",
+    "type": "robe",
+    "slot": "armor",
+    "vocation": "magic",
+    "sourceCategory": "Robes List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/1/1c/Lizard_Robe.png/revision/latest/scale-to-width-down/54?cb=20170531100901",
+    "attributes": "Defense: 12",
+    "sellPrice": "N / D",
+    "buyPrice": "6",
+    "droppedBy": [],
+    "description": ""
+  },
+  "dragon_robe_level_275": {
+    "id": "dragon_robe_level_275",
+    "name": "Dragon Robe Level. 275",
     "rarity": "epic",
     "rarityColor": "rarity-purple",
-    "type": "other",
-    "description": "Essência de gelo congelada.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "ice_dragon",
-      "ice_elemental"
-    ],
-    "image": "images/items/frozen_essence.png"
+    "type": "robe",
+    "slot": "armor",
+    "vocation": "magic",
+    "sourceCategory": "Robes List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/c/c4/Dragon_Robe.png/revision/latest/scale-to-width-down/54?cb=20170531094250",
+    "attributes": "Defense: 14",
+    "sellPrice": "N / D",
+    "buyPrice": "7",
+    "droppedBy": [],
+    "description": ""
   },
-  "ice_armor": {
-    "id": "ice_armor",
-    "name": "Ice Armor",
+  "frozen_robe_level_375": {
+    "id": "frozen_robe_level_375",
+    "name": "Frozen Robe Level. 375",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "robe",
+    "slot": "armor",
+    "vocation": "magic",
+    "sourceCategory": "Robes List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/0/0c/Frozen_Robe.png/revision/latest/scale-to-width-down/54?cb=20170531094333",
+    "attributes": "Defense: 16",
+    "sellPrice": "N / D",
+    "buyPrice": "8",
+    "droppedBy": [],
+    "description": ""
+  },
+  "leather_helmet": {
+    "id": "leather_helmet",
+    "name": "Leather Helmet",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "helmet",
+    "slot": "head",
+    "vocation": "melee",
+    "sourceCategory": "Helmet List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/9/9a/Leather_Helmet-0.png/revision/latest/scale-to-width-down/48?cb=20170313172047",
+    "attributes": "Defense: 2",
+    "sellPrice": "35",
+    "buyPrice": "No",
+    "droppedBy": [
+      "Wolf Lv 9 Cobra Lv 13"
+    ],
+    "description": ""
+  },
+  "studded_helmet": {
+    "id": "studded_helmet",
+    "name": "Studded Helmet",
+    "rarity": "uncommon",
+    "rarityColor": "rarity-green",
+    "type": "helmet",
+    "slot": "head",
+    "vocation": "melee",
+    "sourceCategory": "Helmet List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/e/e7/Studded_Helmet-0.png/revision/latest/scale-to-width-down/50?cb=20170313172106",
+    "attributes": "Defense: 8",
+    "sellPrice": "170",
+    "buyPrice": "690",
+    "droppedBy": [
+      "Pharaoh Lv 35"
+    ],
+    "description": ""
+  },
+  "iron_helmet": {
+    "id": "iron_helmet",
+    "name": "Iron Helmet",
+    "rarity": "uncommon",
+    "rarityColor": "rarity-green",
+    "type": "helmet",
+    "slot": "head",
+    "vocation": "melee",
+    "sourceCategory": "Helmet List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/e/ea/Iron_Helmet-0.png/revision/latest/scale-to-width-down/51?cb=20170313172155",
+    "attributes": "Defense: 12",
+    "sellPrice": "1.200",
+    "buyPrice": "4.800",
+    "droppedBy": [
+      "Zombie Lv 65"
+    ],
+    "description": ""
+  },
+  "soldier_helmet": {
+    "id": "soldier_helmet",
+    "name": "Soldier Helmet",
+    "rarity": "uncommon",
+    "rarityColor": "rarity-green",
+    "type": "helmet",
+    "slot": "head",
+    "vocation": "melee",
+    "sourceCategory": "Helmet List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/f/f0/Soldier_Helmet-0.png/revision/latest/scale-to-width-down/64?cb=20170313172214",
+    "attributes": "Defense: 16",
+    "sellPrice": "4.400",
+    "buyPrice": "17.600",
+    "droppedBy": [
+      "Vampire Lv 100 Red Vampire Lv 110"
+    ],
+    "description": ""
+  },
+  "steel_helmet": {
+    "id": "steel_helmet",
+    "name": "Steel Helmet",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "helmet",
+    "slot": "head",
+    "vocation": "melee",
+    "sourceCategory": "Helmet List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/1/13/Steel_Helmet-0.png/revision/latest/scale-to-width-down/50?cb=20170313172235",
+    "attributes": "Defense: 20",
+    "sellPrice": "12.400",
+    "buyPrice": "No",
+    "droppedBy": [
+      "Drow Fighter Lv 135"
+    ],
+    "description": ""
+  },
+  "lizard_helmet": {
+    "id": "lizard_helmet",
+    "name": "Lizard Helmet",
+    "rarity": "rare",
+    "rarityColor": "rarity-blue",
+    "type": "helmet",
+    "slot": "head",
+    "vocation": "melee",
+    "sourceCategory": "Helmet List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/2/2e/Lizard_Helmet-0.png/revision/latest/scale-to-width-down/60?cb=20170313172302",
+    "attributes": "Defense: 24",
+    "sellPrice": "55.000",
+    "buyPrice": "No",
+    "droppedBy": [
+      "Lizard Captain Lv 180"
+    ],
+    "description": ""
+  },
+  "dragon_helmet": {
+    "id": "dragon_helmet",
+    "name": "Dragon Helmet",
     "rarity": "epic",
     "rarityColor": "rarity-purple",
-    "type": "armor",
-    "description": "Armadura de gelo resistente.",
-    "attributes": "-",
-    "sellPrice": "-",
+    "type": "helmet",
+    "slot": "head",
+    "vocation": "melee",
+    "sourceCategory": "Helmet List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/f/fd/Dragon_Helmet-0.png/revision/latest?cb=20170313172332",
+    "attributes": "Defense: 28",
+    "sellPrice": "80.000",
+    "buyPrice": "No",
     "droppedBy": [
-      "ice_elemental"
+      "Dragon Lv 250 Dragon Warden Lv 280"
     ],
-    "image": "images/items/ice_armor.png"
+    "description": ""
   },
-  "ice_dragon_scale": {
-    "id": "ice_dragon_scale",
-    "name": "Ice Dragon Scale",
+  "frozen_helmet": {
+    "id": "frozen_helmet",
+    "name": "Frozen Helmet",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "helmet",
+    "slot": "head",
+    "vocation": "melee",
+    "sourceCategory": "Helmet List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/8/8f/Frozen_Helmet.png/revision/latest?cb=20170531123623",
+    "attributes": "Defense: 32",
+    "sellPrice": "?",
+    "buyPrice": "No",
+    "droppedBy": [
+      "?"
+    ],
+    "description": ""
+  },
+  "hood": {
+    "id": "hood",
+    "name": "Hood",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "hood",
+    "slot": "head",
+    "vocation": "distance",
+    "sourceCategory": "Hoods List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/6/60/Hood.png/revision/latest/scale-to-width-down/54?cb=20170531101224",
+    "attributes": "Defense: +2",
+    "sellPrice": "N/A",
+    "buyPrice": "+1",
+    "droppedBy": [
+      "35 Gold"
+    ],
+    "description": ""
+  },
+  "brown_hood": {
+    "id": "brown_hood",
+    "name": "Brown Hood",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "hood",
+    "slot": "head",
+    "vocation": "distance",
+    "sourceCategory": "Hoods List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/0/09/Brown_Hood.png/revision/latest/scale-to-width-down/54?cb=20170531101244",
+    "attributes": "Defense: +4",
+    "sellPrice": "N/A",
+    "buyPrice": "+2",
+    "droppedBy": [
+      "170 Gold"
+    ],
+    "description": ""
+  },
+  "archer_hood": {
+    "id": "archer_hood",
+    "name": "Archer Hood",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "hood",
+    "slot": "head",
+    "vocation": "distance",
+    "sourceCategory": "Hoods List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/f/f0/Archer_Hood.png/revision/latest/scale-to-width-down/54?cb=20170531101254",
+    "attributes": "Defense: +6",
+    "sellPrice": "N/A",
+    "buyPrice": "+3",
+    "droppedBy": [
+      "1200 Gold"
+    ],
+    "description": ""
+  },
+  "soldier_hood": {
+    "id": "soldier_hood",
+    "name": "Soldier Hood",
+    "rarity": "uncommon",
+    "rarityColor": "rarity-green",
+    "type": "hood",
+    "slot": "head",
+    "vocation": "distance",
+    "sourceCategory": "Hoods List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/1/1e/Soldier_Hood.png/revision/latest/scale-to-width-down/54?cb=20170531101315",
+    "attributes": "Defense: +8",
+    "sellPrice": "N/A",
+    "buyPrice": "+4",
+    "droppedBy": [
+      "4",
+      "400 Gold"
+    ],
+    "description": ""
+  },
+  "drow_hood": {
+    "id": "drow_hood",
+    "name": "Drow Hood",
+    "rarity": "rare",
+    "rarityColor": "rarity-blue",
+    "type": "hood",
+    "slot": "head",
+    "vocation": "distance",
+    "sourceCategory": "Hoods List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/1/17/Drow_Hood.png/revision/latest/scale-to-width-down/54?cb=20170531101335",
+    "attributes": "Defense: +10",
+    "sellPrice": "N/A",
+    "buyPrice": "+5",
+    "droppedBy": [],
+    "description": ""
+  },
+  "lizard_hood": {
+    "id": "lizard_hood",
+    "name": "Lizard Hood",
+    "rarity": "rare",
+    "rarityColor": "rarity-blue",
+    "type": "hood",
+    "slot": "head",
+    "vocation": "distance",
+    "sourceCategory": "Hoods List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/1/12/Lizard_Hood.png/revision/latest/scale-to-width-down/54?cb=20170531101412",
+    "attributes": "Defense: +12",
+    "sellPrice": "N/A",
+    "buyPrice": "+6",
+    "droppedBy": [],
+    "description": ""
+  },
+  "dragon_hood": {
+    "id": "dragon_hood",
+    "name": "Dragon Hood",
     "rarity": "epic",
     "rarityColor": "rarity-purple",
-    "type": "other",
-    "description": "Escama de dragão de gelo.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "ice_dragon"
-    ],
-    "image": "images/items/ice_dragon_scale.png"
+    "type": "hood",
+    "slot": "head",
+    "vocation": "distance",
+    "sourceCategory": "Hoods List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/b/be/Dragon_Hood.png/revision/latest/scale-to-width-down/54?cb=20170531101432",
+    "attributes": "Defense: +14",
+    "sellPrice": "N/A",
+    "buyPrice": "+7",
+    "droppedBy": [],
+    "description": ""
   },
-  "ice_dragon_claw": {
-    "id": "ice_dragon_claw",
-    "name": "Ice Dragon Claw",
+  "frozen_hood": {
+    "id": "frozen_hood",
+    "name": "Frozen Hood",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "hood",
+    "slot": "head",
+    "vocation": "distance",
+    "sourceCategory": "Hoods List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/9/90/Frozen_Hood.png/revision/latest/scale-to-width-down/54?cb=20170611063754",
+    "attributes": "Defense: +16",
+    "sellPrice": "N/A",
+    "buyPrice": "+8",
+    "droppedBy": [],
+    "description": ""
+  },
+  "hat": {
+    "id": "hat",
+    "name": "Hat",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "hat",
+    "slot": "head",
+    "vocation": "magic",
+    "sourceCategory": "Hats List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/f/fc/Hat.png/revision/latest/scale-to-width-down/54?cb=20170531101023",
+    "attributes": "Defense: 0 Level",
+    "sellPrice": "1",
+    "buyPrice": "1",
+    "droppedBy": [],
+    "description": ""
+  },
+  "brown_hat": {
+    "id": "brown_hat",
+    "name": "Brown Hat",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "hat",
+    "slot": "head",
+    "vocation": "magic",
+    "sourceCategory": "Hats List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/5/54/Brown_Hat.png/revision/latest/scale-to-width-down/54?cb=20170531101033",
+    "attributes": "Defense: 25 Level",
+    "sellPrice": "2",
+    "buyPrice": "2",
+    "droppedBy": [],
+    "description": ""
+  },
+  "mage_hat": {
+    "id": "mage_hat",
+    "name": "Mage Hat",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "hat",
+    "slot": "head",
+    "vocation": "magic",
+    "sourceCategory": "Hats List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/9/98/Mage_Hat.png/revision/latest/scale-to-width-down/54?cb=20170531101044",
+    "attributes": "-",
+    "sellPrice": "3",
+    "buyPrice": "3",
+    "droppedBy": [],
+    "description": ""
+  },
+  "soldier_hat": {
+    "id": "soldier_hat",
+    "name": "Soldier Hat",
+    "rarity": "uncommon",
+    "rarityColor": "rarity-green",
+    "type": "hat",
+    "slot": "head",
+    "vocation": "magic",
+    "sourceCategory": "Hats List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/e/eb/Soldier_Hat.png/revision/latest/scale-to-width-down/54?cb=20170531101058",
+    "attributes": "-",
+    "sellPrice": "5",
+    "buyPrice": "5",
+    "droppedBy": [],
+    "description": ""
+  },
+  "drow_hat": {
+    "id": "drow_hat",
+    "name": "Drow Hat",
+    "rarity": "rare",
+    "rarityColor": "rarity-blue",
+    "type": "hat",
+    "slot": "head",
+    "vocation": "magic",
+    "sourceCategory": "Hats List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/7/7a/Drow_Hat.png/revision/latest/scale-to-width-down/54?cb=20170531101116",
+    "attributes": "-",
+    "sellPrice": "5",
+    "buyPrice": "5",
+    "droppedBy": [],
+    "description": ""
+  },
+  "lizard_hat": {
+    "id": "lizard_hat",
+    "name": "Lizard Hat",
+    "rarity": "rare",
+    "rarityColor": "rarity-blue",
+    "type": "hat",
+    "slot": "head",
+    "vocation": "magic",
+    "sourceCategory": "Hats List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/d/d0/Lizard_Hat.png/revision/latest/scale-to-width-down/54?cb=20170531101129",
+    "attributes": "Defense: 160 Level",
+    "sellPrice": "6",
+    "buyPrice": "6",
+    "droppedBy": [],
+    "description": ""
+  },
+  "dragon_hat": {
+    "id": "dragon_hat",
+    "name": "Dragon Hat",
     "rarity": "epic",
     "rarityColor": "rarity-purple",
-    "type": "other",
-    "description": "Garra de dragão de gelo.",
+    "type": "hat",
+    "slot": "head",
+    "vocation": "magic",
+    "sourceCategory": "Hats List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/3/39/Dragon_Hat.png/revision/latest/scale-to-width-down/54?cb=20170531101139",
     "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "ice_dragon"
-    ],
-    "image": "images/items/ice_dragon_claw.png"
+    "sellPrice": "7",
+    "buyPrice": "7",
+    "droppedBy": [],
+    "description": ""
   },
-  "ice_dragon_armor": {
-    "id": "ice_dragon_armor",
-    "name": "Ice Dragon Armor",
+  "frozen_hat": {
+    "id": "frozen_hat",
+    "name": "Frozen Hat",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "hat",
+    "slot": "head",
+    "vocation": "magic",
+    "sourceCategory": "Hats List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/4/48/Frozen_Hat.png/revision/latest/scale-to-width-down/54?cb=20170611064208",
+    "attributes": "-",
+    "sellPrice": "8",
+    "buyPrice": "8",
+    "droppedBy": [],
+    "description": ""
+  },
+  "leather_legs": {
+    "id": "leather_legs",
+    "name": "Leather Legs",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "legs",
+    "slot": "legs",
+    "vocation": "all",
+    "sourceCategory": "Legs List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/4/4d/Leather_Legs-0.png/revision/latest/scale-to-width-down/58?cb=20170313175858",
+    "attributes": "Defense: 4",
+    "sellPrice": "40",
+    "buyPrice": "No",
+    "droppedBy": [
+      "Goblin Lv 15"
+    ],
+    "description": ""
+  },
+  "studded_legs": {
+    "id": "studded_legs",
+    "name": "Studded Legs",
+    "rarity": "uncommon",
+    "rarityColor": "rarity-green",
+    "type": "legs",
+    "slot": "legs",
+    "vocation": "all",
+    "sourceCategory": "Legs List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/2/26/Studded_Legs-0.png/revision/latest/scale-to-width-down/58?cb=20170313175845",
+    "attributes": "Defense: 10",
+    "sellPrice": "310",
+    "buyPrice": "1.230",
+    "droppedBy": [
+      "Assassin Lv 45"
+    ],
+    "description": ""
+  },
+  "iron_legs": {
+    "id": "iron_legs",
+    "name": "Iron Legs",
+    "rarity": "uncommon",
+    "rarityColor": "rarity-green",
+    "type": "legs",
+    "slot": "legs",
+    "vocation": "all",
+    "sourceCategory": "Legs List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/0/05/Iron_Legs-0.png/revision/latest/scale-to-width-down/58?cb=20170313175751",
+    "attributes": "Defense: 15",
+    "sellPrice": "1.800",
+    "buyPrice": "7.200",
+    "droppedBy": [
+      "Skeleton Lv 75 Skeleton Warrior Lv 90"
+    ],
+    "description": ""
+  },
+  "soldier_legs": {
+    "id": "soldier_legs",
+    "name": "Soldier Legs",
+    "rarity": "uncommon",
+    "rarityColor": "rarity-green",
+    "type": "legs",
+    "slot": "legs",
+    "vocation": "all",
+    "sourceCategory": "Legs List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/6/67/Soldier_Legs-0.png/revision/latest/scale-to-width-down/58?cb=20170313175658",
+    "attributes": "Defense: 20",
+    "sellPrice": "4.400",
+    "buyPrice": "17.600",
+    "droppedBy": [
+      "Red Vampire Lv 110"
+    ],
+    "description": ""
+  },
+  "steel_legs": {
+    "id": "steel_legs",
+    "name": "Steel Legs",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "legs",
+    "slot": "legs",
+    "vocation": "all",
+    "sourceCategory": "Legs List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/c/cc/Steel_Legs-0.png/revision/latest/scale-to-width-down/58?cb=20170313175632",
+    "attributes": "Defense: 25",
+    "sellPrice": "13.600",
+    "buyPrice": "No",
+    "droppedBy": [
+      "Drow Sorceress Lv 140"
+    ],
+    "description": ""
+  },
+  "lizard_legs": {
+    "id": "lizard_legs",
+    "name": "Lizard Legs",
+    "rarity": "rare",
+    "rarityColor": "rarity-blue",
+    "type": "legs",
+    "slot": "legs",
+    "vocation": "all",
+    "sourceCategory": "Legs List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/b/bb/Lizard_Legs-0.png/revision/latest/scale-to-width-down/58?cb=20170313175605",
+    "attributes": "Defense: 30",
+    "sellPrice": "50.000",
+    "buyPrice": "No",
+    "droppedBy": [
+      "Lizard Shaman Lv 170"
+    ],
+    "description": ""
+  },
+  "dragon_legs": {
+    "id": "dragon_legs",
+    "name": "Dragon Legs",
     "rarity": "epic",
     "rarityColor": "rarity-purple",
-    "type": "armor",
-    "description": "Armadura de dragão de gelo.",
-    "attributes": "-",
-    "sellPrice": "-",
+    "type": "legs",
+    "slot": "legs",
+    "vocation": "all",
+    "sourceCategory": "Legs List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/f/fb/Dragon_Legs-0.png/revision/latest?cb=20170313175527",
+    "attributes": "Defense: 35",
+    "sellPrice": "50.000",
+    "buyPrice": "No",
     "droppedBy": [
-      "ice_dragon"
+      "Dragon Lv250 Dragon Warden Lv 280"
     ],
-    "image": "images/items/ice_dragon_armor.png"
+    "description": ""
   },
-  "yeti_fur": {
-    "id": "yeti_fur",
-    "name": "Yeti Fur",
-    "rarity": "epic",
-    "rarityColor": "rarity-purple",
-    "type": "other",
-    "description": "Pelo de yeti quente e resistente.",
-    "attributes": "-",
-    "sellPrice": "-",
+  "frozen_legs": {
+    "id": "frozen_legs",
+    "name": "Frozen Legs",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "legs",
+    "slot": "legs",
+    "vocation": "all",
+    "sourceCategory": "Legs List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/f/f0/Frozen_Legs.png/revision/latest?cb=20170531124828",
+    "attributes": "Defense: 40",
+    "sellPrice": "?",
+    "buyPrice": "No",
     "droppedBy": [
-      "yeti"
+      "?"
     ],
-    "image": "images/items/yeti_fur.png"
+    "description": ""
   },
-  "ice_crystal": {
-    "id": "ice_crystal",
-    "name": "Ice Crystal",
-    "rarity": "epic",
-    "rarityColor": "rarity-purple",
-    "type": "other",
-    "description": "Cristal de gelo puro.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "yeti"
-    ],
-    "image": "images/items/ice_crystal.png"
-  },
-  "yeti_claw": {
-    "id": "yeti_claw",
-    "name": "Yeti Claw",
-    "rarity": "epic",
-    "rarityColor": "rarity-purple",
-    "type": "other",
-    "description": "Garra de yeti afiada.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "yeti"
-    ],
-    "image": "images/items/yeti_claw.png"
-  },
-  "lava_core": {
-    "id": "lava_core",
-    "name": "Lava Core",
-    "rarity": "epic",
-    "rarityColor": "rarity-purple",
-    "type": "other",
-    "description": "Núcleo de lava em chamas.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "lava_golem"
-    ],
-    "image": "images/items/lava_core.png"
-  },
-  "fire_crystal": {
-    "id": "fire_crystal",
-    "name": "Fire Crystal",
-    "rarity": "epic",
-    "rarityColor": "rarity-purple",
-    "type": "other",
-    "description": "Cristal de fogo puro.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "lava_golem"
-    ],
-    "image": "images/items/fire_crystal.png"
-  },
-  "molten_rock": {
-    "id": "molten_rock",
-    "name": "Molten Rock",
-    "rarity": "epic",
-    "rarityColor": "rarity-purple",
-    "type": "other",
-    "description": "Rocha derretida incandescente.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "lava_golem"
-    ],
-    "image": "images/items/molten_rock.png"
-  },
-  "orthrus_fang": {
-    "id": "orthrus_fang",
-    "name": "Orthrus Fang",
-    "rarity": "epic",
-    "rarityColor": "rarity-purple",
-    "type": "other",
-    "description": "Presas de Orthrus.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "orthrus"
-    ],
-    "image": "images/items/orthrus_fang.png"
-  },
-  "cerberus_collar": {
-    "id": "cerberus_collar",
-    "name": "Cerberus Collar",
+  "golden_legs": {
+    "id": "golden_legs",
+    "name": "Golden Legs",
     "rarity": "legendary",
     "rarityColor": "rarity-yellow",
+    "type": "legs",
+    "slot": "legs",
+    "vocation": "all",
+    "sourceCategory": "Legs List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/e/e1/Golden_Legs.png/revision/latest?cb=20220605184120",
+    "attributes": "Defense: 45",
+    "sellPrice": "?",
+    "buyPrice": "No",
+    "droppedBy": [
+      "Demon Lv450"
+    ],
+    "description": ""
+  },
+  "titan_legs": {
+    "id": "titan_legs",
+    "name": "Titan Legs",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "legs",
+    "slot": "legs",
+    "vocation": "all",
+    "sourceCategory": "Legs List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/5/53/Titan-legs.png/revision/latest?cb=20240917222202",
+    "attributes": "Defense: 58",
+    "sellPrice": "?",
+    "buyPrice": "No",
+    "droppedBy": [
+      "Drakon The Devourer"
+    ],
+    "description": ""
+  },
+  "leather_boots": {
+    "id": "leather_boots",
+    "name": "Leather Boots",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "boots",
+    "slot": "feet",
+    "vocation": "all",
+    "sourceCategory": "Boots List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/1/1c/Leather_Boots-0.png/revision/latest/scale-to-width-down/46?cb=20170313180852",
+    "attributes": "Defense: 3",
+    "sellPrice": "10",
+    "buyPrice": "No",
+    "droppedBy": [
+      "Rat Lv1 Grey Rat Lv3"
+    ],
+    "description": ""
+  },
+  "studded_boots": {
+    "id": "studded_boots",
+    "name": "Studded Boots",
+    "rarity": "uncommon",
+    "rarityColor": "rarity-green",
+    "type": "boots",
+    "slot": "feet",
+    "vocation": "all",
+    "sourceCategory": "Boots List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/8/8c/Studded_Boots-0.png/revision/latest/scale-to-width-down/47?cb=20170313180925",
+    "attributes": "Defense: 6",
+    "sellPrice": "170",
+    "buyPrice": "690",
+    "droppedBy": [
+      "Pharaoh Lv 35"
+    ],
+    "description": ""
+  },
+  "swift_boots": {
+    "id": "swift_boots",
+    "name": "Swift boots",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "boots",
+    "slot": "feet",
+    "vocation": "all",
+    "sourceCategory": "Boots List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/0/07/Swift_Boots.png/revision/latest?cb=20170313180907",
+    "attributes": "Defense: Dropped by: Slime Lord| Lv 30",
+    "sellPrice": "No",
+    "buyPrice": "11 Speed 25",
+    "droppedBy": [
+      "?"
+    ],
+    "description": ""
+  },
+  "iron_boots": {
+    "id": "iron_boots",
+    "name": "Iron Boots",
+    "rarity": "uncommon",
+    "rarityColor": "rarity-green",
+    "type": "boots",
+    "slot": "feet",
+    "vocation": "all",
+    "sourceCategory": "Boots List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/4/44/Iron_Boots-0.png/revision/latest/scale-to-width-down/46?cb=20170313180947",
+    "attributes": "Defense: 9",
+    "sellPrice": "1.600",
+    "buyPrice": "6.400",
+    "droppedBy": [
+      "Skeleton Lv 75"
+    ],
+    "description": ""
+  },
+  "soldier_boots": {
+    "id": "soldier_boots",
+    "name": "Soldier Boots",
+    "rarity": "uncommon",
+    "rarityColor": "rarity-green",
+    "type": "boots",
+    "slot": "feet",
+    "vocation": "all",
+    "sourceCategory": "Boots List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/f/f4/Soldier_Boots-0.png/revision/latest/scale-to-width-down/46?cb=20170313180959",
+    "attributes": "Defense: 12",
+    "sellPrice": "4.000",
+    "buyPrice": "16.000",
+    "droppedBy": [
+      "Vampire Lv 100 Red Vampire Lv 110"
+    ],
+    "description": ""
+  },
+  "steel_boots": {
+    "id": "steel_boots",
+    "name": "Steel Boots",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "boots",
+    "slot": "feet",
+    "vocation": "all",
+    "sourceCategory": "Boots List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/a/af/Steel_Boots-0.png/revision/latest/scale-to-width-down/47?cb=20170313181015",
+    "attributes": "Defense: 15",
+    "sellPrice": "9.600",
+    "buyPrice": "No",
+    "droppedBy": [
+      "Drow Assassin Lv 120"
+    ],
+    "description": ""
+  },
+  "lizard_boots": {
+    "id": "lizard_boots",
+    "name": "Lizard Boots",
+    "rarity": "rare",
+    "rarityColor": "rarity-blue",
+    "type": "boots",
+    "slot": "feet",
+    "vocation": "all",
+    "sourceCategory": "Boots List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/f/f0/Lizard_Boots-0.png/revision/latest/scale-to-width-down/46?cb=20170313181031",
+    "attributes": "Defense: 18",
+    "sellPrice": "45.000",
+    "buyPrice": "No",
+    "droppedBy": [
+      "Lizard Warrior Lv 150"
+    ],
+    "description": ""
+  },
+  "dragon_boots": {
+    "id": "dragon_boots",
+    "name": "Dragon Boots",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "boots",
+    "slot": "feet",
+    "vocation": "all",
+    "sourceCategory": "Boots List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/5/55/Dragon_Boots-0.png/revision/latest?cb=20170313181047",
+    "attributes": "Defense: 21",
+    "sellPrice": "85.000",
+    "buyPrice": "No",
+    "droppedBy": [
+      "Dragon Hatchling Lv 240 Dragon Lv 250 Dragon Warden Lv 280"
+    ],
+    "description": ""
+  },
+  "frozen_boots": {
+    "id": "frozen_boots",
+    "name": "Frozen Boots",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "boots",
+    "slot": "feet",
+    "vocation": "all",
+    "sourceCategory": "Boots List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/d/d7/Frozen_Boots.png/revision/latest/scale-to-width-down/57?cb=20170531125003",
+    "attributes": "Defense: 24",
+    "sellPrice": "?",
+    "buyPrice": "No",
+    "droppedBy": [
+      "Ice Dragon Lv 320"
+    ],
+    "description": ""
+  },
+  "wooden_shield": {
+    "id": "wooden_shield",
+    "name": "Wooden Shield",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "shield",
+    "slot": "shield",
+    "vocation": "melee",
+    "sourceCategory": "Shield List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/f/fa/Woodem_Shield.png/revision/latest/scale-to-width-down/56?cb=20170313194226",
+    "attributes": "Defense: 16",
+    "sellPrice": "40",
+    "buyPrice": "No",
+    "droppedBy": [
+      "Starter Shield"
+    ],
+    "description": ""
+  },
+  "studded_shield": {
+    "id": "studded_shield",
+    "name": "Studded Shield",
+    "rarity": "uncommon",
+    "rarityColor": "rarity-green",
+    "type": "shield",
+    "slot": "shield",
+    "vocation": "melee",
+    "sourceCategory": "Shield List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/f/f1/Studded_Shield-0.png/revision/latest/scale-to-width-down/58?cb=20170313194208",
+    "attributes": "Defense: 22",
+    "sellPrice": "110",
+    "buyPrice": "430",
+    "droppedBy": [
+      "Mummy Lv 25"
+    ],
+    "description": ""
+  },
+  "iron_shield": {
+    "id": "iron_shield",
+    "name": "Iron Shield",
+    "rarity": "uncommon",
+    "rarityColor": "rarity-green",
+    "type": "shield",
+    "slot": "shield",
+    "vocation": "melee",
+    "sourceCategory": "Shield List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/e/ee/Iron_Shield-0.png/revision/latest/scale-to-width-down/57?cb=20170313194151",
+    "attributes": "Defense: 28",
+    "sellPrice": "1.800",
+    "buyPrice": "7.200",
+    "droppedBy": [
+      "Skeleton Warrior Lv 90"
+    ],
+    "description": ""
+  },
+  "soldier_shield": {
+    "id": "soldier_shield",
+    "name": "Soldier Shield",
+    "rarity": "uncommon",
+    "rarityColor": "rarity-green",
+    "type": "shield",
+    "slot": "shield",
+    "vocation": "melee",
+    "sourceCategory": "Shield List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/1/1f/Soldier_Shield-0.png/revision/latest/scale-to-width-down/56?cb=20170313194104",
+    "attributes": "Defense: 35 35+1 Defense",
+    "sellPrice": "9.600",
+    "buyPrice": "No",
+    "droppedBy": [
+      "Drow Assassin Lv 120"
+    ],
+    "description": ""
+  },
+  "battle_shield": {
+    "id": "battle_shield",
+    "name": "Battle Shield",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "shield",
+    "slot": "shield",
+    "vocation": "melee",
+    "sourceCategory": "Shield List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/9/96/Lizard_Shield.png/revision/latest/scale-to-width-down/52?cb=20170313194033",
+    "attributes": "Defense: 42 42 +1 Defense",
+    "sellPrice": "105.000",
+    "buyPrice": "No",
+    "droppedBy": [
+      "Lizard Captain Lv 180"
+    ],
+    "description": ""
+  },
+  "gargoyle_shield": {
+    "id": "gargoyle_shield",
+    "name": "Gargoyle Shield",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "shield",
+    "slot": "shield",
+    "vocation": "melee",
+    "sourceCategory": "Shield List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/8/85/Gargoyle_Shield.png/revision/latest/scale-to-width-down/90?cb=20220725215919",
+    "attributes": "Defense: 40 41+1 42+2",
+    "sellPrice": "-",
+    "buyPrice": "No",
+    "droppedBy": [
+      "Gargoyle Lv 190"
+    ],
+    "description": ""
+  },
+  "dragon_shield": {
+    "id": "dragon_shield",
+    "name": "Dragon Shield",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "shield",
+    "slot": "shield",
+    "vocation": "melee",
+    "sourceCategory": "Shield List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/9/9a/Dragon_Shield-0.png/revision/latest?cb=20170313194015",
+    "attributes": "Defense: 48+1 49+2 50+3",
+    "sellPrice": "155.000",
+    "buyPrice": "No",
+    "droppedBy": [
+      "Dragon Lv 250"
+    ],
+    "description": ""
+  },
+  "minotaur_shield": {
+    "id": "minotaur_shield",
+    "name": "Minotaur Shield",
+    "rarity": "rare",
+    "rarityColor": "rarity-blue",
+    "type": "shield",
+    "slot": "shield",
+    "vocation": "melee",
+    "sourceCategory": "Shield List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/c/c3/Minotaur_Shield.png/revision/latest/scale-to-width-down/93?cb=20220725215956",
+    "attributes": "Defense: 48+1 49+2 50+3",
+    "sellPrice": "155.000",
+    "buyPrice": "No",
+    "droppedBy": [
+      "Minotaur Lv 225",
+      "Minotaur 2 Lv 250 Or Minotaur 3 Lv 275"
+    ],
+    "description": ""
+  },
+  "icy_shield": {
+    "id": "icy_shield",
+    "name": "Icy Shield",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "shield",
+    "slot": "shield",
+    "vocation": "melee",
+    "sourceCategory": "Shield List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/4/4d/Icy_Shield.png/revision/latest?cb=20170531120846",
+    "attributes": "Defense: 54+1 55+2 56+3",
+    "sellPrice": "?",
+    "buyPrice": "No",
+    "droppedBy": [
+      "Yeti Lv 350"
+    ],
+    "description": ""
+  },
+  "lava_shield": {
+    "id": "lava_shield",
+    "name": "Lava Shield",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "shield",
+    "slot": "shield",
+    "vocation": "melee",
+    "sourceCategory": "Shield List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/d/db/Lava_Shield.png/revision/latest/scale-to-width-down/64?cb=20220725213316",
+    "attributes": "Defense: 54+1 55+2 56+3",
+    "sellPrice": "?",
+    "buyPrice": "No",
+    "droppedBy": [
+      "Orthrus Lv 400"
+    ],
+    "description": ""
+  },
+  "golden_shield": {
+    "id": "golden_shield",
+    "name": "Golden Shield",
+    "rarity": "legendary",
+    "rarityColor": "rarity-yellow",
+    "type": "shield",
+    "slot": "shield",
+    "vocation": "melee",
+    "sourceCategory": "Shield List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/1/12/Golden_Shield-removebg-preview.png/revision/latest?cb=20220605185152",
+    "attributes": "Defense: 60+1 61+2 62+3",
+    "sellPrice": "?",
+    "buyPrice": "No",
+    "droppedBy": [
+      "Demon Lv 450"
+    ],
+    "description": ""
+  },
+  "ring": {
+    "id": "ring",
+    "name": "Ring",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "ring",
+    "slot": "ring",
+    "vocation": "all",
+    "sourceCategory": "Rings List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/2/25/Ring.png/revision/latest?cb=20170106015156",
+    "attributes": "Armor: 1",
+    "sellPrice": "-",
+    "buyPrice": "-",
+    "droppedBy": [],
+    "description": "",
+    "level": "Level: 15"
+  },
+  "reinforced_ring": {
+    "id": "reinforced_ring",
+    "name": "Reinforced Ring",
+    "rarity": "uncommon",
+    "rarityColor": "rarity-green",
+    "type": "ring",
+    "slot": "ring",
+    "vocation": "all",
+    "sourceCategory": "Rings List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/e/e7/Reinforced_Ring.png/revision/latest?cb=20170313210409",
+    "attributes": "Armor: 2",
+    "sellPrice": "-",
+    "buyPrice": "-",
+    "droppedBy": [],
+    "description": "",
+    "level": "Level: 30"
+  },
+  "soul_ring": {
+    "id": "soul_ring",
+    "name": "Soul Ring",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "ring",
+    "slot": "ring",
+    "vocation": "all",
+    "sourceCategory": "Rings List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/d/d4/Soul_Ring.png/revision/latest?cb=20231105153713",
+    "attributes": "Mana Regen: 1",
+    "sellPrice": "-",
+    "buyPrice": "-",
+    "droppedBy": [],
+    "description": "",
+    "level": "Level: 20"
+  },
+  "life_ring": {
+    "id": "life_ring",
+    "name": "Life Ring",
+    "rarity": "uncommon",
+    "rarityColor": "rarity-green",
+    "type": "ring",
+    "slot": "ring",
+    "vocation": "all",
+    "sourceCategory": "Rings List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/3/3f/Life_Ring.png/revision/latest?cb=20231105153733",
+    "attributes": "Life Regen: 1",
+    "sellPrice": "-",
+    "buyPrice": "-",
+    "droppedBy": [],
+    "description": "",
+    "level": "Level: 20"
+  },
+  "healer_ring": {
+    "id": "healer_ring",
+    "name": "Healer Ring",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "ring",
+    "slot": "ring",
+    "vocation": "all",
+    "sourceCategory": "Rings List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/3/32/Healer_Ring.png/revision/latest?cb=20231105144207",
+    "attributes": "Healer: 5%",
+    "sellPrice": "-",
+    "buyPrice": "-",
+    "droppedBy": [],
+    "description": "",
+    "level": "Level: none"
+  },
+  "recovery_ring": {
+    "id": "recovery_ring",
+    "name": "Recovery Ring",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "ring",
+    "slot": "ring",
+    "vocation": "all",
+    "sourceCategory": "Rings List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/1/1d/Recovery_Ring.png/revision/latest?cb=20231105144102",
+    "attributes": "Recovery: 5%",
+    "sellPrice": "-",
+    "buyPrice": "-",
+    "droppedBy": [],
+    "description": "",
+    "level": "Level: none"
+  },
+  "superior_healer_ring": {
+    "id": "superior_healer_ring",
+    "name": "Superior Healer Ring",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "ring",
+    "slot": "ring",
+    "vocation": "all",
+    "sourceCategory": "Rings List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/a/ae/Sup_Healer_Ring.png/revision/latest?cb=20231105144152",
+    "attributes": "Healer: 10%",
+    "sellPrice": "-",
+    "buyPrice": "-",
+    "droppedBy": [],
+    "description": "",
+    "level": "Level: none"
+  },
+  "superior_recovery_ring": {
+    "id": "superior_recovery_ring",
+    "name": "Superior Recovery Ring",
+    "rarity": "epic",
+    "rarityColor": "rarity-purple",
+    "type": "ring",
+    "slot": "ring",
+    "vocation": "all",
+    "sourceCategory": "Rings List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/3/3d/Sup_Recovery_Ring.png/revision/latest?cb=20231105144123",
+    "attributes": "Recovery: 10%",
+    "sellPrice": "-",
+    "buyPrice": "-",
+    "droppedBy": [],
+    "description": "",
+    "level": "Level: none"
+  },
+  "spiked_ring": {
+    "id": "spiked_ring",
+    "name": "Spiked Ring",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "ring",
+    "slot": "ring",
+    "vocation": "all",
+    "sourceCategory": "Rings List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/5/5b/Spiked_Ring.png/revision/latest?cb=20231105153745",
+    "attributes": "Armor: 1 Critical Chance 2.5% Critical Damage: 2.5%",
+    "sellPrice": "-",
+    "buyPrice": "-",
+    "droppedBy": [],
+    "description": "",
+    "level": "Level: 45"
+  },
+  "defense_ring": {
+    "id": "defense_ring",
+    "name": "Defense Ring",
+    "rarity": "uncommon",
+    "rarityColor": "rarity-green",
+    "type": "ring",
+    "slot": "ring",
+    "vocation": "all",
+    "sourceCategory": "Rings List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/1/18/Defense_Ring.png/revision/latest?cb=20231105153756",
+    "attributes": "Defense: 5",
+    "sellPrice": "-",
+    "buyPrice": "-",
+    "droppedBy": [],
+    "description": "",
+    "level": "Armor: 1"
+  },
+  "melee_ring": {
+    "id": "melee_ring",
+    "name": "Melee Ring",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "ring",
+    "slot": "ring",
+    "vocation": "all",
+    "sourceCategory": "Rings List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/7/70/Melee_Ring.png/revision/latest?cb=20231105153813",
+    "attributes": "Melee: 5",
+    "sellPrice": "-",
+    "buyPrice": "-",
+    "droppedBy": [],
+    "description": "",
+    "level": "Armor: 1"
+  },
+  "distance_ring": {
+    "id": "distance_ring",
+    "name": "Distance Ring",
+    "rarity": "uncommon",
+    "rarityColor": "rarity-green",
+    "type": "ring",
+    "slot": "ring",
+    "vocation": "all",
+    "sourceCategory": "Rings List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/7/7a/Distance_Ring.png/revision/latest?cb=20231105153822",
+    "attributes": "Distance: 5",
+    "sellPrice": "-",
+    "buyPrice": "-",
+    "droppedBy": [],
+    "description": "",
+    "level": "Armor: 1"
+  },
+  "magic_ring": {
+    "id": "magic_ring",
+    "name": "Magic Ring",
+    "rarity": "uncommon",
+    "rarityColor": "rarity-green",
+    "type": "ring",
+    "slot": "ring",
+    "vocation": "all",
+    "sourceCategory": "Rings List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/2/29/Magic_Ring.png/revision/latest?cb=20231105153831",
+    "attributes": "Magic: 5",
+    "sellPrice": "-",
+    "buyPrice": "-",
+    "droppedBy": [],
+    "description": "",
+    "level": "Armor: 1"
+  },
+  "superior_defense_ring": {
+    "id": "superior_defense_ring",
+    "name": "Superior Defense Ring",
+    "rarity": "uncommon",
+    "rarityColor": "rarity-green",
+    "type": "ring",
+    "slot": "ring",
+    "vocation": "all",
+    "sourceCategory": "Rings List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/1/1d/Sup_Defense_Ring.png/revision/latest?cb=20231105153842",
+    "attributes": "Defense: 10",
+    "sellPrice": "-",
+    "buyPrice": "-",
+    "droppedBy": [],
+    "description": "",
+    "level": "Armor: 1"
+  },
+  "superior_melee_ring": {
+    "id": "superior_melee_ring",
+    "name": "Superior Melee Ring",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "ring",
+    "slot": "ring",
+    "vocation": "all",
+    "sourceCategory": "Rings List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/f/f8/Sup_Melee_Ring.png/revision/latest?cb=20231105153853",
+    "attributes": "Melee: 10",
+    "sellPrice": "-",
+    "buyPrice": "-",
+    "droppedBy": [],
+    "description": "",
+    "level": "Armor: 1"
+  },
+  "superior_distance_ring": {
+    "id": "superior_distance_ring",
+    "name": "Superior Distance Ring",
+    "rarity": "uncommon",
+    "rarityColor": "rarity-green",
+    "type": "ring",
+    "slot": "ring",
+    "vocation": "all",
+    "sourceCategory": "Rings List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/7/77/Sup_Distance_Ring.png/revision/latest?cb=20231105153903",
+    "attributes": "Distance: 10",
+    "sellPrice": "-",
+    "buyPrice": "-",
+    "droppedBy": [],
+    "description": "",
+    "level": "Armor: 1"
+  },
+  "superior_magic_ring": {
+    "id": "superior_magic_ring",
+    "name": "Superior Magic Ring",
+    "rarity": "uncommon",
+    "rarityColor": "rarity-green",
+    "type": "ring",
+    "slot": "ring",
+    "vocation": "all",
+    "sourceCategory": "Rings List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/1/1b/Sup_Magic_Ring.png/revision/latest?cb=20231105153912",
+    "attributes": "Magic: 10",
+    "sellPrice": "-",
+    "buyPrice": "-",
+    "droppedBy": [],
+    "description": "",
+    "level": "Armor: 1"
+  },
+  "life_pendant": {
+    "id": "life_pendant",
+    "name": "Life Pendant",
+    "rarity": "uncommon",
+    "rarityColor": "rarity-green",
     "type": "amulet",
-    "description": "Coleira de Cérbero que aumenta resistência.",
-    "attributes": "-",
+    "slot": "amulet",
+    "vocation": "all",
+    "sourceCategory": "Pendants List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/6/6c/LifePendant.png/revision/latest?cb=20231105155705",
+    "attributes": "Life Regen: 1",
     "sellPrice": "-",
-    "droppedBy": [
-      "cerberus",
-      "orthrus"
-    ],
-    "image": "images/items/cerberus_collar.png"
+    "buyPrice": "-",
+    "droppedBy": [],
+    "description": "",
+    "level": "Level: 45"
   },
-  "hell_essence": {
-    "id": "hell_essence",
-    "name": "Hell Essence",
+  "soul_pendant": {
+    "id": "soul_pendant",
+    "name": "Soul Pendant",
     "rarity": "epic",
     "rarityColor": "rarity-purple",
-    "type": "other",
-    "description": "Essência do inferno.",
-    "attributes": "-",
+    "type": "amulet",
+    "slot": "amulet",
+    "vocation": "all",
+    "sourceCategory": "Pendants List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/a/aa/Soul_pendant.png/revision/latest?cb=20231105155703",
+    "attributes": "Mana Regen: 1",
     "sellPrice": "-",
-    "droppedBy": [
-      "orthrus"
-    ],
-    "image": "images/items/hell_essence.png"
+    "buyPrice": "-",
+    "droppedBy": [],
+    "description": "",
+    "level": "Level: 45"
   },
-  "demon_horn": {
-    "id": "demon_horn",
-    "name": "Demon Horn",
-    "rarity": "legendary",
-    "rarityColor": "rarity-yellow",
-    "type": "other",
-    "description": "Chifre de demônio poderoso.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "demon"
-    ],
-    "image": "images/items/demon_horn.png"
-  },
-  "hellfire_sword": {
-    "id": "hellfire_sword",
-    "name": "Hellfire Sword",
-    "rarity": "legendary",
-    "rarityColor": "rarity-yellow",
-    "type": "weapon",
-    "description": "Espada de fogo infernal devastadora.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "cerberus",
-      "demon"
-    ],
-    "image": "images/items/hellfire_sword.png"
-  },
-  "demon_armor": {
-    "id": "demon_armor",
-    "name": "Demon Armor",
-    "rarity": "legendary",
-    "rarityColor": "rarity-yellow",
-    "type": "armor",
-    "description": "Armadura demoníaca poderosa.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "demon"
-    ],
-    "image": "images/items/demon_armor.png"
-  },
-  "soul_essence": {
-    "id": "soul_essence",
-    "name": "Soul Essence",
-    "rarity": "legendary",
-    "rarityColor": "rarity-yellow",
-    "type": "other",
-    "description": "Essência de alma pura.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "demon"
-    ],
-    "image": "images/items/soul_essence.png"
-  },
-  "goblin_lord_crown": {
-    "id": "goblin_lord_crown",
-    "name": "Goblin Lord Crown",
+  "healer_necklace": {
+    "id": "healer_necklace",
+    "name": "Healer Necklace",
     "rarity": "epic",
     "rarityColor": "rarity-purple",
-    "type": "helmet",
-    "description": "Coroa do Lord Goblin, aumenta atributos significativamente.",
-    "attributes": "-",
+    "type": "amulet",
+    "slot": "amulet",
+    "vocation": "all",
+    "sourceCategory": "Pendants List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/b/ba/Healer_necklace.png/revision/latest?cb=20231105154239",
+    "attributes": "Healer: 5%",
     "sellPrice": "-",
-    "droppedBy": [
-      "goblin_lord"
-    ],
-    "image": "images/items/goblin_lord_crown.png"
+    "buyPrice": "-",
+    "droppedBy": [],
+    "description": "",
+    "level": "Level: none"
   },
-  "lords_sword": {
-    "id": "lords_sword",
-    "name": "Lord's Sword",
+  "recovery_necklace": {
+    "id": "recovery_necklace",
+    "name": "Recovery Necklace",
     "rarity": "epic",
     "rarityColor": "rarity-purple",
-    "type": "weapon",
-    "description": "Espada poderosa do Lord Goblin.",
-    "attributes": "-",
+    "type": "amulet",
+    "slot": "amulet",
+    "vocation": "all",
+    "sourceCategory": "Pendants List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/f/ff/Recovery_Necklace.png/revision/latest?cb=20231105154147",
+    "attributes": "Recovery: 5%",
     "sellPrice": "-",
-    "droppedBy": [
-      "goblin_lord"
-    ],
-    "image": "images/items/lords_sword.png"
+    "buyPrice": "-",
+    "droppedBy": [],
+    "description": "",
+    "level": "Level: none"
   },
-  "cursed_blade": {
-    "id": "cursed_blade",
-    "name": "Cursed Blade",
+  "superior_healer_necklace": {
+    "id": "superior_healer_necklace",
+    "name": "Superior Healer Necklace",
     "rarity": "epic",
     "rarityColor": "rarity-purple",
-    "type": "weapon",
-    "description": "Lâmina amaldiçoada de Kamon.",
-    "attributes": "-",
+    "type": "amulet",
+    "slot": "amulet",
+    "vocation": "all",
+    "sourceCategory": "Pendants List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/c/c6/Sup_Healer_Necklace.png/revision/latest?cb=20231105154250",
+    "attributes": "Healer: 10%",
     "sellPrice": "-",
-    "droppedBy": [
-      "kamon_the_cursed"
-    ],
-    "image": "images/items/cursed_blade.png"
+    "buyPrice": "-",
+    "droppedBy": [],
+    "description": "",
+    "level": "Level: none"
   },
-  "kamons_mask": {
-    "id": "kamons_mask",
-    "name": "Kamon's Mask",
+  "superior_recovery_necklace": {
+    "id": "superior_recovery_necklace",
+    "name": "Superior Recovery Necklace",
     "rarity": "epic",
     "rarityColor": "rarity-purple",
-    "type": "helmet",
-    "description": "Máscara amaldiçoada de Kamon.",
-    "attributes": "-",
+    "type": "amulet",
+    "slot": "amulet",
+    "vocation": "all",
+    "sourceCategory": "Pendants List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/8/8c/Sup_Recovery_Necklace.png/revision/latest?cb=20231105154201",
+    "attributes": "Recovery: 10%",
     "sellPrice": "-",
-    "droppedBy": [
-      "kamon_the_cursed"
-    ],
-    "image": "images/items/kamons_mask.png"
+    "buyPrice": "-",
+    "droppedBy": [],
+    "description": "",
+    "level": "Level: none"
   },
-  "vampire_king_crown": {
-    "id": "vampire_king_crown",
-    "name": "Vampire King Crown",
-    "rarity": "legendary",
-    "rarityColor": "rarity-yellow",
-    "type": "helmet",
-    "description": "Coroa do Rei Vampiro, item extremamente raro.",
-    "attributes": "-",
+  "defense_necklace": {
+    "id": "defense_necklace",
+    "name": "Defense Necklace",
+    "rarity": "uncommon",
+    "rarityColor": "rarity-green",
+    "type": "amulet",
+    "slot": "amulet",
+    "vocation": "all",
+    "sourceCategory": "Pendants List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/6/69/Defense_Necklace.png/revision/latest?cb=20231105155444",
+    "attributes": "Defense: 5",
     "sellPrice": "-",
-    "droppedBy": [
-      "vampire_king"
-    ],
-    "image": "images/items/vampire_king_crown.png"
+    "buyPrice": "-",
+    "droppedBy": [],
+    "description": "",
+    "level": "Armor: 1"
   },
-  "royal_blood_vial": {
-    "id": "royal_blood_vial",
-    "name": "Royal Blood Vial",
-    "rarity": "legendary",
-    "rarityColor": "rarity-yellow",
-    "type": "other",
-    "description": "Frasco de sangue real de vampiro.",
-    "attributes": "-",
+  "melee_necklace": {
+    "id": "melee_necklace",
+    "name": "Melee Necklace",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "amulet",
+    "slot": "amulet",
+    "vocation": "all",
+    "sourceCategory": "Pendants List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/b/b3/Melee_Necklace.png/revision/latest?cb=20231105155459",
+    "attributes": "Melee: 5",
     "sellPrice": "-",
-    "droppedBy": [
-      "vampire_king"
-    ],
-    "image": "images/items/royal_blood_vial.png"
+    "buyPrice": "-",
+    "droppedBy": [],
+    "description": "",
+    "level": "Armor: 1"
   },
-  "vampire_king_cloak": {
-    "id": "vampire_king_cloak",
-    "name": "Vampire King Cloak",
-    "rarity": "legendary",
-    "rarityColor": "rarity-yellow",
-    "type": "armor",
-    "description": "Manto real do Rei Vampiro.",
-    "attributes": "-",
+  "distance_necklace": {
+    "id": "distance_necklace",
+    "name": "Distance Necklace",
+    "rarity": "uncommon",
+    "rarityColor": "rarity-green",
+    "type": "amulet",
+    "slot": "amulet",
+    "vocation": "all",
+    "sourceCategory": "Pendants List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/b/bc/Distance_Necklace.png/revision/latest?cb=20231105155507",
+    "attributes": "Distance: 5",
     "sellPrice": "-",
-    "droppedBy": [
-      "vampire_king"
-    ],
-    "image": "images/items/vampire_king_cloak.png"
+    "buyPrice": "-",
+    "droppedBy": [],
+    "description": "",
+    "level": "Armor: 1"
   },
-  "queens_crown": {
-    "id": "queens_crown",
-    "name": "Queen's Crown",
-    "rarity": "legendary",
-    "rarityColor": "rarity-yellow",
-    "type": "helmet",
-    "description": "Coroa da Rainha Drow.",
-    "attributes": "-",
+  "magic_necklace": {
+    "id": "magic_necklace",
+    "name": "Magic Necklace",
+    "rarity": "uncommon",
+    "rarityColor": "rarity-green",
+    "type": "amulet",
+    "slot": "amulet",
+    "vocation": "all",
+    "sourceCategory": "Pendants List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/c/cd/Magic_Necklace.png/revision/latest?cb=20231105155523",
+    "attributes": "Magic: 5",
     "sellPrice": "-",
-    "droppedBy": [
-      "drow_queen"
-    ],
-    "image": "images/items/queens_crown.png"
+    "buyPrice": "-",
+    "droppedBy": [],
+    "description": "",
+    "level": "Armor: 1"
   },
-  "royal_drow_staff": {
-    "id": "royal_drow_staff",
-    "name": "Royal Drow Staff",
-    "rarity": "legendary",
-    "rarityColor": "rarity-yellow",
-    "type": "weapon",
-    "description": "Cajado real da Rainha Drow.",
-    "attributes": "-",
+  "superior_defense_necklace": {
+    "id": "superior_defense_necklace",
+    "name": "Superior Defense Necklace",
+    "rarity": "uncommon",
+    "rarityColor": "rarity-green",
+    "type": "amulet",
+    "slot": "amulet",
+    "vocation": "all",
+    "sourceCategory": "Pendants List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/2/2a/Sup_Defense_Necklace.png/revision/latest?cb=20231105154525",
+    "attributes": "Defense: 10",
     "sellPrice": "-",
-    "droppedBy": [
-      "drow_queen"
-    ],
-    "image": "images/items/royal_drow_staff.png"
+    "buyPrice": "-",
+    "droppedBy": [],
+    "description": "",
+    "level": "Armor: 1"
   },
-  "queens_robe": {
-    "id": "queens_robe",
-    "name": "Queen's Robe",
-    "rarity": "legendary",
-    "rarityColor": "rarity-yellow",
-    "type": "armor",
-    "description": "Vestes reais da Rainha Drow.",
-    "attributes": "-",
+  "superior_melee_necklace": {
+    "id": "superior_melee_necklace",
+    "name": "Superior Melee Necklace",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "amulet",
+    "slot": "amulet",
+    "vocation": "all",
+    "sourceCategory": "Pendants List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/5/56/Sup_Melee_Necklace.png/revision/latest?cb=20231105154523",
+    "attributes": "Melee: 10",
     "sellPrice": "-",
-    "droppedBy": [
-      "drow_queen"
-    ],
-    "image": "images/items/queens_robe.png"
+    "buyPrice": "-",
+    "droppedBy": [],
+    "description": "",
+    "level": "Armor: 1"
   },
-  "generals_sword": {
-    "id": "generals_sword",
-    "name": "General's Sword",
-    "rarity": "epic",
-    "rarityColor": "rarity-purple",
-    "type": "weapon",
-    "description": "Espada do General Krinok.",
-    "attributes": "-",
+  "superior_distance_necklace": {
+    "id": "superior_distance_necklace",
+    "name": "Superior Distance Necklace",
+    "rarity": "uncommon",
+    "rarityColor": "rarity-green",
+    "type": "amulet",
+    "slot": "amulet",
+    "vocation": "all",
+    "sourceCategory": "Pendants List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/6/66/Sup_Distance_Necklace.png/revision/latest?cb=20231105154521",
+    "attributes": "Distance: 10",
     "sellPrice": "-",
-    "droppedBy": [
-      "general_krinok"
-    ],
-    "image": "images/items/generals_sword.png"
+    "buyPrice": "-",
+    "droppedBy": [],
+    "description": "",
+    "level": "Armor: 1"
   },
-  "krinoks_armor": {
-    "id": "krinoks_armor",
-    "name": "Krinok's Armor",
-    "rarity": "epic",
-    "rarityColor": "rarity-purple",
-    "type": "armor",
-    "description": "Armadura do General Krinok.",
-    "attributes": "-",
+  "superior_magic_necklace": {
+    "id": "superior_magic_necklace",
+    "name": "Superior Magic Necklace",
+    "rarity": "uncommon",
+    "rarityColor": "rarity-green",
+    "type": "amulet",
+    "slot": "amulet",
+    "vocation": "all",
+    "sourceCategory": "Pendants List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/3/3e/Sup_Magic_Necklace.png/revision/latest?cb=20231105154519",
+    "attributes": "Magic: 10",
     "sellPrice": "-",
-    "droppedBy": [
-      "general_krinok"
-    ],
-    "image": "images/items/krinoks_armor.png"
+    "buyPrice": "-",
+    "droppedBy": [],
+    "description": "",
+    "level": "Armor: 1"
   },
-  "military_badge": {
-    "id": "military_badge",
-    "name": "Military Badge",
-    "rarity": "rare",
-    "rarityColor": "rarity-blue",
-    "type": "other",
-    "description": "Insígnia militar do general.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "general_krinok"
-    ],
-    "image": "images/items/military_badge.png"
+  "health_potion": {
+    "id": "health_potion",
+    "name": "Health Potion",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "potion",
+    "slot": "consumable",
+    "vocation": "all",
+    "sourceCategory": "Potions List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/c/c0/Health_Potion-1.png/revision/latest/scale-to-width-down/32?cb=20170313213323",
+    "attributes": "Effect: 70 - 130 HP",
+    "sellPrice": "25",
+    "buyPrice": "50",
+    "droppedBy": [],
+    "description": "70 - 130 HP"
   },
-  "goliaths_hammer": {
-    "id": "goliaths_hammer",
-    "name": "Goliath's Hammer",
-    "rarity": "epic",
-    "rarityColor": "rarity-purple",
-    "type": "weapon",
-    "description": "Martelo gigante de Goliath.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "goliath"
-    ],
-    "image": "images/items/goliaths_hammer.png"
+  "greater_health_potion": {
+    "id": "greater_health_potion",
+    "name": "Greater Health potion",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "potion",
+    "slot": "consumable",
+    "vocation": "all",
+    "sourceCategory": "Potions List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/4/4b/Greater_Health_Potion-0.png/revision/latest/scale-to-width-down/47?cb=20170313213308",
+    "attributes": "Effect: 200 - 300 HP",
+    "sellPrice": "75",
+    "buyPrice": "150",
+    "droppedBy": [],
+    "description": "200 - 300 HP"
   },
-  "stone_armor": {
-    "id": "stone_armor",
-    "name": "Stone Armor",
-    "rarity": "epic",
-    "rarityColor": "rarity-purple",
-    "type": "armor",
-    "description": "Armadura de pedra de Goliath.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "goliath"
-    ],
-    "image": "images/items/stone_armor.png"
+  "super_health_potion": {
+    "id": "super_health_potion",
+    "name": "Super Health potion",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "potion",
+    "slot": "consumable",
+    "vocation": "all",
+    "sourceCategory": "Potions List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/c/ca/Super_Health_Potion-0.png/revision/latest/scale-to-width-down/55?cb=20170313213235",
+    "attributes": "Effect: 400 - 600 HP",
+    "sellPrice": "175",
+    "buyPrice": "350",
+    "droppedBy": [],
+    "description": "400 - 600 HP"
   },
-  "giants_heart": {
-    "id": "giants_heart",
-    "name": "Giant's Heart",
-    "rarity": "epic",
-    "rarityColor": "rarity-purple",
-    "type": "other",
-    "description": "Coração de gigante poderoso.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "goliath"
-    ],
-    "image": "images/items/giants_heart.png"
+  "mana_potion": {
+    "id": "mana_potion",
+    "name": "Mana Potion",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "potion",
+    "slot": "consumable",
+    "vocation": "all",
+    "sourceCategory": "Potions List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/0/06/Mana_Potion-0.png/revision/latest/scale-to-width-down/33?cb=20170313213205",
+    "attributes": "Effect: 70 - 130 Mana",
+    "sellPrice": "25",
+    "buyPrice": "50",
+    "droppedBy": [],
+    "description": "70 - 130 Mana"
   },
-  "bravehorn_axe": {
-    "id": "bravehorn_axe",
-    "name": "Bravehorn Axe",
-    "rarity": "legendary",
-    "rarityColor": "rarity-yellow",
-    "type": "weapon",
-    "description": "Machado lendário de Zarron.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "zarron_bravehorn"
-    ],
-    "image": "images/items/bravehorn_axe.png"
+  "greater_mana_potion": {
+    "id": "greater_mana_potion",
+    "name": "Greater Mana Potion",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "potion",
+    "slot": "consumable",
+    "vocation": "all",
+    "sourceCategory": "Potions List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/2/2b/Greater_Mana_Potion-0.png/revision/latest?cb=20170313213144",
+    "attributes": "Effect: 200 - 300 Mana",
+    "sellPrice": "50",
+    "buyPrice": "150",
+    "droppedBy": [],
+    "description": "200 - 300 Mana"
   },
-  "zarrons_armor": {
-    "id": "zarrons_armor",
-    "name": "Zarron's Armor",
-    "rarity": "legendary",
-    "rarityColor": "rarity-yellow",
-    "type": "armor",
-    "description": "Armadura lendária de Zarron.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "zarron_bravehorn"
-    ],
-    "image": "images/items/zarrons_armor.png"
+  "super_mana_potion": {
+    "id": "super_mana_potion",
+    "name": "Super Mana Potion",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "potion",
+    "slot": "consumable",
+    "vocation": "all",
+    "sourceCategory": "Potions List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/2/26/Super_Mana_Potion-0.png/revision/latest/scale-to-width-down/97?cb=20170313213048",
+    "attributes": "Effect: 400 - 600 Mana",
+    "sellPrice": "75",
+    "buyPrice": "350",
+    "droppedBy": [],
+    "description": "400 - 600 Mana"
   },
-  "legendary_horn": {
-    "id": "legendary_horn",
-    "name": "Legendary Horn",
-    "rarity": "legendary",
-    "rarityColor": "rarity-yellow",
-    "type": "other",
-    "description": "Chifre lendário de Zarron.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "zarron_bravehorn"
-    ],
-    "image": "images/items/legendary_horn.png"
-  },
-  "threeheaded_crown": {
-    "id": "threeheaded_crown",
-    "name": "Three-Headed Crown",
-    "rarity": "legendary",
-    "rarityColor": "rarity-yellow",
-    "type": "helmet",
-    "description": "Coroa de três cabeças de Cérbero.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "cerberus"
-    ],
-    "image": "images/items/threeheaded_crown.png"
-  },
-  "slime_crown": {
-    "id": "slime_crown",
-    "name": "Slime Crown",
-    "rarity": "epic",
-    "rarityColor": "rarity-purple",
-    "type": "helmet",
-    "description": "Coroa de slime do Lord.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "slime_lord"
-    ],
-    "image": "images/items/slime_crown.png"
-  },
-  "gelatinous_armor": {
-    "id": "gelatinous_armor",
-    "name": "Gelatinous Armor",
-    "rarity": "epic",
-    "rarityColor": "rarity-purple",
-    "type": "armor",
-    "description": "Armadura gelatinosa do Slime Lord.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "slime_lord"
-    ],
-    "image": "images/items/gelatinous_armor.png"
-  },
-  "slime_essence": {
-    "id": "slime_essence",
-    "name": "Slime Essence",
-    "rarity": "epic",
-    "rarityColor": "rarity-purple",
-    "type": "other",
-    "description": "Essência pura de slime.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "slime_lord"
-    ],
-    "image": "images/items/slime_essence.png"
-  },
-  "pumpkin_head": {
-    "id": "pumpkin_head",
-    "name": "Pumpkin Head",
-    "rarity": "epic",
-    "rarityColor": "rarity-purple",
-    "type": "helmet",
-    "description": "Cabeça de abóbora do Halloween, item exclusivo de evento.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "wicked_pumpkin"
-    ],
-    "image": "images/items/pumpkin_head.png"
-  },
-  "halloween_candy": {
-    "id": "halloween_candy",
-    "name": "Halloween Candy",
-    "rarity": "rare",
-    "rarityColor": "rarity-blue",
-    "type": "other",
-    "description": "Doce especial do Halloween que restaura vida e mana.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "wicked_pumpkin"
-    ],
-    "image": "images/items/halloween_candy.png"
-  },
-  "wicked_staff": {
-    "id": "wicked_staff",
-    "name": "Wicked Staff",
-    "rarity": "epic",
-    "rarityColor": "rarity-purple",
-    "type": "weapon",
-    "description": "Cajado maléfico do Wicked Pumpkin.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "wicked_pumpkin"
-    ],
-    "image": "images/items/wicked_staff.png"
-  },
-  "skull_mask": {
-    "id": "skull_mask",
-    "name": "Skull Mask",
-    "rarity": "epic",
-    "rarityColor": "rarity-purple",
-    "type": "helmet",
-    "description": "Máscara de caveira do Dia dos Mortos.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "la_calaca"
-    ],
-    "image": "images/items/skull_mask.png"
-  },
-  "day_of_dead_outfit": {
-    "id": "day_of_dead_outfit",
-    "name": "Day of Dead Outfit",
-    "rarity": "epic",
-    "rarityColor": "rarity-purple",
-    "type": "armor",
-    "description": "Traje tradicional do Dia dos Mortos.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "la_calaca"
-    ],
-    "image": "images/items/day_of_dead_outfit.png"
-  },
-  "skeleton_key": {
-    "id": "skeleton_key",
-    "name": "Skeleton Key",
-    "rarity": "rare",
-    "rarityColor": "rarity-blue",
-    "type": "other",
-    "description": "Chave esquelética que abre portais especiais.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "la_calaca"
-    ],
-    "image": "images/items/skeleton_key.png"
-  },
-  "willow_branch": {
-    "id": "willow_branch",
-    "name": "Willow Branch",
-    "rarity": "rare",
-    "rarityColor": "rarity-blue",
-    "type": "other",
-    "description": "Ramo da árvore assombrada.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "haunted_willow"
-    ],
-    "image": "images/items/willow_branch.png"
-  },
-  "ghost_essence": {
-    "id": "ghost_essence",
-    "name": "Ghost Essence",
-    "rarity": "epic",
-    "rarityColor": "rarity-purple",
-    "type": "other",
-    "description": "Essência de fantasma pura.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "haunted_willow"
-    ],
-    "image": "images/items/ghost_essence.png"
-  },
-  "haunted_wood": {
-    "id": "haunted_wood",
-    "name": "Haunted Wood",
-    "rarity": "rare",
-    "rarityColor": "rarity-blue",
-    "type": "other",
-    "description": "Madeira assombrada com propriedades mágicas.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "haunted_willow"
-    ],
-    "image": "images/items/haunted_wood.png"
-  },
-  "snowman_hat": {
-    "id": "snowman_hat",
-    "name": "Snowman Hat",
-    "rarity": "epic",
-    "rarityColor": "rarity-purple",
-    "type": "helmet",
-    "description": "Chapéu do boneco de neve malvado.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "evil_snowman"
-    ],
-    "image": "images/items/snowman_hat.png"
-  },
-  "ice_carrot": {
-    "id": "ice_carrot",
-    "name": "Ice Carrot",
-    "rarity": "rare",
-    "rarityColor": "rarity-blue",
-    "type": "other",
-    "description": "Cenoura de gelo congelada.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "evil_snowman"
-    ],
-    "image": "images/items/ice_carrot.png"
-  },
-  "frozen_heart": {
-    "id": "frozen_heart",
-    "name": "Frozen Heart",
-    "rarity": "epic",
-    "rarityColor": "rarity-purple",
-    "type": "other",
-    "description": "Coração congelado do Evil Snowman.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "evil_snowman"
-    ],
-    "image": "images/items/frozen_heart.png"
-  },
-  "santa_hat": {
-    "id": "santa_hat",
-    "name": "Santa Hat",
-    "rarity": "epic",
-    "rarityColor": "rarity-purple",
-    "type": "helmet",
-    "description": "Chapéu do Papai Noel malvado.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "evil_santa"
-    ],
-    "image": "images/items/santa_hat.png"
-  },
-  "coal_bag": {
-    "id": "coal_bag",
-    "name": "Coal Bag",
-    "rarity": "rare",
-    "rarityColor": "rarity-blue",
-    "type": "other",
-    "description": "Saco de carvão do Evil Santa.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "evil_santa"
-    ],
-    "image": "images/items/coal_bag.png"
-  },
-  "christmas_gift": {
-    "id": "christmas_gift",
-    "name": "Christmas Gift",
-    "rarity": "epic",
-    "rarityColor": "rarity-purple",
-    "type": "other",
-    "description": "Presente especial de Natal.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "evil_santa"
-    ],
-    "image": "images/items/christmas_gift.png"
-  },
-  "rabbit_ears": {
-    "id": "rabbit_ears",
-    "name": "Rabbit Ears",
-    "rarity": "epic",
-    "rarityColor": "rarity-purple",
-    "type": "other",
-    "description": "Orelhas de coelho da Páscoa.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "bonnie_rabbit",
-      "clyde_rabbit"
-    ],
-    "image": "images/items/rabbit_ears.png"
-  },
-  "easter_egg": {
-    "id": "easter_egg",
-    "name": "Easter Egg",
-    "rarity": "rare",
-    "rarityColor": "rarity-blue",
-    "type": "other",
-    "description": "Ovo de Páscoa especial que dá bônus temporários.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "bonnie_rabbit",
-      "clyde_rabbit"
-    ],
-    "image": "images/items/easter_egg.png"
-  },
-  "carrot_staff": {
-    "id": "carrot_staff",
-    "name": "Carrot Staff",
-    "rarity": "epic",
-    "rarityColor": "rarity-purple",
-    "type": "weapon",
-    "description": "Cajado em forma de cenoura.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "bonnie_rabbit",
-      "clyde_rabbit"
-    ],
-    "image": "images/items/carrot_staff.png"
-  },
-  "devourer_scale": {
-    "id": "devourer_scale",
-    "name": "Devourer Scale",
-    "rarity": "legendary",
-    "rarityColor": "rarity-yellow",
-    "type": "other",
-    "description": "Escama do Devorador extremamente rara.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "drakon_the_devourer"
-    ],
-    "image": "images/items/devourer_scale.png"
-  },
-  "drakons_claw": {
-    "id": "drakons_claw",
-    "name": "Drakon's Claw",
-    "rarity": "legendary",
-    "rarityColor": "rarity-yellow",
-    "type": "other",
-    "description": "Garra poderosa de Drakon.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "drakon_the_devourer"
-    ],
-    "image": "images/items/drakons_claw.png"
-  },
-  "devourer_armor": {
-    "id": "devourer_armor",
-    "name": "Devourer Armor",
-    "rarity": "legendary",
-    "rarityColor": "rarity-yellow",
-    "type": "armor",
-    "description": "Armadura do Devorador lendária.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "drakon_the_devourer"
-    ],
-    "image": "images/items/devourer_armor.png"
-  },
-  "rat_king_crown": {
-    "id": "rat_king_crown",
-    "name": "Rat King Crown",
-    "rarity": "epic",
-    "rarityColor": "rarity-purple",
-    "type": "helmet",
-    "description": "Coroa do Rei dos Ratos.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "rat_king"
-    ],
-    "image": "images/items/rat_king_crown.png"
-  },
-  "royal_rat_tail": {
-    "id": "royal_rat_tail",
-    "name": "Royal Rat Tail",
-    "rarity": "epic",
-    "rarityColor": "rarity-purple",
-    "type": "other",
-    "description": "Cauda real do Rat King.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "rat_king"
-    ],
-    "image": "images/items/royal_rat_tail.png"
-  },
-  "kings_scepter": {
-    "id": "kings_scepter",
-    "name": "King's Scepter",
-    "rarity": "epic",
-    "rarityColor": "rarity-purple",
-    "type": "weapon",
-    "description": "Cetro real do Rat King.",
-    "attributes": "-",
-    "sellPrice": "-",
-    "droppedBy": [
-      "rat_king"
-    ],
-    "image": "images/items/kings_scepter.png"
+  "halloween_potion": {
+    "id": "halloween_potion",
+    "name": "Halloween potion",
+    "rarity": "common",
+    "rarityColor": "rarity-white",
+    "type": "potion",
+    "slot": "consumable",
+    "vocation": "all",
+    "sourceCategory": "Potions List",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/8/87/Halloweem_Potion.png/revision/latest?cb=20170313213032",
+    "attributes": "Effect: Transform your face into an eye, a pumpkin or a zombie for half an hour",
+    "sellPrice": "obo",
+    "buyPrice": "No",
+    "droppedBy": [],
+    "description": "Transform your face into an eye, a pumpkin or a zombie for half an hour"
   }
 }

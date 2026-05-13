@@ -131,9 +131,11 @@ async function getItem(itemIdOrName) {
         return items[itemIdOrName];
     }
     
+    const normalizedSearch = String(itemIdOrName || '').replace(/_/g, ' ').toLowerCase();
+
     // Try to find by name
     for (const item of Object.values(items)) {
-        if (item.name === itemIdOrName) {
+        if (item.name === itemIdOrName || item.name.toLowerCase() === normalizedSearch) {
             return item;
         }
     }
@@ -142,7 +144,7 @@ async function getItem(itemIdOrName) {
 }
 
 function renderModalItemImageMarkup(item) {
-    if (window.RUCOY_USE_ITEM_IMAGES === true && item.image) {
+    if (item.image) {
         return `
             <img src="${item.image}" alt="${item.name}" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
             <div class="item-image-placeholder" style="display: none;">
@@ -178,7 +180,7 @@ async function showItemModal(itemIdOrName) {
             modalBody.innerHTML = `
                 <div class="item-modal-header">
                     <div class="item-modal-icon"><i class="fas fa-question-circle"></i></div>
-                    <h3 class="item-modal-title">${itemIdOrName}</h3>
+                    <h3 class="item-modal-title">${humanizeItemId(itemIdOrName)}</h3>
                 </div>
                 <div class="item-modal-body">
                     <p>Informações sobre este item não estão disponíveis no momento.</p>
@@ -227,6 +229,18 @@ async function showItemModal(itemIdOrName) {
                         <span class="item-info-label">Tipo:</span>
                         <span class="item-info-value">${item.type}</span>
                     </div>
+                    ${item.slot ? `
+                    <div class="item-info-row">
+                        <span class="item-info-label">Slot:</span>
+                        <span class="item-info-value">${item.slot}</span>
+                    </div>
+                    ` : ''}
+                    ${item.vocation ? `
+                    <div class="item-info-row">
+                        <span class="item-info-label">Vocacao:</span>
+                        <span class="item-info-value">${item.vocation}</span>
+                    </div>
+                    ` : ''}
                     <div class="item-info-row">
                         <span class="item-info-label">Raridade:</span>
                         <span class="item-info-value ${item.rarityColor}">${item.rarity.toUpperCase()}</span>
@@ -241,6 +255,12 @@ async function showItemModal(itemIdOrName) {
                         <span class="item-info-label">Valor de Venda:</span>
                         <span class="item-info-value">${sellPriceText}</span>
                     </div>
+                    ${item.buyPrice && item.buyPrice !== '-' ? `
+                    <div class="item-info-row">
+                        <span class="item-info-label">Valor de Compra:</span>
+                        <span class="item-info-value">${item.buyPrice}</span>
+                    </div>
+                    ` : ''}
                     <div class="item-info-row">
                         <span class="item-info-label">Dropado por:</span>
                         <span class="item-info-value">${droppedByList}</span>
@@ -309,6 +329,14 @@ function modalOutsideClickHandler(e) {
     if (e.target === this) {
         closeItemModal();
     }
+}
+
+function humanizeItemId(value) {
+    return String(value || '')
+        .replace(/_/g, ' ')
+        .replace(/\b\w/g, function(letter) {
+            return letter.toUpperCase();
+        });
 }
 
 // Initialize on DOM ready

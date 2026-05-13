@@ -1,0 +1,12 @@
+{
+  "name": "rucoy-brasil-fansite",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "serve": "python -m http.server 8080 --bind 127.0.0.1",
+    "import:rucoy-wiki": "node tools/import-rucoy-wiki.js"
+  },
+  "devDependencies": {
+    "cheerio": "1.0.0"
+  }
+}

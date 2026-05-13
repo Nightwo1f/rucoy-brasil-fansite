@@ -1,15 +1,18 @@
 [
   {
     "name": "Rat",
-    "level": 1,
-    "hp": 25,
-    "exp": 5,
+    "level": "1",
+    "hp": "25",
+    "exp": "5",
     "gold": "1-4",
     "sprite": "🐀",
     "drops": [
       "rat_tail",
       "small_health_potion"
-    ]
+    ],
+    "id": "rat",
+    "spawn": "Newbie Forest",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/e/e5/Movingrat.gif/revision/latest?cb=20160904223743"
   },
   {
     "name": "Rat 2",
@@ -21,131 +24,163 @@
     "drops": [
       "rat_tail",
       "small_health_potion"
-    ]
+    ],
+    "id": "rat_2",
+    "image": ""
   },
   {
     "name": "Crow",
-    "level": 6,
-    "hp": 40,
-    "exp": 12,
+    "level": "6",
+    "hp": "40",
+    "exp": "12",
     "gold": "6-10",
     "sprite": "🐦",
     "drops": [
       "crow_feather",
       "small_mana_potion"
-    ]
+    ],
+    "id": "crow",
+    "spawn": "Town I, Field",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/0/02/Crow_%28Updated%29.png/revision/latest?cb=20240605214658"
   },
   {
     "name": "Wolf",
-    "level": 9,
-    "hp": 50,
-    "exp": 18,
+    "level": "9",
+    "hp": "50",
+    "exp": "18",
     "gold": "8-12",
     "sprite": "🐺",
     "drops": [
       "wolf_pelt",
       "leather_boots"
-    ]
+    ],
+    "id": "wolf",
+    "spawn": "Wolf Cave‎",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/a/a0/Wolf_%28Updated%29.png/revision/latest?cb=20240605214721"
   },
   {
     "name": "Scorpion",
-    "level": 12,
-    "hp": 50,
-    "exp": 20,
+    "level": "12",
+    "hp": "50",
+    "exp": "20",
     "gold": "8-12",
     "sprite": "🦂",
     "drops": [
       "scorpion_stinger",
       "poison_potion"
-    ]
+    ],
+    "id": "scorpion",
+    "spawn": "Desert‎",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/f/f9/Scorpion.gif/revision/latest?cb=20161020181211"
   },
   {
     "name": "Cobra",
-    "level": 13,
-    "hp": 50,
-    "exp": 22,
+    "level": "13",
+    "hp": "50",
+    "exp": "22",
     "gold": "10-14",
     "sprite": "🐍",
     "drops": [
       "snake_skin",
       "poison_potion"
-    ]
+    ],
+    "id": "cobra",
+    "spawn": "Desert",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/3/38/Cobra.gif/revision/latest?cb=20161020181220"
   },
   {
     "name": "Worm",
-    "level": 14,
-    "hp": 55,
-    "exp": 25,
+    "level": "14",
+    "hp": "55",
+    "exp": "25",
     "gold": "10-14",
     "sprite": "🪱",
     "drops": [
       "worm_meat",
       "health_potion"
-    ]
+    ],
+    "id": "worm",
+    "spawn": "Desert",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/d/d1/Worm.gif/revision/latest?cb=20161020181159"
   },
   {
     "name": "Goblin",
-    "level": 15,
-    "hp": 60,
-    "exp": 30,
+    "level": "15",
+    "hp": "60",
+    "exp": "30",
     "gold": "16-20",
     "sprite": "👺",
     "drops": [
       "goblin_ear",
       "bronze_sword",
       "leather_armor"
-    ]
+    ],
+    "id": "goblin",
+    "spawn": "Goblin City",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/4/45/Goblin.gif/revision/latest?cb=20161020181232"
   },
   {
     "name": "Mummy",
-    "level": 25,
-    "hp": 80,
-    "exp": 50,
+    "level": "25",
+    "hp": "80",
+    "exp": "50",
     "gold": "17-28",
     "sprite": "🧟",
     "drops": [
       "mummy_wrapping",
       "ancient_scroll"
-    ]
+    ],
+    "id": "mummy",
+    "spawn": "Desert Tomb",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/d/dd/Mummy.gif/revision/latest?cb=20160905103305"
   },
   {
     "name": "Pharaoh",
-    "level": 35,
-    "hp": 100,
-    "exp": 75,
+    "level": "35",
+    "hp": "100",
+    "exp": "75",
     "gold": "21-44",
     "sprite": "👑",
     "drops": [
       "pharaoh_crown",
       "gold_amulet",
       "ancient_scroll"
-    ]
+    ],
+    "id": "pharaoh",
+    "spawn": "Second floor of Desert Tomb",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/1/17/Pharaoh.gif/revision/latest?cb=20161020181240"
   },
   {
     "name": "Assassin",
-    "level": 45,
-    "hp": 120,
-    "exp": 125,
+    "level": "45",
+    "hp": "120",
+    "exp": "125",
     "gold": "30-60",
     "sprite": "🗡️",
     "drops": [
       "assassin_dagger",
       "shadow_cloak",
       "poison_vial"
-    ]
+    ],
+    "id": "assassin",
+    "spawn": "Assassin Maze",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/e/ef/Assassin_%28Updated%29.png/revision/latest?cb=20240605215314"
   },
   {
     "name": "Assassin",
-    "level": 50,
-    "hp": 140,
-    "exp": 112,
+    "level": "45",
+    "hp": "120",
+    "exp": "125",
     "gold": "30-60",
     "sprite": "🗡️",
     "drops": [
       "assassin_dagger",
       "shadow_cloak",
       "poison_vial"
-    ]
+    ],
+    "id": "assassin",
+    "spawn": "Assassin Maze",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/e/ef/Assassin_%28Updated%29.png/revision/latest?cb=20240605215314"
   },
   {
     "name": "Assassin Ninja",
@@ -158,312 +193,383 @@
       "ninja_star",
       "shadow_cloak",
       "poison_vial"
-    ]
+    ],
+    "id": "assassin_ninja",
+    "image": ""
   },
   {
     "name": "Zombie",
-    "level": 65,
-    "hp": 200,
-    "exp": 200,
+    "level": "65",
+    "hp": "200",
+    "exp": "300",
     "gold": "40-80",
     "sprite": "🧟‍♂️",
     "drops": [
       "zombie_brain",
       "rotten_flesh",
       "health_potion"
-    ]
+    ],
+    "id": "zombie",
+    "spawn": "Graveyard",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/e/ea/Zombie_%28Updated%29.png/revision/latest?cb=20240605215515"
   },
   {
     "name": "Skeleton",
-    "level": 75,
-    "hp": 300,
-    "exp": 250,
+    "level": "75",
+    "hp": "300",
+    "exp": "250",
     "gold": "40-120",
     "sprite": "💀",
     "drops": [
       "bone",
       "skeleton_skull",
       "iron_sword"
-    ]
+    ],
+    "id": "skeleton",
+    "spawn": "Skeleton Dungeon",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/5/51/Skeleton_%28Updated%29.png/revision/latest?cb=20220705214229"
   },
   {
     "name": "Skeleton Archer",
-    "level": 80,
-    "hp": 300,
-    "exp": 270,
+    "level": "80",
+    "hp": "300",
+    "exp": "270",
     "gold": "50-120",
     "sprite": "🏹",
     "drops": [
       "bone_arrow",
       "skeleton_skull",
       "iron_bow"
-    ]
+    ],
+    "id": "skeleton_archer",
+    "spawn": "Skeleton Dungeon",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/9/9c/Skeleton_Archer_%28Updated%29.png/revision/latest?cb=20220604234450"
   },
   {
     "name": "Skeleton Warrior",
-    "level": 90,
-    "hp": 375,
-    "exp": 300,
+    "level": "90",
+    "hp": "375",
+    "exp": "300",
     "gold": "50-120",
     "sprite": "⚔️",
     "drops": [
       "bone_sword",
       "skeleton_skull",
       "iron_armor"
-    ]
+    ],
+    "id": "skeleton_warrior",
+    "spawn": "Skeleton Dungeon",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/b/bc/Skeleton_Warrior_%28Updated%29.png/revision/latest?cb=20220705214231"
   },
   {
     "name": "Vampire",
-    "level": 100,
-    "hp": 450,
-    "exp": 375,
+    "level": "100",
+    "hp": "450",
+    "exp": "375",
     "gold": "60-140",
     "sprite": "🧛",
     "drops": [
       "vampire_fang",
       "blood_vial",
       "vampire_cloak"
-    ]
+    ],
+    "id": "vampire",
+    "spawn": "Vampire Dungeon",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/8/84/Vampire-0.gif/revision/latest?cb=20170422044034"
   },
   {
     "name": "Vampire",
-    "level": 110,
-    "hp": 530,
-    "exp": 430,
+    "level": "100",
+    "hp": "450",
+    "exp": "375",
     "gold": "80-150",
     "sprite": "🧛",
     "drops": [
       "vampire_fang",
       "blood_vial",
       "vampire_cloak"
-    ]
+    ],
+    "id": "vampire",
+    "spawn": "Vampire Dungeon",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/8/84/Vampire-0.gif/revision/latest?cb=20170422044034"
   },
   {
     "name": "Drow Assassin",
-    "level": 120,
-    "hp": 620,
-    "exp": 490,
+    "level": "120",
+    "hp": "620",
+    "exp": "490",
     "gold": "100-160",
     "sprite": "🗡️",
     "drops": [
       "drow_dagger",
       "dark_elven_cloak",
       "poison_vial"
-    ]
+    ],
+    "id": "drow_assassin",
+    "spawn": "Drow City",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/4/4d/Drow_Assassin-0.png/revision/latest?cb=20170315180044"
   },
   {
     "name": "Drow Ranger",
-    "level": 125,
-    "hp": 600,
-    "exp": 530,
+    "level": "125",
+    "hp": "700",
+    "exp": "520",
     "gold": "100-160",
     "sprite": "🏹",
     "drops": [
       "drow_bow",
       "dark_elven_cloak",
       "elven_arrow"
-    ]
+    ],
+    "id": "drow_ranger",
+    "spawn": "Drow City",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/f/f8/Oie_transparent_%289%29.png/revision/latest?cb=20170217183502"
   },
   {
     "name": "Drow Mage",
-    "level": 130,
-    "hp": 600,
-    "exp": 550,
+    "level": "130",
+    "hp": "600",
+    "exp": "550",
     "gold": "100-200",
     "sprite": "🔮",
     "drops": [
       "drow_staff",
       "dark_elven_robe",
       "mana_potion"
-    ]
+    ],
+    "id": "drow_mage",
+    "spawn": "Drow City",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/5/5a/Oie_transparent_%288%29.png/revision/latest?cb=20170217175129"
   },
   {
     "name": "Drow Fighter",
-    "level": 135,
-    "hp": 680,
-    "exp": 580,
+    "level": "135",
+    "hp": "680",
+    "exp": "580",
     "gold": "100-200",
     "sprite": "⚔️",
     "drops": [
       "drow_sword",
       "dark_elven_armor",
       "elven_shield"
-    ]
+    ],
+    "id": "drow_fighter",
+    "spawn": "Drow 2, Drow Hunt",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/a/a7/Drow_Fighter_%28Updated%29.png/revision/latest?cb=20220604233942"
   },
   {
     "name": "Drow Sorceress",
-    "level": 140,
-    "hp": 600,
-    "exp": 620,
+    "level": "140",
+    "hp": "600",
+    "exp": "620",
     "gold": "100-200",
     "sprite": "✨",
     "drops": [
       "drow_wand",
       "dark_elven_robe",
       "magic_crystal"
-    ]
+    ],
+    "id": "drow_sorceress",
+    "spawn": "Drow 2, Drow Hunt",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/c/c7/Drow_Sorceress_%28Updated%29.png/revision/latest?cb=20220604234006"
   },
   {
     "name": "Lizard Warrior",
-    "level": 150,
-    "hp": 680,
-    "exp": 640,
+    "level": "150",
+    "hp": "680",
+    "exp": "640",
     "gold": "100-210",
     "sprite": "🦎",
     "drops": [
       "lizard_scale",
       "lizard_sword",
       "scale_armor"
-    ]
+    ],
+    "id": "lizard_warrior",
+    "spawn": "Lizard Dungeon Level 1 and 2.",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/d/df/Lizard_Warrior_%28Updated%29.png/revision/latest?cb=20220604184452"
   },
   {
     "name": "Lizard Archer",
-    "level": 160,
-    "hp": 650,
-    "exp": 700,
+    "level": "160",
+    "hp": "650",
+    "exp": "700",
     "gold": "100-230",
     "sprite": "🏹",
     "drops": [
       "lizard_scale",
       "lizard_bow",
       "scale_armor"
-    ]
+    ],
+    "id": "lizard_archer",
+    "spawn": "Lizard Dungeon Level 1 and 2.",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/4/40/Lizard_Archer%28Updated%29.png/revision/latest?cb=20220604184738"
   },
   {
     "name": "Lizard Shaman",
-    "level": 170,
-    "hp": 600,
-    "exp": 740,
+    "level": "170",
+    "hp": "600",
+    "exp": "740",
     "gold": "100-230",
     "sprite": "🔮",
     "drops": [
       "lizard_scale",
       "lizard_staff",
       "shaman_robe"
-    ]
+    ],
+    "id": "lizard_shaman",
+    "spawn": "Lizard Dungeon Level 2.",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/c/ca/Lizard_Shaman_%28Updated%29.png/revision/latest?cb=20220604184804"
   },
   {
     "name": "Lizard Captain",
-    "level": 180,
-    "hp": 815,
-    "exp": 770,
+    "level": "180",
+    "hp": "815",
+    "exp": "770",
     "gold": "100-250",
     "sprite": "🛡️",
     "drops": [
       "lizard_scale",
       "captain_sword",
       "captain_armor"
-    ]
+    ],
+    "id": "lizard_captain",
+    "spawn": "Lizard Dungeon Level 3.",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/2/23/Lizard_Captain_%28Updated%29.png/revision/latest?cb=20220604184900"
   },
   {
     "name": "Lizard High Shaman",
-    "level": 190,
-    "hp": 740,
-    "exp": 800,
+    "level": "190",
+    "hp": "740",
+    "exp": "800",
     "gold": "100-250",
     "sprite": "🔮",
     "drops": [
       "lizard_scale",
       "high_shaman_staff",
       "shaman_robe"
-    ]
+    ],
+    "id": "lizard_high_shaman",
+    "spawn": "Lizard Dungeon Level 3.",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/3/34/Lizard_High_Shaman%28Updated%29.png/revision/latest?cb=20220604184833"
   },
   {
     "name": "Djinn",
-    "level": 150,
-    "hp": 680,
-    "exp": 640,
+    "level": "150",
+    "hp": "640",
+    "exp": "640",
     "gold": "100-210",
     "sprite": "🧞",
     "drops": [
       "magic_lamp",
       "djinn_essence",
       "magic_crystal"
-    ]
+    ],
+    "id": "djinn",
+    "spawn": "Djinn 1, Gargoyle Hunt",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/c/c4/Djinn.png/revision/latest?cb=20220604234020"
   },
   {
     "name": "Dead Eyes",
-    "level": 170,
-    "hp": 600,
-    "exp": 640,
+    "level": "170",
+    "hp": "600",
+    "exp": "740",
     "gold": "100-210",
     "sprite": "👁️",
     "drops": [
       "dead_eye",
       "cursed_scroll",
       "dark_essence"
-    ]
+    ],
+    "id": "dead_eyes",
+    "spawn": "Djinn 1, Gargoyle Hunt",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/f/f6/Dead_Eyes.png/revision/latest?cb=20220604233655"
   },
   {
     "name": "Gargoyle",
-    "level": 190,
-    "hp": 740,
-    "exp": 800,
+    "level": "190",
+    "hp": "740",
+    "exp": "1.200",
     "gold": "100-250",
     "sprite": "🪨",
     "drops": [
       "stone_fragment",
       "gargoyle_wing",
       "ancient_stone"
-    ]
+    ],
+    "id": "gargoyle",
+    "spawn": "Gargoyle 1, Gargoyle 2, Gargoyle Hunt",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/4/44/Gargoyle.png/revision/latest?cb=20220604233655"
   },
   {
     "name": "Minotaur",
-    "level": 225,
-    "hp": 4250,
-    "exp": 2500,
+    "level": "225",
+    "hp": "4.250",
+    "exp": "2.500",
     "gold": "100-300",
     "sprite": "🐂",
     "drops": [
       "minotaur_horn",
       "minotaur_axe",
       "heavy_armor"
-    ]
+    ],
+    "id": "minotaur",
+    "spawn": "Mino 1, Mino 2",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/2/29/Minotaur_%28Updated%29.png/revision/latest?cb=20220604233655"
   },
   {
     "name": "Minotaur",
-    "level": 250,
-    "hp": 5000,
-    "exp": 3000,
+    "level": "225",
+    "hp": "4.250",
+    "exp": "2.500",
     "gold": "100-320",
     "sprite": "🐂",
     "drops": [
       "minotaur_horn",
       "minotaur_axe",
       "heavy_armor"
-    ]
+    ],
+    "id": "minotaur",
+    "spawn": "Mino 1, Mino 2",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/2/29/Minotaur_%28Updated%29.png/revision/latest?cb=20220604233655"
   },
   {
     "name": "Minotaur",
-    "level": 275,
-    "hp": 5750,
-    "exp": 3500,
+    "level": "225",
+    "hp": "4.250",
+    "exp": "2.500",
     "gold": "?",
     "sprite": "🐂",
     "drops": [
       "minotaur_horn",
       "minotaur_axe",
       "heavy_armor"
-    ]
+    ],
+    "id": "minotaur",
+    "spawn": "Mino 1, Mino 2",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/2/29/Minotaur_%28Updated%29.png/revision/latest?cb=20220604233655"
   },
   {
     "name": "Dragon Hatchling",
-    "level": 240,
-    "hp": 10000,
-    "exp": 5500,
+    "level": "240",
+    "hp": "10,000",
+    "exp": "5,500",
     "gold": "?",
     "sprite": "🐉",
     "drops": [
       "dragon_scale",
       "dragon_egg_fragment",
       "fire_essence"
-    ]
+    ],
+    "id": "dragon_hatchling",
+    "spawn": "Dragon's Lair",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/e/e4/Dragon_Hatchling_%28Updated%29.png/revision/latest?cb=20220604184953"
   },
   {
     "name": "Dragon",
-    "level": 250,
-    "hp": 20000,
-    "exp": 11000,
+    "level": "250",
+    "hp": "20,000",
+    "exp": "11,000",
     "gold": "?",
     "sprite": "🐉",
     "drops": [
@@ -471,13 +577,16 @@
       "dragon_claw",
       "fire_essence",
       "dragon_armor"
-    ]
+    ],
+    "id": "dragon",
+    "spawn": "Dragon's Lair",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/c/c2/Dragon_%28Updated%29.png/revision/latest?cb=20220604184928"
   },
   {
     "name": "Dragon Warden",
-    "level": 280,
-    "hp": 30000,
-    "exp": 17000,
+    "level": "280",
+    "hp": "30,000",
+    "exp": "17,000",
     "gold": "?",
     "sprite": "🐉",
     "drops": [
@@ -485,26 +594,32 @@
       "dragon_claw",
       "fire_essence",
       "warden_armor"
-    ]
+    ],
+    "id": "dragon_warden",
+    "spawn": "Dragon's Lair",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/6/6a/Dragon_Warden_%28Updated%29.png/revision/latest?cb=20220604185014"
   },
   {
     "name": "Ice Elemental",
-    "level": 300,
-    "hp": 40000,
-    "exp": 26500,
+    "level": "300",
+    "hp": "40.00",
+    "exp": "19.000",
     "gold": "?",
     "sprite": "❄️",
     "drops": [
       "ice_shard",
       "frozen_essence",
       "ice_armor"
-    ]
+    ],
+    "id": "ice_elemental",
+    "spawn": "Ice 1, Ice 2",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/3/35/Ice_Elemental.png/revision/latest?cb=20170531181128"
   },
   {
     "name": "Ice Dragon",
-    "level": 320,
-    "hp": 45000,
-    "exp": 31000,
+    "level": "320",
+    "hp": "50.000",
+    "exp": "22.000",
     "gold": "?",
     "sprite": "🐉",
     "drops": [
@@ -512,46 +627,58 @@
       "ice_dragon_claw",
       "frozen_essence",
       "ice_dragon_armor"
-    ]
+    ],
+    "id": "ice_dragon",
+    "spawn": "Ice 2, Ice 3",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/b/b2/Ice_Dragon_%28Updated%29.png/revision/latest?cb=20220604185038"
   },
   {
     "name": "Yeti",
-    "level": 350,
-    "hp": 55000,
-    "exp": 35000,
+    "level": "350",
+    "hp": "60,000",
+    "exp": "24,000",
     "gold": "?",
     "sprite": "🧊",
     "drops": [
       "yeti_fur",
       "ice_crystal",
       "yeti_claw"
-    ]
+    ],
+    "id": "yeti",
+    "spawn": "Ice 3",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/8/8b/Yeti_%28Updated%29.png/revision/latest?cb=20220604230532"
   },
   {
     "name": "Lava Golem",
-    "level": 375,
-    "hp": 65000,
-    "exp": 64000,
+    "level": "375",
+    "hp": "65,000",
+    "exp": "64,000",
     "gold": "?",
     "sprite": "🌋",
     "drops": [
       "lava_core",
       "fire_crystal",
       "molten_rock"
-    ]
+    ],
+    "id": "lava_golem",
+    "spawn": "Volcano",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/c/cb/Lava_Golem.png/revision/latest?cb=20220604231457"
   },
   {
     "name": "Orthrus",
-    "level": 400,
-    "hp": 75000,
-    "exp": 76000,
+    "level": "400",
+    "hp": "77,000?",
+    "exp": "114,000",
     "gold": "?",
     "sprite": "🐕",
     "drops": [
       "orthrus_fang",
       "cerberus_collar",
       "hell_essence"
-    ]
+    ],
+    "id": "orthrus",
+    "spawn": "Volcano",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/d/db/Orthrus.png/revision/latest?cb=20220604185047"
   },
   {
     "name": "Demon",
@@ -565,6 +692,9 @@
       "hellfire_sword",
       "demon_armor",
       "soul_essence"
-    ]
+    ],
+    "id": "demon",
+    "spawn": "",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/8/8a/Golden_Broadsword.png/revision/latest/scale-to-width-down/54?cb=20220604021154"
   }
 ]

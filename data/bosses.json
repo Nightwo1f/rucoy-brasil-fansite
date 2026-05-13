@@ -1,9 +1,10 @@
 [
   {
+    "id": "goblin_lord",
     "name": "Goblin Lord",
-    "hp": 80000,
-    "exp": 50000,
-    "sprite": "👺",
+    "hp": "80000",
+    "exp": "50000",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/7/79/Goblin_Lord_%28Updated%29.png/revision/latest/scale-to-width-down/41?cb=20220619180231",
     "drops": [
       "goblin_lord_crown",
       "lords_sword",
@@ -11,10 +12,11 @@
     ]
   },
   {
+    "id": "kamon_the_cursed",
     "name": "Kamon The Cursed",
-    "hp": 150000,
-    "exp": 100000,
-    "sprite": "👹",
+    "hp": "150000",
+    "exp": "100000",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/5/56/Kamon_the_Cursed.gif/revision/latest/scale-to-width-down/51?cb=20170310221245",
     "drops": [
       "cursed_blade",
       "kamons_mask",
@@ -22,10 +24,23 @@
     ]
   },
   {
+    "id": "slime_lord",
+    "name": "Slime Lord",
+    "hp": "800000",
+    "exp": "1000000",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/8/8c/Lime_King.gif/revision/latest/scale-to-width-down/51?cb=20170310221119",
+    "drops": [
+      "slime_crown",
+      "gelatinous_armor",
+      "slime_essence"
+    ]
+  },
+  {
+    "id": "vampire_king",
     "name": "Vampire King",
-    "hp": 350000,
-    "exp": 400000,
-    "sprite": "🧛",
+    "hp": "350000",
+    "exp": "400000",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/3/32/Vampire_King.gif/revision/latest/scale-to-width-down/51?cb=20170310221323",
     "drops": [
       "vampire_king_crown",
       "royal_blood_vial",
@@ -33,10 +48,11 @@
     ]
   },
   {
+    "id": "drow_queen",
     "name": "Drow Queen",
-    "hp": 450000,
-    "exp": 550000,
-    "sprite": "👑",
+    "hp": "450000",
+    "exp": "550000",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/b/ba/Drow_Queen.png/revision/latest/scale-to-width-down/38?cb=20220619173221",
     "drops": [
       "queens_crown",
       "royal_drow_staff",
@@ -44,10 +60,11 @@
     ]
   },
   {
+    "id": "general_krinok",
     "name": "General Krinok",
-    "hp": 600000,
-    "exp": 750000,
-    "sprite": "🛡️",
+    "hp": "600000",
+    "exp": "750000",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/6/6d/General_Krinok_%28Updated%29.png/revision/latest/scale-to-width-down/41?cb=20220619173256",
     "drops": [
       "generals_sword",
       "krinoks_armor",
@@ -55,10 +72,11 @@
     ]
   },
   {
+    "id": "goliath",
     "name": "Goliath",
-    "hp": 600000,
-    "exp": 750000,
-    "sprite": "🗿",
+    "hp": "600000",
+    "exp": "750000",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/e/e5/Goliath.png/revision/latest/scale-to-width-down/51?cb=20220619173221",
     "drops": [
       "goliaths_hammer",
       "stone_armor",
@@ -66,10 +84,11 @@
     ]
   },
   {
+    "id": "zarron_bravehorn",
     "name": "Zarron Bravehorn",
-    "hp": 2000000,
-    "exp": 2500000,
-    "sprite": "🐂",
+    "hp": "2000000",
+    "exp": "2500000",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/c/c1/Zarron_Bravehorn.png/revision/latest/scale-to-width-down/51?cb=20220619173222",
     "drops": [
       "bravehorn_axe",
       "zarrons_armor",
@@ -77,25 +96,15 @@
     ]
   },
   {
+    "id": "cerberus",
     "name": "Cerberus",
-    "hp": 5000000,
-    "exp": 4000000,
-    "sprite": "🐕",
+    "hp": "5000000",
+    "exp": "4000000",
+    "image": "https://static.wikia.nocookie.net/rucoy-online/images/4/45/Cerberus.png/revision/latest/scale-to-width-down/51?cb=20220619173218",
     "drops": [
       "cerberus_collar",
       "hellfire_sword",
       "threeheaded_crown"
-    ]
-  },
-  {
-    "name": "Slime Lord",
-    "hp": 800000,
-    "exp": 1000000,
-    "sprite": "🟢",
-    "drops": [
-      "slime_crown",
-      "gelatinous_armor",
-      "slime_essence"
     ]
   }
 ]

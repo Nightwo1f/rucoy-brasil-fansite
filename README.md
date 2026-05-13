@@ -12,6 +12,13 @@ Na raiz do projeto, rode:
 python -m http.server 8080 --bind 127.0.0.1
 ```
 
+Se estiver usando Node.js, tambem pode rodar:
+
+```bash
+npm install
+npm run serve
+```
+
 Depois acesse:
 
 ```text
@@ -71,9 +78,21 @@ Algumas paginas ainda sao placeholders e precisam de conteudo antes de serem con
 - JavaScript vanilla
 - JSON local para dados
 - Font Awesome via CDN
+- Cheerio para importar dados da Rucoy Wiki
 
 ## Observacoes
 
 - Este e um fansite nao oficial.
 - Rucoy Online pertence aos seus respectivos proprietarios.
 - Para publicar em GitHub Pages, mantenha os caminhos relativos atuais (`./components`, `./data`, `css`, `js`).
+
+## Atualizar Dados da Wiki
+
+Os dados de itens, monstros e bosses ficam salvos em `data/*.json`. Para atualizar esses arquivos a partir da Rucoy Wiki/Fandom, rode:
+
+```bash
+npm install
+npm run import:rucoy-wiki
+```
+
+O importador usa a mesma fonte de dados usada pela API `MiguelJeronimo/rucoy-api`: a API de parse da Rucoy Wiki/Fandom.

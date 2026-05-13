@@ -23,7 +23,7 @@ async function loadItemsData() {
 }
 
 // Supported item types (filter categories); items with unknown type fall under "other"
-var ITEM_TYPES = ['sword', 'axe', 'bow', 'staff', 'dagger', 'helmet', 'armor', 'legs', 'boots', 'shield', 'ring', 'amulet', 'potion', 'scroll', 'consumable', 'material', 'quest', 'weapon', 'other'];
+var ITEM_TYPES = ['weapon', 'armor', 'light_armor', 'robe', 'helmet', 'hood', 'hat', 'legs', 'boots', 'shield', 'ring', 'amulet', 'potion', 'other'];
 
 function getItemsConfig() {
     const grid = document.getElementById('itemsGrid');
@@ -37,6 +37,11 @@ function getItemsConfig() {
 
     return {
         category: grid.getAttribute('data-category') || 'all',
+        types: (grid.getAttribute('data-types') || '').split(',').map(function(type) {
+            return type.trim();
+        }).filter(Boolean),
+        vocation: grid.getAttribute('data-vocation') || '',
+        slot: grid.getAttribute('data-slot') || '',
         search: (grid.getAttribute('data-search') || '').trim().toLowerCase(),
         hideFilters: grid.getAttribute('data-hide-filters') === 'true'
     };
@@ -51,7 +56,7 @@ function normalizeItemType(item) {
 }
 
 function renderItemImageMarkup(item) {
-    if (window.RUCOY_USE_ITEM_IMAGES === true && item.image) {
+    if (item.image) {
         return `
             <img src="${item.image}" alt="${item.name}" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
             <div class="item-image-placeholder" style="display: none;">
@@ -68,7 +73,7 @@ function renderItemImageMarkup(item) {
 }
 
 // Render items grid
-function renderItemsGrid(items, category = 'all', search = '') {
+function renderItemsGrid(items, category = 'all', search = '', options = {}) {
     const grid = document.getElementById('itemsGrid');
     
     if (!grid) {
@@ -77,7 +82,11 @@ function renderItemsGrid(items, category = 'all', search = '') {
     
     // Filter items by category; items without a known type show under "other"
     let filteredItems = Object.values(items);
-    if (category !== 'all') {
+    if (options.types && options.types.length) {
+        filteredItems = filteredItems.filter(function(item) {
+            return options.types.indexOf(normalizeItemType(item)) >= 0;
+        });
+    } else if (category !== 'all') {
         if (category === 'other') {
             filteredItems = filteredItems.filter(function(item) {
                 var t = normalizeItemType(item);
@@ -90,12 +99,26 @@ function renderItemsGrid(items, category = 'all', search = '') {
         }
     }
 
+    if (options.vocation) {
+        filteredItems = filteredItems.filter(function(item) {
+            return item.vocation === options.vocation || item.vocation === 'all';
+        });
+    }
+
+    if (options.slot) {
+        filteredItems = filteredItems.filter(function(item) {
+            return item.slot === options.slot;
+        });
+    }
+
     if (search) {
         filteredItems = filteredItems.filter(function(item) {
             const name = item.name ? item.name.toLowerCase() : '';
             const id = item.id ? item.id.toLowerCase() : '';
             const type = item.type ? item.type.toLowerCase() : '';
-            return name.includes(search) || id.includes(search) || type.includes(search);
+            const vocation = item.vocation ? item.vocation.toLowerCase() : '';
+            const attributes = item.attributes ? item.attributes.toLowerCase() : '';
+            return name.includes(search) || id.includes(search) || type.includes(search) || vocation.includes(search) || attributes.includes(search);
         });
     }
     
@@ -213,6 +236,33 @@ function initCategoryFilters() {
     });
 }
 
+function initItemsSearch() {
+    const grid = document.getElementById('itemsGrid');
+    if (!grid || document.getElementById('itemSearch')) {
+        return;
+    }
+
+    const searchWrapper = document.createElement('div');
+    searchWrapper.className = 'items-search';
+    searchWrapper.innerHTML = `
+        <label for="itemSearch">Buscar item</label>
+        <input id="itemSearch" type="search" placeholder="Digite o nome, tipo, vocacao ou atributo">
+    `;
+    grid.parentNode.insertBefore(searchWrapper, grid);
+
+    const input = document.getElementById('itemSearch');
+    input.addEventListener('input', async function() {
+        try {
+            const items = await loadItemsData();
+            const config = getItemsConfig();
+            const search = this.value.trim().toLowerCase() || config.search;
+            renderItemsGrid(items, config.category, search, config);
+        } catch (error) {
+            grid.innerHTML = '<div class="items-error">Erro ao buscar itens.</div>';
+        }
+    });
+}
+
 // Initialize page
 async function initItemsPage() {
     const grid = document.getElementById('itemsGrid');
@@ -236,10 +286,11 @@ async function initItemsPage() {
         const config = getItemsConfig();
 
         // Render initial grid, optionally scoped by page-level data attributes
-        renderItemsGrid(items, config.category, config.search);
+        renderItemsGrid(items, config.category, config.search, config);
         
         // Initialize category filters
         initCategoryFilters();
+        initItemsSearch();
     } catch (error) {
         grid.innerHTML = '<div class="items-error">Erro ao carregar itens. Tente novamente mais tarde.</div>';
     }
