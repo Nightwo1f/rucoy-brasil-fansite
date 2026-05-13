@@ -3,41 +3,41 @@
  * Functions to render monsters, bosses, and items consistently
  */
 
-// Cache for items data (shared with modal.js)
-let itemsCache = null;
-let itemsCachePromise = null;
+// Cache local deste modulo para evitar conflito com modal.js no escopo global.
+let renderItemsCache = null;
+let renderItemsCachePromise = null;
 
 // Load items data with caching
-async function loadItemsData() {
-    if (itemsCache) {
-        return itemsCache;
+async function loadRenderItemsData() {
+    if (renderItemsCache) {
+        return renderItemsCache;
     }
     
-    if (itemsCachePromise) {
-        return itemsCachePromise;
+    if (renderItemsCachePromise) {
+        return renderItemsCachePromise;
     }
     
     // Relative path: works on GitHub Pages, Live Server and file://
-    itemsCachePromise = fetch('./data/items.json')
+    renderItemsCachePromise = fetch('./data/items.json')
         .then(response => {
             if (!response.ok) throw new Error(`Failed to load items: ${response.status}`);
             return response.json();
         })
         .then(data => {
-            itemsCache = data;
+            renderItemsCache = data;
             return data;
         })
         .catch(error => {
-            itemsCachePromise = null;
+            renderItemsCachePromise = null;
             throw error;
         });
     
-    return itemsCachePromise;
+    return renderItemsCachePromise;
 }
 
 // Get item by ID
 async function getItemById(itemId) {
-    const items = await loadItemsData();
+    const items = await loadRenderItemsData();
     return items[itemId] || null;
 }
 
@@ -131,7 +131,7 @@ async function renderDropsAsync(itemIds) {
     }
     
     try {
-        const items = await loadItemsData();
+        const items = await loadRenderItemsData();
         
         itemIds.forEach(itemId => {
             const item = items[itemId];
