@@ -25,6 +25,23 @@ async function loadItemsData() {
 // Supported item types (filter categories); items with unknown type fall under "other"
 var ITEM_TYPES = ['sword', 'axe', 'bow', 'staff', 'dagger', 'helmet', 'armor', 'legs', 'boots', 'shield', 'ring', 'amulet', 'potion', 'scroll', 'consumable', 'material', 'quest', 'weapon', 'other'];
 
+function getItemsConfig() {
+    const grid = document.getElementById('itemsGrid');
+    if (!grid) {
+        return {
+            category: 'all',
+            search: '',
+            hideFilters: false
+        };
+    }
+
+    return {
+        category: grid.getAttribute('data-category') || 'all',
+        search: (grid.getAttribute('data-search') || '').trim().toLowerCase(),
+        hideFilters: grid.getAttribute('data-hide-filters') === 'true'
+    };
+}
+
 // Normalize item type: ensure string, fallback to "other"
 function normalizeItemType(item) {
     var t = item && item.type;
@@ -33,8 +50,25 @@ function normalizeItemType(item) {
     return t || 'other';
 }
 
+function renderItemImageMarkup(item) {
+    if (window.RUCOY_USE_ITEM_IMAGES === true && item.image) {
+        return `
+            <img src="${item.image}" alt="${item.name}" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="item-image-placeholder" style="display: none;">
+                <i class="fas fa-box"></i>
+            </div>
+        `;
+    }
+
+    return `
+        <div class="item-image-placeholder">
+            <i class="fas fa-box"></i>
+        </div>
+    `;
+}
+
 // Render items grid
-function renderItemsGrid(items, category = 'all') {
+function renderItemsGrid(items, category = 'all', search = '') {
     const grid = document.getElementById('itemsGrid');
     
     if (!grid) {
@@ -54,6 +88,15 @@ function renderItemsGrid(items, category = 'all') {
                 return normalizeItemType(item) === category;
             });
         }
+    }
+
+    if (search) {
+        filteredItems = filteredItems.filter(function(item) {
+            const name = item.name ? item.name.toLowerCase() : '';
+            const id = item.id ? item.id.toLowerCase() : '';
+            const type = item.type ? item.type.toLowerCase() : '';
+            return name.includes(search) || id.includes(search) || type.includes(search);
+        });
     }
     
     // Sort by rarity (mythic > legendary > epic > rare > uncommon > common)
@@ -94,10 +137,7 @@ function renderItemsGrid(items, category = 'all') {
         
         itemCard.innerHTML = `
             <div class="item-card-image">
-                <img src="${item.image}" alt="${item.name}" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-                <div class="item-image-placeholder" style="display: none;">
-                    <i class="fas fa-box"></i>
-                </div>
+                ${renderItemImageMarkup(item)}
             </div>
             <div class="item-card-info">
                 <h3 class="item-card-name ${item.rarityColor}">${item.name}</h3>
@@ -138,6 +178,15 @@ function initCategoryFilters() {
     const grid = document.getElementById('itemsGrid');
     
     if (!categoryButtons.length || !grid) {
+        return;
+    }
+
+    const config = getItemsConfig();
+    if (config.hideFilters) {
+        const categories = document.getElementById('itemsCategories');
+        if (categories) {
+            categories.style.display = 'none';
+        }
         return;
     }
     
@@ -184,8 +233,10 @@ async function initItemsPage() {
             return;
         }
         
-        // Render initial grid (all items)
-        renderItemsGrid(items, 'all');
+        const config = getItemsConfig();
+
+        // Render initial grid, optionally scoped by page-level data attributes
+        renderItemsGrid(items, config.category, config.search);
         
         // Initialize category filters
         initCategoryFilters();

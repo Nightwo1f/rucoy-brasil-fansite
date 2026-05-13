@@ -141,6 +141,23 @@ async function getItem(itemIdOrName) {
     return null;
 }
 
+function renderModalItemImageMarkup(item) {
+    if (window.RUCOY_USE_ITEM_IMAGES === true && item.image) {
+        return `
+            <img src="${item.image}" alt="${item.name}" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="item-image-placeholder" style="display: none;">
+                <i class="fas fa-box"></i>
+            </div>
+        `;
+    }
+
+    return `
+        <div class="item-image-placeholder">
+            <i class="fas fa-box"></i>
+        </div>
+    `;
+}
+
 // Show item modal
 async function showItemModal(itemIdOrName) {
     const modal = document.getElementById('itemModal');
@@ -198,10 +215,7 @@ async function showItemModal(itemIdOrName) {
             modalBody.innerHTML = `
                 <div class="item-modal-header">
                     <div class="item-modal-image">
-                        <img src="${item.image}" alt="${item.name}" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-                        <div class="item-image-placeholder" style="display: none;">
-                            <i class="fas fa-box"></i>
-                        </div>
+                        ${renderModalItemImageMarkup(item)}
                     </div>
                     <div class="item-modal-title-wrapper">
                         <h3 class="item-modal-title ${item.rarityColor}">${item.name}</h3>

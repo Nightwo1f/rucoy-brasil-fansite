@@ -3,11 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Poções - Rucoy Brasil FanSite">
-    <title>Poções - Rucoy Brasil FanSite</title>
+    <meta name="description" content="Pocoes do Rucoy Online cadastradas no Rucoy Brasil FanSite.">
+    <title>Po&ccedil;&otilde;es - Rucoy Brasil FanSite</title>
     <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/layout.css">
     <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/monsters.css">
+    <link rel="stylesheet" href="css/items.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body>
@@ -16,18 +18,33 @@
     <main class="main-content">
         <div class="container">
             <div class="section-header">
-                <h2><i class="fas fa-flask"></i> Poções</h2>
+                <h2><i class="fas fa-flask"></i> Po&ccedil;&otilde;es</h2>
             </div>
-            <div class="placeholder-content">
-                <p>Aguardando novas atualizações.</p>
-                <p>Esta seção será implementada futuramente.</p>
+
+            <div class="items-intro">
+                <p>Po&ccedil;&otilde;es cadastradas no banco de itens do fansite.</p>
+            </div>
+
+            <div class="items-grid" id="itemsGrid" data-category="all" data-search="potion" data-hide-filters="true">
+                <div class="items-loading">
+                    <i class="fas fa-spinner fa-spin"></i> Carregando po&ccedil;&otilde;es...
+                </div>
             </div>
         </div>
     </main>
+
+    <div id="itemModal" class="item-modal">
+        <div class="item-modal-content">
+            <span class="item-modal-close">&times;</span>
+            <div id="itemModalBody"></div>
+        </div>
+    </div>
 
     <!-- Footer loaded via js/components.js -->
 
     <script src="js/components.js" defer></script>
     <script src="js/utils.js" defer></script>
+    <script src="js/modal.js" defer></script>
+    <script src="js/items.js" defer></script>
 </body>
 </html>
